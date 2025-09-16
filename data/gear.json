@@ -1,0 +1,95 @@
+[
+    {
+      "id": 1001,
+      "name": "Iron Helm",
+      "slot": "head",
+      "required_level": 20,
+      "class_restrictions": ["Warrior", "Paladin"],
+      "stats": {
+        "strength": 5,
+        "stamina": 8,
+        "hit": 2,
+        "defense": 1
+      },
+      "source_type": "drop",
+      "source_name": "Goblin Raider",
+      "zone": "Duskwood"
+    },
+    {
+      "id": 1002,
+      "name": "Steel Chestplate",
+      "slot": "chest",
+      "required_level": 25,
+      "class_restrictions": ["Warrior"],
+      "stats": {
+        "strength": 7,
+        "stamina": 12,
+        "armor": 15
+      },
+      "source_type": "drop",
+      "source_name": "Orc Warrior",
+      "zone": "Redridge Mountains"
+    },
+    {
+      "id": 1003,
+      "name": "Mystic Robe",
+      "slot": "chest",
+      "required_level": 18,
+      "class_restrictions": ["Mage", "Priest", "Warlock"],
+      "stats": {
+        "intellect": 10,
+        "spirit": 5,
+        "mp5": 3
+      },
+      "source_type": "quest",
+      "source_name": "The Mage's Trial",
+      "zone": "Elwynn Forest"
+    },
+    {
+      "id": 1004,
+      "name": "Hunter's Gloves",
+      "slot": "hands",
+      "required_level": 22,
+      "class_restrictions": ["Hunter", "Rogue"],
+      "stats": {
+        "agility": 6,
+        "strength": 2,
+        "crit": 3
+      },
+      "source_type": "drop",
+      "source_name": "Forest Wolf",
+      "zone": "Loch Modan"
+    },
+    {
+      "id": 1005,
+      "name": "Bearhide Leggings",
+      "slot": "legs",
+      "required_level": 24,
+      "class_restrictions": ["Druid"],
+      "stats": {
+        "stamina": 10,
+        "agility": 4,
+        "armor": 12
+      },
+      "source_type": "drop",
+      "source_name": "Forest Bear",
+      "zone": "Hillsbrad Foothills"
+    },
+    {
+      "id": 1006,
+      "name": "Holy Shield",
+      "slot": "offhand",
+      "required_level": 26,
+      "class_restrictions": ["Paladin"],
+      "stats": {
+        "strength": 4,
+        "stamina": 10,
+        "defense": 2,
+        "block": 5
+      },
+      "source_type": "quest",
+      "source_name": "Defender of the Light",
+      "zone": "Stormwind City"
+    }
+  ]
+  

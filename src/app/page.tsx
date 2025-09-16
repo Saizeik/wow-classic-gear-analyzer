@@ -1,103 +1,86 @@
-import Image from "next/image";
+'use client';
+
+import { useState, useEffect } from 'react';
+import GearSlot from './components/GearSlot';
+
+type GearItem = {
+  id: number;
+  name: string;
+  slot: string;
+  required_level: number;
+  class_restrictions?: string[];
+  armor_type: string;
+  source_name: string;
+};
+
+const CLASS_OPTIONS = [
+  "Warrior", "Paladin", "Hunter", "Rogue", 
+  "Priest", "Shaman", "Mage", "Warlock", "Druid"
+];
 
 export default function Home() {
-  return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+  const [playerClass, setPlayerClass] = useState("Warrior");
+  const [playerLevel, setPlayerLevel] = useState(1);
+  const [gear, setGear] = useState<GearItem[]>([]);
+  const [loading, setLoading] = useState(false);
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
+  useEffect(() => {
+    async function fetchGear() {
+      setLoading(true);
+      try {
+        const res = await fetch('/api/gear', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ playerClass, playerLevel })
+        });
+        const data = await res.json();
+        setGear(data || []);
+      } catch (err) {
+        console.error(err);
+        setGear([]);
+      }
+      setLoading(false);
+    }
+
+    fetchGear();
+  }, [playerClass, playerLevel]);
+
+  const grouped: Record<string, GearItem[]> = {};
+  gear.forEach(item => {
+    if (!grouped[item.slot]) grouped[item.slot] = [];
+    grouped[item.slot].push(item);
+  });
+
+  return (
+    <div className="p-6 max-w-6xl mx-auto bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900 min-h-screen text-gray-100">
+      <h1 className="text-4xl font-bold mb-6 text-yellow-400 drop-shadow-lg">
+        WoW Classic Gear Analyzer
+      </h1>
+
+      <div className="flex gap-4 mb-6">
+        <select
+          className="border rounded p-2 bg-gray-800 text-gray-100 hover:bg-yellow-500 transition-colors duration-200"
+          value={playerClass}
+          onChange={(e) => setPlayerClass(e.target.value)}
         >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+          {CLASS_OPTIONS.map(c => <option key={c} value={c}>{c}</option>)}
+        </select>
+
+        <input
+          type="number"
+          min={1}
+          max={60}
+          className="border rounded p-2 w-20 bg-gray-800 text-gray-100 focus:ring-2 focus:ring-yellow-400"
+          value={playerLevel}
+          onChange={(e) => setPlayerLevel(Number(e.target.value) || 1)}
+        />
+      </div>
+
+      {loading && <p>Loading gear...</p>}
+
+      {!loading && Object.keys(grouped).map(slot => (
+        <GearSlot key={slot} slot={slot} items={grouped[slot]} />
+      ))}
     </div>
   );
 }
