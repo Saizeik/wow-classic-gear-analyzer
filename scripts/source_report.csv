@@ -1,0 +1,1844 @@
+status,name,source
+SKIPPED_HAS_SOURCE," Skullflame Shield"," Drop"
+SKIPPED_HAS_SOURCE," Flurry Axe"," Drop"
+SKIPPED_HAS_SOURCE," Kang the Decapitator"," Drop"
+SKIPPED_HAS_SOURCE," Bow of Searing Arrows"," Drop"
+SKIPPED_HAS_SOURCE," Hand of Edward the Odd"," Drop"
+SKIPPED_HAS_SOURCE," Glowing Brightwood Staff"," Drop"
+SKIPPED_HAS_SOURCE," Myrmidon's Signet"," Drop"
+SKIPPED_HAS_SOURCE," Warden Staff"," Drop"
+SKIPPED_HAS_SOURCE," Axe of the Deep Woods"," Drop"
+SKIPPED_HAS_SOURCE," Orb of Deception"," Drop"
+SKIPPED_HAS_SOURCE," Hammer of the Northern Wind"," Drop"
+SKIPPED_HAS_SOURCE," Assassin's Blade"," Zone Drop Shadowfang Keep"
+SKIPPED_HAS_SOURCE," Feet of the Lynx"," Drop"
+SKIPPED_HAS_SOURCE," Canvas Shoulderpads"," Drop"
+SKIPPED_HAS_SOURCE," Fiery War Axe"," Drop"
+SKIPPED_HAS_SOURCE," Bloodrazor"," Drop"
+SKIPPED_HAS_SOURCE," Dwarven Hand Cannon"," Drop"
+SKIPPED_HAS_SOURCE," Hurricane"," Drop"
+SKIPPED_HAS_SOURCE," Twisted Chanter's Staff"," Drop"
+SKIPPED_HAS_SOURCE," Sentry Cloak"," Drop"
+SKIPPED_HAS_SOURCE," Lifestone"," Drop"
+SKIPPED_HAS_SOURCE," Nightblade"," Drop"
+SKIPPED_HAS_SOURCE," Mark of Kern"," Zone Drop Scarlet Monastery"
+SKIPPED_HAS_SOURCE," Blazing Emblem"," Drop"
+SKIPPED_HAS_SOURCE," Gloves of Holy Might"," Drop"
+SKIPPED_HAS_SOURCE," Tattered Cloth Gloves"," Quest Vendor"
+SKIPPED_HAS_SOURCE," Necromancer Leggings"," Drop"
+SKIPPED_HAS_SOURCE," Blade of Hanna"," Drop"
+SKIPPED_HAS_SOURCE," Robes of Insight"," Drop"
+SKIPPED_HAS_SOURCE," Elemental Mage Staff"," Drop"
+CSV_ONLY,Whirlwind Axe,Whirlwind Weapon Warrior
+CSV_ONLY," Carrot on a Stick"," Quest Vendor"
+CSV_ONLY," Lionheart Helm"," Lionheart Helm Blacksmithing"
+CSV_ONLY," Hand of Justice"," Emperor Dagran Thaurissan Blackrock Depths"
+CSV_ONLY," Blackstone Ring"," Princess Theradras Maraudon"
+CSV_ONLY," Earthstrike"," Champion's Battlegear Silithus"
+CSV_ONLY," Diamond Flask"," Quests"
+CSV_ONLY," Conqueror's Spaulders"," Conqueror's Spaulders Ahn'Qiraj"
+CSV_ONLY," Thunderfury Blessed Blade of the Windseeker"," Rise Thunderfury! Legendary"
+CSV_ONLY," Hide of the Wild"," Hide of the Wild Leatherworking"
+CSV_ONLY," Edgemaster's Handguards"," Drop"
+CSV_ONLY," Don Julio's Band"," Vendors"
+CSV_ONLY," Greater Magic Wand"," Greater Magic Wand Enchanting"
+CSV_ONLY," Leggings of the Fang"," Lord Cobrahn Wailing Caverns"
+CSV_ONLY," Lavishly Jeweled Ring"," Gilnid The Deadmines"
+CSV_ONLY," Mirah's Song"," Kirtonos the Herald Scholomance"
+CSV_ONLY," Drake Fang Talisman"," Ebonroc Blackwing Lair"
+CSV_ONLY," Argent Dawn Commission"," Quests"
+CSV_ONLY," Mark of Fordring"," In Dreams Western Plaguelands"
+CSV_ONLY," Signet Ring of the Bronze Dragonflight"," Quests Tanaris"
+CSV_ONLY," Cloak of the Fallen God"," The Savior of Kalimdor Ahn'Qiraj"
+CSV_ONLY," Dreamweave Gloves"," Dreamweave Gloves Tailoring"
+CSV_ONLY," Onyxia Scale Cloak"," Onyxia Scale Cloak Leatherworking"
+CSV_ONLY," Nifty Stopwatch"," Quest Vendor"
+CSV_ONLY," Conqueror's Legguards"," Conqueror's Legguards Ahn'Qiraj"
+CSV_ONLY," Briarwood Reed"," Jed Runewatcher Blackrock Spire  (N)"
+CSV_ONLY," Devilsaur Leggings"," Devilsaur Leggings Leatherworking"
+CSV_ONLY," Masons Fraternity Ring"," Divino-matic Rod Zul'Farrak"
+CSV_ONLY," Sulfuras Hand of Ragnaros"," -"
+CSV_ONLY," Rockfury Bracers"," Stalwart's Battlegear Silithus"
+CSV_ONLY," Deadly Blunderbuss"," Deadly Blunderbuss Engineering"
+CSV_ONLY," The Eye of Shadow"," Drop"
+CSV_ONLY," Hypnotic Blade"," Arcanist Doan Scarlet Monastery"
+CSV_ONLY," Rune of Duty"," Vendors"
+CSV_ONLY," Gauntlets of Annihilation"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Rune of Perfection"," Vendors"
+CSV_ONLY," Hillman's Cloak"," Hillman's Cloak Leatherworking"
+CSV_ONLY," Quick Strike Ring"," Boss Drop Molten Core"
+CSV_ONLY," Drape of Unyielding Strength"," Drape of Unyielding Strength Ahn'Qiraj"
+CSV_ONLY," Spidersilk Boots"," Spidersilk Boots Tailoring"
+CSV_ONLY," Robes of Arugal"," Archmage Arugal Shadowfang Keep"
+CSV_ONLY," Onslaught Girdle"," Ragnaros Molten Core"
+CSV_ONLY," Rhok'delar Longbow of the Ancient Keepers"," -"
+CSV_ONLY," Benediction"," -"
+CSV_ONLY," Conqueror's Breastplate"," Conqueror's Breastplate Ahn'Qiraj"
+CSV_ONLY," Bloodvine Vest"," Bloodvine Vest Tailoring"
+CSV_ONLY," Savage Gladiator Chain"," Gorosh the Dervish Blackrock Depths  (N)"
+CSV_ONLY," Corrupted Ashbringer"," Four Horsemen Chest Naxxramas"
+CSV_ONLY," Moonsteel Broadsword"," Moonsteel Broadsword Blacksmithing"
+CSV_ONLY," The Hungering Cold"," Kel'Thuzad Naxxramas"
+CSV_ONLY," Nightfall"," Nightfall Blacksmithing"
+CSV_ONLY," Toughened Leather Gloves"," Toughened Leather Gloves Leatherworking"
+CSV_ONLY," Big Iron Fishing Pole"," Shellfish Trap Desolace"
+CSV_ONLY," Silverlaine's Family Seal"," Baron Silverlaine Shadowfang Keep"
+CSV_ONLY," Cape of the Black Baron"," Baron Rivendare Stratholme  (N)"
+CSV_ONLY," Ice Barbed Spear"," Quests Alterac Valley"
+CSV_ONLY," Wolfshead Helm"," Wolfshead Helm Leatherworking"
+CSV_ONLY," Quel'Serrar"," The Forging of Quel'Serrar Onyxia's Lair"
+CSV_ONLY," Titanic Leggings"," Titanic Leggings Blacksmithing"
+CSV_ONLY," Devilsaur Gauntlets"," Devilsaur Gauntlets Leatherworking"
+CSV_ONLY," Bloodseeker"," Quests Alterac Valley"
+CSV_ONLY," Kiss of the Spider"," Maexxna Naxxramas"
+CSV_ONLY," Dark Leather Shoulders"," Dark Leather Shoulders Leatherworking"
+CSV_ONLY," Atiesh Greatstaff of the Guardian"," Atiesh Greatstaff of the Guardian Legendary"
+CSV_ONLY," Lesser Magic Wand"," Lesser Magic Wand Enchanting"
+CSV_ONLY," Darkmoon Card: Blue Dragon"," Darkmoon Beast Deck Darkmoon Faire"
+CSV_ONLY," Tarnished Elven Ring"," Zone Drop Dire Maul  (N)"
+CSV_ONLY," Belt of Arugal"," Archmage Arugal Shadowfang Keep"
+CSV_ONLY," Sul'thraze the Lasher"," -"
+CSV_ONLY," Staff of Jordan"," Drop"
+CSV_ONLY," Chromatic Boots"," Chromaggus Blackwing Lair"
+CSV_ONLY," Truestrike Shoulders"," Pyroguard Emberseer Blackrock Spire  (N)"
+CSV_ONLY," Fordring's Seal"," In Dreams Western Plaguelands"
+CSV_ONLY," Gressil Dawn of Ruin"," Kel'Thuzad Naxxramas"
+CSV_ONLY," Neltharion's Tear"," Nefarian Blackwing Lair"
+CSV_ONLY," Manual Crowd Pummeler"," Zone Drop Gnomeregan"
+CSV_ONLY," Badge of the Swarmguard"," Battleguard Sartura Ahn'Qiraj"
+CSV_ONLY," Feline Mantle"," Wolf Master Nandos Shadowfang Keep"
+CSV_ONLY," Robes of Arcana"," Robes of Arcana Tailoring"
+CSV_ONLY," Dreamweave Vest"," Dreamweave Vest Tailoring"
+CSV_ONLY," Warblade of the Hakkari"," Boss Drop Zul'Gurub"
+CSV_ONLY," Cape of the Brotherhood"," Edwin VanCleef The Deadmines"
+CSV_ONLY," Conqueror's Crown"," Conqueror's Crown Ahn'Qiraj"
+CSV_ONLY," Band of Accuria"," Ragnaros Molten Core"
+CSV_ONLY," Glowing Lizardscale Cloak"," Skum Wailing Caverns"
+CSV_ONLY," Seal of the Dawn"," The Active Agent Stratholme"
+CSV_ONLY," Ravager"," Herod Scarlet Monastery"
+CSV_ONLY," The Unstoppable Force"," Vendors"
+CSV_ONLY," Jom Gabbar"," Ouro Ahn'Qiraj"
+CSV_ONLY," Bloodvine Leggings"," Bloodvine Leggings Tailoring"
+CSV_ONLY," Skull of Impending Doom"," Quest Vendor"
+CSV_ONLY," Dreamweave Circlet"," Dreamweave Circlet Tailoring"
+CSV_ONLY," Robe of the Archmage"," Robe of the Archmage Tailoring"
+CSV_ONLY," Sulfuron Hammer"," Sulfuron Hammer Blacksmithing"
+CSV_ONLY," Krol Blade"," Drop"
+CSV_ONLY," Raging Berserker's Helm"," Herod Scarlet Monastery"
+CSV_ONLY," Royal Seal of Eldre'Thalas"," Holy Bologna: What the Light Won't Tell You Dire Maul"
+CSV_ONLY," Circle of Applied Force"," Flamegor Blackwing Lair"
+CSV_ONLY," Zandalarian Hero Charm"," The Heart of Hakkar Zul'Gurub"
+CSV_ONLY," Hive Defiler Wristguards"," Princess Huhuran Ahn'Qiraj"
+CSV_ONLY," Dark Leather Belt"," Dark Leather Belt Leatherworking"
+CSV_ONLY," Mark of the Chosen"," The Pariah's Instructions Maraudon"
+CSV_ONLY," Darkmoon Card: Maelstrom"," Darkmoon Elementals Deck Darkmoon Faire"
+CSV_ONLY," Rejuvenating Gem"," Boss Drop Blackwing Lair"
+CSV_ONLY," Truefaith Vestments"," Truefaith Vestments Tailoring"
+CSV_ONLY," Pure Elementium Band"," Nefarian Blackwing Lair"
+CSV_ONLY," Arcanite Reaper"," Arcanite Reaper Blacksmithing"
+CSV_ONLY," Crossbow of Imminent Doom"," Ossirian the Unscarred Ruins of Ahn'Qiraj"
+CSV_ONLY," Corehound Belt"," Corehound Belt Leatherworking"
+CSV_ONLY," Deep Fathom Ring"," Mutanus the Devourer Wailing Caverns"
+CSV_ONLY," Wand of Biting Cold"," Quests Alterac Valley"
+CSV_ONLY," Shining Silver Breastplate"," Shining Silver Breastplate Blacksmithing"
+CSV_ONLY," Azuresong Mageblade"," Golemagg the Incinerator Molten Core"
+CSV_ONLY," Bloodvine Boots"," Bloodvine Boots Tailoring"
+CSV_ONLY," Ashkandi Greatsword of the Brotherhood"," Nefarian Blackwing Lair"
+CSV_ONLY," Coldrage Dagger"," Amnennar the Coldbringer Razorfen Downs"
+CSV_ONLY," Warblade of the Hakkari"," Hakkar Zul'Gurub"
+CSV_ONLY," Cloak of Consumption"," Hakkar Zul'Gurub"
+CSV_ONLY," Teebu's Blazing Longsword"," Drop"
+CSV_ONLY," Scarlet Leggings"," Zone Drop Scarlet Monastery"
+CSV_ONLY," Felstriker"," Warchief Rend Blackhand Blackrock Spire  (N)"
+CSV_ONLY," Girdle of the Mentor"," Instructor Razuvious Naxxramas"
+CSV_ONLY," Patterned Bronze Bracers"," Patterned Bronze Bracers Blacksmithing"
+CSV_ONLY," Pendant of Myzrael"," Drop"
+CSV_ONLY," Death's Sting"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Cruel Barb"," Edwin VanCleef The Deadmines"
+CSV_ONLY," The Eye of Hakkar"," Hakkar Zul'Gurub"
+CSV_ONLY," Maladath Runed Blade of the Black Flight"," Broodlord Lashlayer Blackwing Lair"
+CSV_ONLY," Soul Harvester"," Quests"
+CSV_ONLY," Belt of Never-ending Agony"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Emberstone Staff"," Captain Greenskin The Deadmines"
+CSV_ONLY," Prestor's Talisman of Connivery"," Nefarian Blackwing Lair"
+CSV_ONLY," Striker's Mark"," Magmadar Molten Core"
+CSV_ONLY," Mish'undare Circlet of the Mind Flayer"," Nefarian Blackwing Lair"
+CSV_ONLY," Amulet of the Darkmoon"," 1200 Tickets - Amulet of the Darkmoon Darkmoon Faire"
+CSV_ONLY," Brutality Blade"," Garr Molten Core"
+CSV_ONLY," Tidal Charm"," Drop Vendor"
+CSV_ONLY," Nightscape Headband"," Nightscape Headband Leatherworking"
+CSV_ONLY," Cauterizing Band"," Cache of the Firelord Molten Core"
+CSV_ONLY," Hazza'rah's Charm of Healing"," -"
+CSV_ONLY," Scepter of the False Prophet"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Chromatically Tempered Sword"," Chromaggus Blackwing Lair"
+CSV_ONLY," Vis'kag the Bloodletter"," Onyxia"
+CSV_ONLY," Cloak of Concentrated Hatred"," The Prophet Skeram Ahn'Qiraj"
+CSV_ONLY," Stormrage's Talisman of Seething"," Kel'Thuzad Naxxramas"
+CSV_ONLY," Barbed Choker"," Fankriss the Unyielding Ahn'Qiraj"
+CSV_ONLY," Blessed Qiraji Pugio"," Imperial Qiraji Armaments Ahn'Qiraj"
+CSV_ONLY," Ironfoe"," Emperor Dagran Thaurissan Blackrock Depths  (N)"
+CSV_ONLY," Staff of the Ruins"," Ossirian the Unscarred Ruins of Ahn'Qiraj"
+CSV_ONLY," Ring of the Martyr"," Princess Huhuran Ahn'Qiraj"
+CSV_ONLY," Band of Unnatural Forces"," Loatheb Naxxramas"
+CSV_ONLY," Orb of the Forgotten Seer"," Bloodmage Thalnos Scarlet Monastery"
+CSV_ONLY," Deathbringer"," Onyxia"
+CSV_ONLY," Bracers of Brutality"," Ossirian the Unscarred Ruins of Ahn'Qiraj"
+CSV_ONLY," Renataki's Charm of Trickery"," -"
+CSV_ONLY," Gut Ripper"," Drop"
+CSV_ONLY," Corpsemaker"," Overlord Ramtusk Razorfen Kraul"
+CSV_ONLY," Ashjre'thul Crossbow of Smiting"," Chromaggus Blackwing Lair"
+CSV_ONLY," Wristguards of Vengeance"," Anub'Rekhan Naxxramas"
+CSV_ONLY," Dark Storm Gauntlets"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Ring of the Qiraji Fury"," Viscidus Ahn'Qiraj"
+CSV_ONLY," Dal'Rend's Sacred Charge"," Warchief Rend Blackhand Blackrock Spire  (N)"
+CSV_ONLY," Dark Edge of Insanity"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Talisman of Ephemeral Power"," Boss Drop Molten Core"
+CSV_ONLY," Ancient Qiraji Ripper"," Fankriss the Unyielding Ahn'Qiraj"
+CSV_ONLY," Gloves of Enforcement"," Battleguard Sartura Ahn'Qiraj"
+CSV_ONLY,Crul'shorukh Edge of Chaos," Nefarian Blackwing Lair"
+CSV_ONLY," Idol of Rejuvenation"," Mor Grayhoof Blackrock Spire  (N)"
+CSV_ONLY," Barbaric Shoulders"," Barbaric Shoulders Leatherworking"
+CSV_ONLY," Robes of the Exalted"," Baron Rivendare Stratholme  (N)"
+CSV_ONLY," Satyr's Bow"," Zevrim Thornhoof Dire Maul  (N)"
+CSV_ONLY," Choker of the Fire Lord"," Ragnaros Molten Core"
+CSV_ONLY," Deviate Scale Belt"," Deviate Scale Belt Leatherworking"
+CSV_ONLY," Bracers of Arcane Accuracy"," Broodlord Lashlayer Blackwing Lair"
+CSV_ONLY," Gyrofreeze Ice Reflector"," Crafted Vendor"
+CSV_ONLY," Boots of the Vanguard"," General Rajaxx Ruins of Ahn'Qiraj"
+CSV_ONLY," Fahrad's Reloading Repeater"," The Perfect Poison Silithus"
+CSV_ONLY," Band of Servitude"," Zone Drop Zul'Gurub"
+CSV_ONLY," Ban'thok Sash"," Ok'thor the Breaker Blackrock Depths"
+CSV_ONLY," Larvae of the Great Worm"," Ouro Ahn'Qiraj"
+CSV_ONLY," Lei of the Lifegiver"," Vendors"
+CSV_ONLY," Empowered Leggings"," Chromaggus Blackwing Lair"
+CSV_ONLY," Perdition's Blade"," Ragnaros Molten Core"
+CSV_ONLY," Inquisitor's Shawl"," High Inquisitor Fairbanks Scarlet Monastery"
+CSV_ONLY," Scarab Brooch"," Viscidus Ahn'Qiraj"
+CSV_ONLY," Eyestalk Waist Cord"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Blade of Eternal Darkness"," Princess Theradras Maraudon"
+CSV_ONLY," Signet Ring of the Bronze Dragonflight"," Quests Tanaris"
+CSV_ONLY," Bonereaver's Edge"," Ragnaros Molten Core"
+CSV_ONLY," Mantle of Wicked Revenge"," Fankriss the Unyielding Ahn'Qiraj"
+CSV_ONLY," Glacial Cloak"," Crafted Quest"
+CSV_ONLY," Slayer's Crest"," Sapphiron Naxxramas"
+CSV_ONLY," Amulet of the Fallen God"," The Savior of Kalimdor Ahn'Qiraj"
+CSV_ONLY," Idol of Brutality"," Magistrate Barthilas Stratholme  (N)"
+CSV_ONLY," Defias Renegade Ring"," Zone Drop The Stockade"
+CSV_ONLY," Spectral Essence"," Kirtonos the Herald Scholomance"
+CSV_ONLY," The Eye of Divinity"," Boss Drop Molten Core  (N)"
+CSV_ONLY," Doomcaller's Mantle"," Doomcaller's Mantle Ahn'Qiraj"
+CSV_ONLY," Robe of Power"," Robe of Power Tailoring"
+CSV_ONLY," Cloak of Clarity"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Helm of Endless Rage"," Vaelastrasz the Corrupt Blackwing Lair"
+CSV_ONLY," Qiraji Execution Bracers"," Emperor Vek'lor Ahn'Qiraj"
+CSV_ONLY," Royal Seal of Eldre'Thalas"," Garona: A Study on Stealth and Treachery Dire Maul"
+CSV_ONLY," Twilight Cultist Medallion of Station"," Quests Silithus"
+CSV_ONLY," Rune of Perfection"," Vendors"
+CSV_ONLY," Fang of the Faceless"," Hakkar Zul'Gurub"
+CSV_ONLY," Spellweaver's Turban"," General Drakkisath Blackrock Spire  (N)"
+CSV_ONLY," Legplates of Carnage"," Heigan the Unclean Naxxramas"
+CSV_ONLY," Doomcaller's Circlet"," Doomcaller's Circlet Ahn'Qiraj"
+CSV_ONLY," Force Reactive Disk"," Force Reactive Disk Engineering"
+CSV_ONLY," Zin'rokh Destroyer of Worlds"," Hakkar Zul'Gurub"
+CSV_ONLY," Touch of Chaos"," Hakkar Zul'Gurub"
+CSV_ONLY," Wolf Bracers"," Vendors"
+CSV_ONLY," Smite's Mighty Hammer"," Mr. Smite The Deadmines"
+CSV_ONLY," Grasp of the Old God"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Ring of the Godslayer"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Cold Basilisk Eye"," Cold Eye Basilisk Stranglethorn Vale"
+CSV_ONLY," Executioner's Cleaver"," Drop"
+CSV_ONLY," Enigma Robes"," Enigma Robes Ahn'Qiraj"
+CSV_ONLY," Hillman's Shoulders"," Hillman's Shoulders Leatherworking"
+CSV_ONLY," Venomstrike"," Lord Serpentis Wailing Caverns"
+CSV_ONLY," Royal Seal of Eldre'Thalas"," The Emerald Dream... Dire Maul"
+CSV_ONLY," Enchanted Gold Bloodrobe"," The Completed Robe Warlock"
+CSV_ONLY," Enigma Boots"," Enigma Boots Ahn'Qiraj"
+CSV_ONLY," Leggings of the Black Blizzard"," Ossirian the Unscarred Ruins of Ahn'Qiraj"
+CSV_ONLY," Mask of the Unforgiven"," The Unforgiven Stratholme  (N)"
+CSV_ONLY," Robe of the Void"," Robe of the Void Tailoring"
+CSV_ONLY," Dark Leather Pants"," Dark Leather Pants Leatherworking"
+CSV_ONLY," Ring of the Fallen God"," The Savior of Kalimdor Ahn'Qiraj"
+CSV_ONLY," Blackened Defias Armor"," Edwin VanCleef The Deadmines"
+CSV_ONLY," Blessed Qiraji War Hammer"," Imperial Qiraji Regalia Ahn'Qiraj"
+CSV_ONLY," Blessed Qiraji Acolyte Staff"," Imperial Qiraji Regalia Ahn'Qiraj"
+CSV_ONLY," Breastplate of Annihilation"," The Prophet Skeram Ahn'Qiraj"
+CSV_ONLY," Deathdealer's Spaulders"," Deathdealer's Spaulders Ahn'Qiraj"
+CSV_ONLY," Cloak of the Devoured"," C'Thun Ahn'Qiraj"
+CSV_ONLY," The Hammer of Grace"," Chest of The Seven Blackrock Depths  (N)"
+CSV_ONLY," Ranger Bow"," Drop"
+CSV_ONLY," Might of Menethil"," Kel'Thuzad Naxxramas"
+CSV_ONLY," Executioner's Sword"," Vendors"
+CSV_ONLY," Rosewine Circle"," Urok Doomhowl Blackrock Spire  (N)"
+CSV_ONLY," Staff of the Shadow Flame"," Nefarian Blackwing Lair"
+CSV_ONLY," Aged Core Leather Gloves"," Boss Drop Molten Core"
+CSV_ONLY," Rune of the Dawn"," The Active Agent Stratholme"
+CSV_ONLY," Ornate Mithril Boots"," Ornate Mithril Boots Blacksmithing"
+CSV_ONLY," Animated Chain Necklace"," Ramstein the Gorger Stratholme  (N)"
+CSV_ONLY," Sharpened Silithid Femur"," Viscidus Ahn'Qiraj"
+CSV_ONLY," Blackblade of Shahram"," General Drakkisath Blackrock Spire  (N)"
+CSV_ONLY," Blackcrow"," Shadow Hunter Vosh'gajin Blackrock Spire  (N)"
+CSV_ONLY," Deathdealer's Helm"," Deathdealer's Helm Ahn'Qiraj"
+CSV_ONLY," Band of Forced Concentration"," Ebonroc Blackwing Lair"
+CSV_ONLY," Mark of the Champion"," The Fall of Kel'Thuzad Naxxramas"
+CSV_ONLY," Cadaverous Armor"," Zone Drop Scholomance  (N)"
+CSV_ONLY," Mind Quickening Gem"," Vaelastrasz the Corrupt Blackwing Lair"
+CSV_ONLY," Boots of Pure Thought"," Zone Drop Blackwing Lair"
+CSV_ONLY," Cookie's Stirring Rod"," Cookie The Deadmines"
+CSV_ONLY," Blessed Qiraji War Axe"," Imperial Qiraji Armaments Ahn'Qiraj"
+CSV_ONLY," Darkmoon Card: Heroism"," Darkmoon Warlords Deck Darkmoon Faire"
+CSV_ONLY," Zandalar Vindicator's Belt"," Paragons of Power: The Vindicator's Belt Zul'Gurub"
+CSV_ONLY," Robes of the Guardian Saint"," Fankriss the Unyielding Ahn'Qiraj"
+CSV_ONLY," Bloodfang Hood"," Onyxia"
+CSV_ONLY," Lok'amir il Romathis"," Nefarian Blackwing Lair"
+CSV_ONLY," Black Mageweave Headband"," Black Mageweave Headband Tailoring"
+CSV_ONLY," Cloak of Veiled Shadows"," Cloak of Veiled Shadows Ahn'Qiraj"
+CSV_ONLY," Royal Seal of Eldre'Thalas"," The Greatest Race of Hunters Dire Maul"
+CSV_ONLY," Devilsaur Eye"," Quests"
+CSV_ONLY," Spritecaster Cape"," Houndmaster Grebmar Blackrock Depths"
+CSV_ONLY," Painweaver Band"," General Drakkisath Blackrock Spire  (N)"
+CSV_ONLY," Zandalar Vindicator's Armguards"," Paragons of Power: The Vindicator's Armguards Zul'Gurub"
+CSV_ONLY," Halo of Transcendence"," Onyxia"
+CSV_ONLY," Cloak of Draconic Might"," Zone Drop Blackwing Lair"
+CSV_ONLY," Alcor's Sunrazor"," Drop"
+CSV_ONLY," Shadowcraft Boots"," Rattlegore Scholomance  (N)"
+CSV_ONLY," Ramaladni's Icy Grasp"," Ramaladni's Icy Grasp Naxxramas"
+CSV_ONLY," Pendulum of Doom"," Zone Drop Uldaman  (N)"
+CSV_ONLY," Plated Abomination Ribcage"," Thaddius Naxxramas"
+CSV_ONLY," Eye of the Dead"," Sapphiron Naxxramas"
+CSV_ONLY," Shadowfang"," Zone Drop Shadowfang Keep"
+CSV_ONLY," Herod's Shoulder"," Herod Scarlet Monastery"
+CSV_ONLY," Jin'do's Evil Eye"," Jin'do the Hexxer Zul'Gurub"
+CSV_ONLY," Fenrus' Hide"," Fenrus the Devourer Shadowfang Keep"
+CSV_ONLY," Orb of the Darkmoon"," 1200 Tickets - Orb of the Darkmoon Darkmoon Faire"
+CSV_ONLY," Nightscape Pants"," Nightscape Pants Leatherworking"
+CSV_ONLY," Blackveil Cape"," High Interrogator Gerstahn Blackrock Depths"
+CSV_ONLY," Archivist Cape"," Archivist Galford Stratholme  (N)"
+CSV_ONLY," Mantle of the Blackwing Cabal"," Razorgore the Untamed Blackwing Lair"
+CSV_ONLY," Amulet of Vek'nilash"," Emperor Vek'nilash Ahn'Qiraj"
+CSV_ONLY," Sacrificial Gauntlets"," Zone Drop Zul'Gurub"
+CSV_ONLY," Demon Forged Breastplate"," Demon Forged Breastplate Blacksmithing"
+CSV_ONLY," Nacreous Shell Necklace"," Cannon Master Willey Stratholme  (N)"
+CSV_ONLY," Nightscape Tunic"," Nightscape Tunic Leatherworking"
+CSV_ONLY," Uther's Strength"," Drop"
+CSV_ONLY," Robes of Transcendence"," Nefarian Blackwing Lair"
+CSV_ONLY," The Lobotomizer"," Vendors"
+CSV_ONLY," Shroud of Dominion"," Sapphiron Naxxramas"
+CSV_ONLY," Ring of Spell Power"," Boss Drop Molten Core"
+CSV_ONLY," Strong Fishing Pole"," Vendors"
+CSV_ONLY," Robe of Winter Night"," Robe of Winter Night Tailoring"
+CSV_ONLY," Blackguard"," Blackguard Blacksmithing"
+CSV_ONLY," Libram of Divinity"," Zone Drop Scholomance  (N)"
+CSV_ONLY," Core Hound Tooth"," Boss Drop Molten Core  (N)"
+CSV_ONLY," Ring of Unspoken Names"," Ring of Unspoken Names Ahn'Qiraj"
+CSV_ONLY," Azure Silk Hood"," Azure Silk Hood Tailoring"
+CSV_ONLY," Breastplate of Bloodthirst"," Breastplate of Bloodthirst Winterspring"
+CSV_ONLY," Boots of the Shadow Flame"," Nefarian Blackwing Lair"
+CSV_ONLY," Bracelets of Royal Redemption"," Emperor Vek'nilash Ahn'Qiraj"
+CSV_ONLY," Forest Leather Bracers"," Drop"
+CSV_ONLY," Bracers of the Stone Princess"," Princess Theradras Maraudon"
+CSV_ONLY," Freezing Band"," Drop"
+CSV_ONLY," Gauntlets of Divinity"," Scarlet Commander Mograine Scarlet Monastery"
+CSV_ONLY," Argent Avenger"," The Argent Hold Eastern Plaguelands"
+CSV_ONLY," White Bandit Mask"," White Bandit Mask Tailoring"
+CSV_ONLY," Renataki's Charm of Beasts"," -"
+CSV_ONLY," Royal Scepter of Vek'lor"," Emperor Vek'lor Ahn'Qiraj"
+CSV_ONLY," Arcanite Dragonling"," Arcanite Dragonling Engineering"
+CSV_ONLY," Cloak of the Shrouded Mists"," Ragnaros Molten Core"
+CSV_ONLY," The 1 Ring"," Fished"
+CSV_ONLY," Leggings of Transcendence"," Ragnaros Molten Core"
+CSV_ONLY," Gauntlets of Steadfast Determination"," Battleguard Sartura Ahn'Qiraj"
+CSV_ONLY," Anubisath Warhammer"," Zone Drop Ahn'Qiraj"
+CSV_ONLY," Hammer of the Twisting Nether"," Kel'Thuzad Naxxramas"
+CSV_ONLY," Smoking Heart of the Mountain"," Crafted Drop"
+CSV_ONLY," Warmonger"," Drop"
+CSV_ONLY," Spaulders of Valor"," Warchief Rend Blackhand Blackrock Spire  (N)"
+CSV_ONLY," Pendant of Celerity"," Lord Valthalak Blackrock Spire  (N)"
+CSV_ONLY," Sang'thraze the Deflector"," Antu'sul Zul'Farrak"
+CSV_ONLY," Anathema"," -"
+CSV_ONLY," Blessed Prayer Beads"," Quests"
+CSV_ONLY," Beads of Ogre Might"," Falrin's Vendetta Dire Maul"
+CSV_ONLY," Cassandra's Grace"," Drop"
+CSV_ONLY," Seal of Ascension"," Drop Quest"
+CSV_ONLY," Shadowcraft Cap"," Darkmaster Gandling Scholomance  (N)"
+CSV_ONLY," Libram of Fervor"," Drop"
+CSV_ONLY," Draconic Infused Emblem"," General Drakkisath Blackrock Spire  (N)"
+CSV_ONLY," Shadowcraft Gloves"," Shadow Hunter Vosh'gajin Blackrock Spire  (N)"
+CSV_ONLY," Shard of the Scale"," Onyxia"
+CSV_ONLY," Mana Igniting Cord"," Boss Drop Molten Core"
+CSV_ONLY," Jin'do's Hexxer"," Jin'do the Hexxer Zul'Gurub"
+CSV_ONLY," Amulet of the Shifting Sands"," The Fall of Ossirian Ruins of Ahn'Qiraj"
+CSV_ONLY," Meteor Shard"," Archmage Arugal Shadowfang Keep"
+CSV_ONLY," Barbaric Bracers"," Barbaric Bracers Leatherworking"
+CSV_ONLY," Deathdealer's Boots"," Deathdealer's Boots Ahn'Qiraj"
+CSV_ONLY," Scepter of Interminable Focus"," Sothos and Jarien's Heirlooms Stratholme  (N)"
+CSV_ONLY," Crown of Destruction"," Ragnaros Molten Core"
+CSV_ONLY," Cobrahn's Grasp"," Lord Cobrahn Wailing Caverns"
+CSV_ONLY," Felcloth Gloves"," Felcloth Gloves Tailoring"
+CSV_ONLY," Crystal Adorned Crown"," Azuregos"
+CSV_ONLY," Signet of Unyielding Strength"," Signet of Unyielding Strength Ahn'Qiraj"
+CSV_ONLY," Fury of the Forgotten Swarm"," Zone Drop Ruins of Ahn'Qiraj"
+CSV_ONLY," Magician's Mantle"," Drop"
+CSV_ONLY," Nemesis Skullcap"," Onyxia"
+CSV_ONLY," Empyrean Demolisher"," Lord Kazzak Blasted Lands"
+CSV_ONLY," Shadowcraft Spaulders"," Zone Drop Stratholme  (N)"
+CSV_ONLY," Conqueror's Greaves"," Conqueror's Greaves Ahn'Qiraj"
+CSV_ONLY," Whirlwind Sword"," Whirlwind Weapon Warrior"
+CSV_ONLY," Runecloth Gloves"," Runecloth Gloves Tailoring"
+CSV_ONLY," Nerubian Slavemaker"," Kel'Thuzad Naxxramas"
+CSV_ONLY," Scarlet Belt"," Zone Drop Scarlet Monastery"
+CSV_ONLY," Shadowcraft Tunic"," General Drakkisath Blackrock Spire  (N)"
+CSV_ONLY," Royal Seal of Eldre'Thalas"," Harnessing Shadows Dire Maul"
+CSV_ONLY," Rune of Duty"," Vendors"
+CSV_ONLY," Blackened Defias Boots"," Defias Strip Miner The Deadmines"
+CSV_ONLY," Rivenspike"," Spirestone Butcher Blackrock Spire  (N)"
+CSV_ONLY," Shroud of Pure Thought"," Flamegor Blackwing Lair"
+CSV_ONLY," Red Linen Shirt"," Crafted Quest"
+CSV_ONLY," Ultra-Flash Shadow Reflector"," Crafted Vendor"
+CSV_ONLY," Mantle of Lost Hope"," Lord Roccor Blackrock Depths"
+CSV_ONLY," Hand of Righteousness"," High Inquisitor Whitemane Scarlet Monastery"
+CSV_ONLY," Reforged Blade of Heroes"," -"
+CSV_ONLY," Cloak of the Brood Lord"," Nefarian Blackwing Lair"
+CSV_ONLY," Underworld Band"," Drop"
+CSV_ONLY," Black Dragonscale Shoulders"," Black Dragonscale Shoulders Leatherworking"
+CSV_ONLY," Shadowcraft Belt"," Zone Drop Blackrock Spire  (N)"
+CSV_ONLY," Backwood Helm"," Quests Dire Maul"
+CSV_ONLY," Wrath of Cenarius"," Champion's Battlegear Silithus"
+CSV_ONLY," Scarlet Chestpiece"," Scarlet Champion Scarlet Monastery"
+CSV_ONLY," Woestave"," Quests"
+CSV_ONLY," Runecloth Belt"," Runecloth Belt Tailoring"
+CSV_ONLY," Sand Polished Hammer"," Ossirian the Unscarred Ruins of Ahn'Qiraj"
+CSV_ONLY," Six Demon Bag"," Drop Vendor"
+CSV_ONLY," Wild Growth Spaulders"," Boss Drop Molten Core  (N)"
+CSV_ONLY," Sartura's Might"," Battleguard Sartura Ahn'Qiraj"
+CSV_ONLY," Zulian Tigerhide Cloak"," High Priest Venoxis Zul'Gurub"
+CSV_ONLY," Kalimdor's Revenge"," Emperor Vek'nilash Ahn'Qiraj"
+CSV_ONLY," Bonecreeper Stylus"," Darkmaster Gandling Scholomance  (N)"
+CSV_ONLY," Ebon Mask"," Quests"
+CSV_ONLY," Wraith Blade"," Maexxna Naxxramas"
+CSV_ONLY," Fine Leather Tunic"," Fine Leather Tunic Leatherworking"
+CSV_ONLY," Distracting Dagger"," Prince Tortheldrin Dire Maul  (N)"
+CSV_ONLY," Doom's Edge"," Zone Drop Blackwing Lair"
+CSV_ONLY," Sickle of Unyielding Strength"," Sickle of Unyielding Strength Ahn'Qiraj"
+CSV_ONLY," Ossirian's Binding"," Ossirian the Unscarred Ruins of Ahn'Qiraj"
+CSV_ONLY," Dreadnaught Bracers"," Dreadnaught Bracers Naxxramas"
+CSV_ONLY," Heavy Spiked Mace"," Vendors"
+CSV_ONLY," Whitemane's Chapeau"," High Inquisitor Whitemane Scarlet Monastery"
+CSV_ONLY," Force of Will"," General Angerforge Blackrock Depths"
+CSV_ONLY," Band of Jin"," High Priestess Mar'li Zul'Gurub"
+CSV_ONLY," Blessed Qiraji Augur Staff"," Imperial Qiraji Regalia Ahn'Qiraj"
+CSV_ONLY," Iblis Blade of the Fallen Seraph"," Instructor Razuvious Naxxramas"
+CSV_ONLY," Jang'thraze the Protector"," Chief Ukorz Sandscalp Zul'Farrak"
+CSV_ONLY," Belt of Preserved Heads"," A Collection of Heads Zul'Gurub"
+CSV_ONLY," Icefury Wand"," Mage's Wand Mage"
+CSV_ONLY," Archimtiros Ring of Reckoning"," Nefarian Blackwing Lair"
+CSV_ONLY," Boots of the Fallen Hero"," Vem Ahn'Qiraj"
+CSV_ONLY," Ritssyn's Ring of Chaos"," Zone Drop Ahn'Qiraj"
+CSV_ONLY," Rune Band of Wizardry"," Lord Valthalak Blackrock Spire  (N)"
+CSV_ONLY," Helm of the Executioner"," Baron Rivendare Stratholme  (N)"
+CSV_ONLY," Mark of C'Thun"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Black Mageweave Boots"," Crafted Drop"
+CSV_ONLY," Annihilator"," Annihilator Blacksmithing"
+CSV_ONLY," Kodobone Necklace"," Bone Collector Desolace"
+CSV_ONLY," Deathdealer's Vest"," Deathdealer's Vest Ahn'Qiraj"
+CSV_ONLY," Ragefire Wand"," Mage's Wand Mage"
+CSV_ONLY," Ivycloth Bracelets"," Drop"
+CSV_ONLY," Second Wind"," Golem Lord Argelmach Blackrock Depths"
+CSV_ONLY," Maiden's Circle"," Drop"
+CSV_ONLY," Padre's Trousers"," Illyanna Ravenoak Dire Maul  (N)"
+CSV_ONLY," Wand of Qiraji Nobility"," Lord Kri Ahn'Qiraj"
+CSV_ONLY," Living Shoulders"," Living Shoulders Leatherworking"
+CSV_ONLY," Jin'do's Bag of Whammies"," Jin'do the Hexxer Zul'Gurub"
+CSV_ONLY," Deathdealer's Leggings"," Deathdealer's Leggings Ahn'Qiraj"
+CSV_ONLY," Ghoul Skin Tunic"," Zone Drop Naxxramas"
+CSV_ONLY," Sapphiron Drape"," Onyxia"
+CSV_ONLY," Cloak of Firemaw"," Firemaw Blackwing Lair"
+CSV_ONLY," Don Rigoberto's Lost Hat"," Ouro Ahn'Qiraj"
+CSV_ONLY," Massive Iron Axe"," Massive Iron Axe Blacksmithing"
+CSV_ONLY," Double-stitched Woolen Shoulders"," Double-stitched Woolen Shoulders Tailoring"
+CSV_ONLY," Icy Cloak"," Icy Cloak Tailoring"
+CSV_ONLY," Zum'rah's Vexing Cane"," Witch Doctor Zum'rah Zul'Farrak"
+CSV_ONLY," Lifegiving Gem"," Broodlord Lashlayer Blackwing Lair"
+CSV_ONLY," Guardian Gloves"," Guardian Gloves Leatherworking"
+CSV_ONLY," Monkey Ring"," Willix the Importer Razorfen Kraul"
+CSV_ONLY," Black Mageweave Gloves"," Black Mageweave Gloves Tailoring"
+CSV_ONLY," Scarlet Boots"," Zone Drop Scarlet Monastery"
+CSV_ONLY," Cloudkeeper Legplates"," Drop"
+CSV_ONLY," Boots of Valor"," Kirtonos the Herald Scholomance  (N)"
+CSV_ONLY," Kingsfall"," Kel'Thuzad Naxxramas"
+CSV_ONLY," Ironspine's Eye"," Ironspine Scarlet Monastery"
+CSV_ONLY," Nightscape Boots"," Nightscape Boots Leatherworking"
+CSV_ONLY," Illusionary Rod"," Arcanist Doan Scarlet Monastery"
+CSV_ONLY," Drakestone"," Boss Drop The Temple of Atal'Hakkar"
+CSV_ONLY," Primalist's Seal"," Bloodlord Mandokir Zul'Gurub"
+CSV_ONLY," Southsea Mojo Boots"," Southsea Shakedown Tanaris"
+CSV_ONLY," Cloak of Suturing"," Patchwerk Naxxramas"
+CSV_ONLY," Cindercloth Cloak"," Cindercloth Cloak Tailoring"
+CSV_ONLY," Claw of Chromaggus"," Chromaggus Blackwing Lair"
+CSV_ONLY," Circlet of Faith"," Circlet of Faith Naxxramas"
+CSV_ONLY," Handguards of Transcendence"," Boss Drop Blackwing Lair"
+CSV_ONLY," Staff of Dominance"," Golemagg the Incinerator Molten Core"
+CSV_ONLY," Ornate Mithril Helm"," Ornate Mithril Helm Blacksmithing"
+CSV_ONLY," Simple Britches"," Drop"
+CSV_ONLY," Enigma Circlet"," Enigma Circlet Ahn'Qiraj"
+CSV_ONLY," Band of Mending"," Zone Drop Stratholme  (N)"
+CSV_ONLY," The Butcher"," Drop"
+CSV_ONLY," Naglering"," Golem Lord Argelmach Blackrock Depths"
+CSV_ONLY," Eldritch Reinforced Legplates"," Prince Tortheldrin Dire Maul  (N)"
+CSV_ONLY," Styleen's Impeding Scarab"," Flamegor Blackwing Lair"
+CSV_ONLY," Bloodtinged Gloves"," Jin'do the Hexxer Zul'Gurub"
+CSV_ONLY," Sageblade"," Sageblade Blacksmithing"
+CSV_ONLY," Dreadnaught Helmet"," Dreadnaught Helmet Naxxramas"
+CSV_ONLY," Embossed Leather Boots"," Embossed Leather Boots Leatherworking"
+CSV_ONLY," Darktide Cape"," Keep An Eye Out Stranglethorn Vale"
+CSV_ONLY," Netherwind Pants"," Ragnaros Molten Core"
+CSV_ONLY," Obsidian Edged Blade"," Boss Drop Molten Core"
+CSV_ONLY," Totem of Sustaining"," Zone Drop Scholomance  (N)"
+CSV_ONLY," Prairie Ring"," Drop Fished"
+CSV_ONLY," Triune Amulet"," High Inquisitor Whitemane Scarlet Monastery"
+CSV_ONLY," Bloodfang Bracers"," Razorgore the Untamed Blackwing Lair"
+CSV_ONLY," Bindings of Transcendence"," Razorgore the Untamed Blackwing Lair"
+CSV_ONLY," Insightful Hood"," Cho'Rush the Observer Dire Maul  (N)"
+CSV_ONLY," Cloak of the Hakkari Worshipers"," Zone Drop Zul'Gurub"
+CSV_ONLY," Precisely Calibrated Boomstick"," Drop"
+CSV_ONLY," Chained Essence of Eranikus"," The Essence of Eranikus The Temple of Atal'Hakkar"
+CSV_ONLY," Dal'Rend's Tribal Guardian"," Warchief Rend Blackhand Blackrock Spire  (N)"
+CSV_ONLY," Dragonstalker's Helm"," Onyxia"
+CSV_ONLY," Dustwind Turban"," Moam Ruins of Ahn'Qiraj"
+CSV_ONLY," Skul's Ghastly Touch"," Skul Stratholme  (N)"
+CSV_ONLY," Armor of the Fang"," Lord Pythas Wailing Caverns"
+CSV_ONLY," Blood Ring"," Drop"
+CSV_ONLY," Star of Mystaria"," Zone Drop Stratholme  (N)"
+CSV_ONLY," Spinal Reaper"," Ragnaros Molten Core"
+CSV_ONLY," Ebon Hand"," Ebon Hand Blacksmithing"
+CSV_ONLY," Cloak of the Unseen Path"," Cloak of the Unseen Path Ahn'Qiraj"
+CSV_ONLY," Phantom Blade"," Phantom Blade Blacksmithing"
+CSV_ONLY," Bloodfang Chestpiece"," Nefarian Blackwing Lair"
+CSV_ONLY," Drake Talon Pauldrons"," Boss Drop Blackwing Lair"
+CSV_ONLY," Wand of Eternal Light"," Secret Safe Blackrock Depths  (N)"
+CSV_ONLY," Destiny"," Drop"
+CSV_ONLY," Wicked Leather Bracers"," Wicked Leather Bracers Leatherworking"
+CSV_ONLY," Arcane Crystal Pendant"," Quests"
+CSV_ONLY," Wristguards of Stability"," Boss Drop Molten Core"
+CSV_ONLY," Dragonbreath Hand Cannon"," Ebonroc Blackwing Lair"
+CSV_ONLY," Ring of Fury"," Moam Ruins of Ahn'Qiraj"
+CSV_ONLY," Ravencrest's Legacy"," Treasure of the Timeless One Silithus"
+CSV_ONLY," Idol of the Moon"," Drop"
+CSV_ONLY," Zanzil's Seal"," Bloodlord Mandokir Zul'Gurub"
+CSV_ONLY," Seal of the Gurubashi Berserker"," Zone Drop Zul'Gurub"
+CSV_ONLY," Shadoweave Robe"," Shadoweave Robe Tailoring"
+CSV_ONLY," Dreadforge Retaliator"," Emperor Dagran Thaurissan Blackrock Depths"
+CSV_ONLY," Soulseeker"," Kel'Thuzad Naxxramas"
+CSV_ONLY," Patched Leather Shoulderpads"," Drop"
+CSV_ONLY," Big Black Mace"," Big Black Mace Blacksmithing"
+CSV_ONLY," Tiger Hunter Gloves"," Tiger Mastery Stranglethorn Vale"
+CSV_ONLY," Snake Hoop"," Willix the Importer Razorfen Kraul"
+CSV_ONLY," Lok'delar Stave of the Ancient Keepers"," -"
+CSV_ONLY," Electromagnetic Gigaflux Reactivator"," Mekgineer Thermaplugg Gnomeregan"
+CSV_ONLY," Red Dragonscale Breastplate"," Red Dragonscale Breastplate Leatherworking"
+CSV_ONLY," Fetish of the Sand Reaver"," Fankriss the Unyielding Ahn'Qiraj"
+CSV_ONLY," Bright Gloves"," Drop"
+CSV_ONLY," Azure Silk Pants"," Azure Silk Pants Tailoring"
+CSV_ONLY," Expert Goldminer's Helmet"," Digmaster Shovelphlange"
+CSV_ONLY," Red Mageweave Pants"," Red Mageweave Pants Tailoring"
+CSV_ONLY," Witchblade"," Darkmaster Gandling Scholomance  (N)"
+CSV_ONLY," Flarecore Leggings"," Flarecore Leggings Tailoring"
+CSV_ONLY," Vestments of the Shifting Sands"," Kurinnaxx Ruins of Ahn'Qiraj"
+CSV_ONLY," Vanquished Tentacle of C'Thun"," C'Thun Ahn'Qiraj"
+CSV_ONLY," Zanzil's Band"," High Priest Venoxis Zul'Gurub"
+CSV_ONLY," Netherwind Crown"," Onyxia"
+CSV_ONLY," Enigma Shoulderpads"," Enigma Shoulderpads Ahn'Qiraj"
+CSV_ONLY," Star Belt"," Star Belt Tailoring"
+CSV_ONLY," Bloodfang Pants"," Ragnaros Molten Core"
+CSV_ONLY," Royal Seal of Eldre'Thalas"," The Arcanist's Cookbook Dire Maul"
+CSV_ONLY," Barb of the Sand Reaver"," Fankriss the Unyielding Ahn'Qiraj"
+CSV_ONLY," Bonescythe Helmet"," Bonescythe Helmet Naxxramas"
+CSV_ONLY," The Pacifier"," Lo'Grosh Alterac Mountains  (N)"
+CSV_ONLY," Skyshroud Leggings"," Highlord Omokk Blackrock Spire  (N)"
+CSV_ONLY," Bracers of the Eclipse"," Prince Tortheldrin Dire Maul  (N)"
+CSV_ONLY," Totem of the Storm"," Drop"
+CSV_ONLY," Heavy Woolen Gloves"," Heavy Woolen Gloves Tailoring"
+CSV_ONLY," Demon Band"," Drop"
+CSV_ONLY," Runeblade of Baron Rivendare"," Baron Rivendare Stratholme  (N)"
+CSV_ONLY," Mindtap Talisman"," Magister Kalendris Dire Maul  (N)"
+CSV_ONLY," Puissant Cape"," Azuregos"
+CSV_ONLY," Silithid Claw"," Battleguard Sartura Ahn'Qiraj"
+CSV_ONLY," Wicked Leather Headband"," Wicked Leather Headband Leatherworking"
+CSV_ONLY," Bracers of Ten Storms"," Razorgore the Untamed Blackwing Lair"
+CSV_ONLY," Whipvine Cord"," Alzzin the Wildshaper Dire Maul  (N)"
+CSV_ONLY," Dreadnaught Pauldrons"," Dreadnaught Pauldrons Naxxramas"
+CSV_ONLY," Bracers of Valor"," Zone Drop Blackrock Spire  (N)"
+CSV_ONLY," Harmonious Gauntlets"," King Gordok Dire Maul  (N)"
+CSV_ONLY," Glacial Vest"," Crafted Quest"
+CSV_ONLY," Pip's Skinner"," The Beast Blackrock Spire  (N)"
+CSV_ONLY," Heartseeker"," Heartseeker Blacksmithing"
+CSV_ONLY," Shadowcraft Pants"," Baron Rivendare Stratholme  (N)"
+CSV_ONLY," Frostfire Circlet"," Frostfire Circlet Naxxramas"
+CSV_ONLY," Shoulderpads of Faith"," Shoulderpads of Faith Naxxramas"
+CSV_ONLY," Wushoolay's Charm of Nature"," -"
+CSV_ONLY," Triad Girdle"," Boss Drop Ahn'Qiraj"
+CSV_ONLY," Andonisus Reaper of Souls"," Runed Demonic Blade Stratholme  (N)"
+CSV_ONLY," Archaedic Stone"," Archaedas Uldaman"
+CSV_ONLY," Belt of Transcendence"," Vaelastrasz the Corrupt Blackwing Lair"
+CSV_ONLY," Bloodcaller"," Hakkar Zul'Gurub"
+CSV_ONLY," Mace of Unending Life"," Mace of Unending Life Ahn'Qiraj"
+CSV_ONLY," Antenna of Invigoration"," Zone Drop Ruins of Ahn'Qiraj"
+CSV_ONLY," Soft-soled Linen Boots"," Soft-soled Linen Boots Tailoring"
+CSV_ONLY," Dagger of Veiled Shadows"," Dagger of Veiled Shadows Ahn'Qiraj"
+CSV_ONLY," Handstitched Linen Britches"," Handstitched Linen Britches Tailoring"
+CSV_ONLY," Crystal Starfire Medallion"," Drop Fished"
+CSV_ONLY," Mutant Scale Breastplate"," Mutanus the Devourer Wailing Caverns"
+CSV_ONLY," Lead Band"," Drop"
+CSV_ONLY," Wyrmhide Spaulders"," A Taste of Flame Blackrock Depths"
+CSV_ONLY," Netherwind Gloves"," Boss Drop Blackwing Lair"
+CSV_ONLY," Faith Healer's Boots"," Warchief Rend Blackhand Blackrock Spire  (N)"
+CSV_ONLY," Plagueheart Circlet"," Plagueheart Circlet Naxxramas"
+CSV_ONLY," Mining Pick"," Quest Vendor"
+CSV_ONLY," Corsair's Overshirt"," Edwin VanCleef The Deadmines"
+CSV_ONLY," Sword of Zeal"," Drop"
+CSV_ONLY," Loomguard Armbraces"," Kirtonos the Herald Scholomance  (N)"
+CSV_ONLY," Seal of Jin"," High Priest Thekal Zul'Gurub"
+CSV_ONLY," Talon of Furious Concentration"," Moam Ruins of Ahn'Qiraj"
+CSV_ONLY," Shadow Wand"," Drop"
+CSV_ONLY," Darkwood Fishing Pole"," -"
+CSV_ONLY," Whirlwind Warhammer"," Whirlwind Weapon Warrior"
+CSV_ONLY," Darkweave Breeches"," Drop"
+CSV_ONLY," Shadowcraft Bracers"," Drop"
+CSV_ONLY," Huntsman's Harpoon"," Isalien Dire Maul  (N)"
+CSV_ONLY," Totem of Rage"," Magmus Blackrock Depths  (N)"
+CSV_ONLY," Shadowblade"," Drop"
+CSV_ONLY," Umbral Wand"," Drop"
+CSV_ONLY," Aegis of the Scarlet Commander"," Scarlet Commander Mograine Scarlet Monastery"
+CSV_ONLY," Gurubashi Dwarf Destroyer"," Hakkar Zul'Gurub"
+CSV_ONLY," Dreadnaught Breastplate"," Dreadnaught Breastplate Naxxramas"
+CSV_ONLY," Skycaller"," Drop"
+CSV_ONLY," Nemesis Belt"," Vaelastrasz the Corrupt Blackwing Lair"
+CSV_ONLY," Ebony Flame Gloves"," Ebonroc Blackwing Lair"
+CSV_ONLY," Manslayer of the Qiraji"," General Rajaxx Ruins of Ahn'Qiraj"
+CSV_ONLY," Royal Qiraji Belt"," Emperor Vek'lor Ahn'Qiraj"
+CSV_ONLY," Vest of Swift Execution"," Lord Kri Ahn'Qiraj"
+CSV_ONLY," The Rockpounder"," Archaedas Uldaman"
+CSV_ONLY," Hands of Power"," Quartermaster Zigris Blackrock Spire  (N)"
+CSV_ONLY," Breastplate of Valor"," General Drakkisath Blackrock Spire  (N)"
+CSV_ONLY," Primal Batskin Bracers"," Primal Batskin Bracers Leatherworking"
+CSV_ONLY," Icebane Breastplate"," Crafted Quest"
+CSV_ONLY," Heavy Woolen Pants"," Heavy Woolen Pants Tailoring"
+CSV_ONLY," Fleshhide Shoulders"," Glutton Razorfen Downs"
+CSV_ONLY," Lord Alexander's Battle Axe"," Drop"
+CSV_ONLY," Gauntlets of Ten Storms"," Boss Drop Blackwing Lair"
+CSV_ONLY," Blastershot Launcher"," Golemagg the Incinerator Molten Core"
+CSV_ONLY," Tempestria's Frozen Necklace"," Princess Tempestria Winterspring  (N)"
+CSV_ONLY," Shackles of the Unscarred"," Ossirian the Unscarred Ruins of Ahn'Qiraj"
+CSV_ONLY," Ring of Faith"," Kel'Thuzad Naxxramas"
+CSV_ONLY," Failed Flying Experiment"," Rescue OOX-22/FE! Feralas"
+CSV_ONLY," Black Dragonscale Boots"," Black Dragonscale Boots Leatherworking"
+CSV_ONLY," Salamander Scale Pants"," Boss Drop Molten Core"
+CSV_ONLY," Razorsteel Shoulders"," Quests"
+CSV_ONLY," Grizzled Pelt"," Quests"
+CSV_ONLY," Leggings of Apocalypse"," Four Horsemen Chest Naxxramas"
+CSV_ONLY," Kentic Amice"," High Interrogator Gerstahn Blackrock Depths"
+CSV_ONLY," Blade of the Titans"," Drop"
+CSV_ONLY," Helm of Wrath"," Onyxia"
+CSV_ONLY," Fire Wand"," Drop"
+CSV_ONLY," Searing Blade"," Drop"
+CSV_ONLY," The Untamed Blade"," Razorgore the Untamed Blackwing Lair"
+CSV_ONLY," Treads of the Wandering Nomad"," Zone Drop Ruins of Ahn'Qiraj"
+CSV_ONLY," Tome of Divine Right"," Mor Grayhoof Blackrock Spire  (N)"
+CSV_ONLY," Monogrammed Sash"," Mok'rash Stranglethorn Vale  (N)"
+CSV_ONLY," Imperial Plate Bracers"," Imperial Plate Bracers Blacksmithing"
+CSV_ONLY," Jaina's Firestarter"," Drop"
+CSV_ONLY," Flameguard Gauntlets"," Boss Drop Molten Core"
+CSV_ONLY," Dragonfang Blade"," Vaelastrasz the Corrupt Blackwing Lair"
+CSV_ONLY," The Hexxer's Cover"," Jin'do the Hexxer Zul'Gurub"
+CSV_ONLY," Fury Visor"," Quests"
+CSV_ONLY," Defender of the Timbermaw"," The Root of All Evil Timbermaw Hold"
+CSV_ONLY," Brigam Girdle"," General Drakkisath Blackrock Spire  (N)"
+CSV_ONLY," Stoneskin Gargoyle Cape"," Stonespine Stratholme  (N)"
+CSV_ONLY," Banshee Finger"," Baroness Anastari Stratholme  (N)"
+CSV_ONLY," Subterranean Cape"," Taragaman the Hungerer Ragefire Chasm"
+CSV_ONLY," Gauntlets of Valor"," Ramstein the Gorger Stratholme  (N)"
+CSV_ONLY," Dragonstalker's Legguards"," Ragnaros Molten Core"
+CSV_ONLY," Wolffear Harness"," Drop"
+CSV_ONLY," Magister's Belt"," Drop"
+CSV_ONLY," Red Dragonscale Protector"," Vaelastrasz the Corrupt Blackwing Lair"
+CSV_ONLY," Ritssyn's Wand of Bad Mojo"," Baron Rivendare Stratholme  (N)"
+CSV_ONLY," Gloves of the Fang"," Druid of the Fang Wailing Caverns"
+CSV_ONLY," Coral Band"," Drop"
+CSV_ONLY," Dragonstalker's Spaulders"," Chromaggus Blackwing Lair"
+CSV_ONLY," Rod of the Ogre Magi"," Zone Drop Dire Maul  (N)"
+CSV_ONLY," Zandalar Madcap's Mantle"," Paragons of Power: The Madcap's Mantle Zul'Gurub"
+CSV_ONLY," Slime Kickers"," Buru the Gorger Ruins of Ahn'Qiraj"
+CSV_ONLY," Cloak of the Golden Hive"," Princess Huhuran Ahn'Qiraj"
+CSV_ONLY," The End of Dreams"," Grobbulus Naxxramas"
+CSV_ONLY," Shimmering Trousers"," Drop Fished"
+CSV_ONLY," Dragon's Call"," Shade of Eranikus The Temple of Atal'Hakkar"
+CSV_ONLY," Lunar Wand"," Drop"
+CSV_ONLY," Chromatic Gauntlets"," Chromatic Gauntlets Leatherworking"
+CSV_ONLY," Elementium Reinforced Bulwark"," Chromaggus Blackwing Lair"
+CSV_ONLY," Earthweave Cloak"," Volunteer's Battlegear Silithus"
+CSV_ONLY," Spectral Necklace"," Drop Fished"
+CSV_ONLY," Hands of the Exalted Herald"," Boss Drop Blackrock Depths  (N)"
+CSV_ONLY," Sublime Wristguards"," Boss Drop Dire Maul"
+CSV_ONLY," Luffa"," Quest Vendor"
+CSV_ONLY," Angelista's Grasp"," Chromaggus Blackwing Lair"
+CSV_ONLY," Primal Batskin Jerkin"," Primal Batskin Jerkin Leatherworking"
+CSV_ONLY," Totem of Life"," Fankriss the Unyielding Ahn'Qiraj"
+CSV_ONLY," Robe of the Magi"," Drop"
+CSV_ONLY," Herbalist's Gloves"," Herbalist's Gloves Leatherworking"
+CSV_ONLY," Blackened Defias Leggings"," Zone Drop The Deadmines"
+CSV_ONLY," Signet Ring of the Bronze Dragonflight"," Quests Tanaris"
+CSV_ONLY," Boreal Mantle"," Warder Stilgiss Blackrock Depths"
+CSV_ONLY," Barbarous Blade"," King Gordok Dire Maul  (N)"
+CSV_ONLY," Charm of the Shifting Sands"," The Fall of Ossirian Ruins of Ahn'Qiraj"
+CSV_ONLY," Bonescythe Pauldrons"," Bonescythe Pauldrons Naxxramas"
+CSV_ONLY," Agile Boots"," Drop Vendor"
+CSV_ONLY," Hazza'rah's Charm of Magic"," -"
+CSV_ONLY," Bonescythe Bracers"," Bonescythe Bracers Naxxramas"
+CSV_ONLY," Short Ash Bow"," Drop Fished"
+CSV_ONLY," Assassination Blade"," Drop"
+CSV_ONLY," Arena Master"," Arena Treasure Chest Stranglethorn Vale"
+CSV_ONLY," Libram of Hope"," Isalien Dire Maul  (N)"
+CSV_ONLY," Necklace of Necropsy"," Heigan the Unclean Naxxramas"
+CSV_ONLY," Silk Headband"," Silk Headband Tailoring"
+CSV_ONLY," Band of the Unicorn"," Drop"
+CSV_ONLY," Spirit of Aquementas"," Quest Vendor"
+CSV_ONLY," Stockade Pauldrons"," Drop"
+CSV_ONLY," Berserker Bracers"," Vendors"
+CSV_ONLY," Stinger of Ayamiss"," Ayamiss the Hunter Ruins of Ahn'Qiraj"
+CSV_ONLY," Talisman of Ascendance"," Quests Eastern Plaguelands"
+CSV_ONLY," Soulstring"," Four Horsemen Chest Naxxramas"
+CSV_ONLY," Blackbone Wand"," Vendors"
+CSV_ONLY," Heartseeking Crossbow"," Drop"
+CSV_ONLY," The Immovable Object"," Vendors"
+CSV_ONLY," Firemaw's Clutch"," Firemaw Blackwing Lair"
+CSV_ONLY," Zandalar Confessor's Bindings"," Paragons of Power: The Confessor's Bindings Zul'Gurub"
+CSV_ONLY," Jin'do's Judgement"," Jin'do the Hexxer Zul'Gurub"
+CSV_ONLY," Gloves of Dark Wisdom"," Ossirian the Unscarred Ruins of Ahn'Qiraj"
+CSV_ONLY," Qiraji Sacrificial Dagger"," Kurinnaxx Ruins of Ahn'Qiraj"
+CSV_ONLY," Serathil"," Drop"
+CSV_ONLY," Tome of the Ice Lord"," Vendors"
+CSV_ONLY," Gavel of Infinite Wisdom"," Gavel of Infinite Wisdom Ahn'Qiraj"
+CSV_ONLY," Bright Bracers"," Drop Fished"
+CSV_ONLY," Green Iron Leggings"," Green Iron Leggings Blacksmithing"
+CSV_ONLY," Helm of Valor"," Darkmaster Gandling Scholomance  (N)"
+CSV_ONLY," Brightly Glowing Stone"," King Gordok Dire Maul  (N)"
+CSV_ONLY," Zandalar Vindicator's Breastplate"," Paragons of Power: The Vindicator's Breastplate Zul'Gurub"
+CSV_ONLY," Betrayer's Boots"," High Priest Thekal Zul'Gurub"
+CSV_ONLY," Fang of Venoxis"," High Priest Venoxis Zul'Gurub"
+CSV_ONLY," Icy Scale Breastplate"," Crafted Quest"
+CSV_ONLY," Vice Grips"," Antu'sul Zul'Farrak"
+CSV_ONLY," Conjurer's Bracers"," Drop"
+CSV_ONLY," Lil Timmy's Peashooter"," Drop"
+CSV_ONLY," Belt of Valor"," Drop"
+CSV_ONLY," Southwind Helm"," Moam Ruins of Ahn'Qiraj"
+CSV_ONLY," Hatchet of Sundered Bone"," Noth the Plaguebringer Naxxramas"
+CSV_ONLY," Stinging Viper"," Lord Pythas Wailing Caverns"
+CSV_ONLY," Dusky Belt"," Dusky Belt Leatherworking"
+CSV_ONLY," Battlechaser's Greaves"," Zone Drop Blackrock Depths  (N)"
+CSV_ONLY," Bristlebark Amice"," Drop"
+CSV_ONLY," Magister's Bindings"," Zone Drop Blackrock Spire  (N)"
+CSV_ONLY," Boots of Transcendence"," Broodlord Lashlayer Blackwing Lair"
+CSV_ONLY," Runed Stygian Leggings"," Runed Stygian Leggings Tailoring"
+CSV_ONLY," Falcon's Hook"," Drop"
+CSV_ONLY," Ivycloth Cloak"," Drop"
+CSV_ONLY," Breastplate of the Chromatic Flight"," Breastplate of the Chromatic Flight Western Plaguelands"
+CSV_ONLY," Judgement Crown"," Onyxia"
+CSV_ONLY," Hyper-Radiant Flame Reflector"," Crafted Vendor"
+CSV_ONLY," Bone Slicing Hatchet"," Maleki the Pallid Stratholme  (N)"
+CSV_ONLY," Dragon's Touch"," Flamegor Blackwing Lair"
+CSV_ONLY," Twilight Cultist Robe"," Zone Drop Silithus  (N)"
+CSV_ONLY," Elemental Attuned Blade"," Sack of Spoils"
+CSV_ONLY," Sandals of Faith"," Sandals of Faith Naxxramas"
+CSV_ONLY," Bashguuder"," Ghok Bashguud Blackrock Spire  (N)"
+CSV_ONLY," Sash of Mercy"," Drop"
+CSV_ONLY," Pauldrons of Transcendence"," Chromaggus Blackwing Lair"
+CSV_ONLY," Forest's Embrace"," Quests"
+CSV_ONLY," Atiesh Greatstaff of the Guardian"," Atiesh Greatstaff of the Guardian Legendary"
+CSV_ONLY," Shield of Condemnation"," Kel'Thuzad Naxxramas"
+CSV_ONLY," Panther Hunter Leggings"," Panther Mastery Stranglethorn Vale"
+CSV_ONLY," Stronghold Gauntlets"," Stronghold Gauntlets Blacksmithing"
+CSV_ONLY," Battleborn Armbraces"," Warchief Rend Blackhand Blackrock Spire  (N)"
+CSV_ONLY," Ramstein's Lightning Bolts"," Ramstein the Gorger Stratholme  (N)"
+CSV_ONLY," Bloodmail Boots"," Zone Drop Scholomance  (N)"
+CSV_ONLY," Aurastone Hammer"," Garr Molten Core"
+CSV_ONLY," Spineshatter"," Razorgore the Untamed Blackwing Lair"
+CSV_ONLY," Gloves of the Pathfinder"," Winterfall Activity Timbermaw Hold"
+CSV_ONLY," Band of Vaulted Secrets"," Band of Vaulted Secrets Ahn'Qiraj"
+CSV_ONLY," The Eye of Nerub"," Loatheb Naxxramas"
+CSV_ONLY," Keller's Girdle"," Drop"
+CSV_ONLY," Medicine Staff"," Drop Fished"
+CSV_ONLY," Seer's Belt"," Drop Fished"
+CSV_ONLY," Sizzle Stick"," Deviate Eradication Wailing Caverns"
+CSV_ONLY," X'caliboar"," Ragglesnout Razorfen Downs"
+CSV_ONLY," Argent Defender"," The Argent Hold Eastern Plaguelands"
+CSV_ONLY," Tome of Knowledge"," Archivist Galford Stratholme  (N)"
+CSV_ONLY," Zandalar Illusionist's Wraps"," Paragons of Power: The Illusionist's Wraps Zul'Gurub"
+CSV_ONLY," Ancient Hakkari Manslayer"," Hakkar Zul'Gurub"
+CSV_ONLY," Atiesh Greatstaff of the Guardian"," Atiesh Greatstaff of the Guardian Legendary"
+CSV_ONLY," Azure Silk Vest"," Azure Silk Vest Tailoring"
+CSV_ONLY," Nightscape Shoulders"," Nightscape Shoulders Leatherworking"
+CSV_ONLY," Elder Wizard's Mantle"," Drop"
+CSV_ONLY," Bloodfang Belt"," Vaelastrasz the Corrupt Blackwing Lair"
+CSV_ONLY," Tome of Shadow Force"," Vendors"
+CSV_ONLY," Band of Unanswered Prayers"," Anub'Rekhan Naxxramas"
+CSV_ONLY," Night Reaver"," Zone Drop Shadowfang Keep"
+CSV_ONLY," Taran Icebreaker"," Drop"
+CSV_ONLY," Icemetal Barbute"," Amnennar the Coldbringer Razorfen Downs"
+CSV_ONLY," Meadow Ring"," Drop"
+CSV_ONLY," Draconian Deflector"," Zone Drop Blackrock Spire  (N)"
+CSV_ONLY," Primalist's Band"," High Priestess Jeklik Zul'Gurub"
+CSV_ONLY," Ravenholdt Slicer"," The Perfect Poison Silithus"
+CSV_ONLY," Frostfire Robe"," Frostfire Robe Naxxramas"
+CSV_ONLY," Plagueheart Shoulderpads"," Plagueheart Shoulderpads Naxxramas"
+CSV_ONLY," Hunter's Muzzle Loader"," Drop Fished"
+CSV_ONLY," Azora's Will"," Drop"
+CSV_ONLY," Lightforge Spaulders"," The Beast Blackrock Spire  (N)"
+CSV_ONLY," Branded Leather Bracers"," High Inquisitor Fairbanks Scarlet Monastery"
+CSV_ONLY," Hook of the Master Angler"," Master Angler Fishing"
+CSV_ONLY," The Lost Kris of Zedd"," Zone Drop Ruins of Ahn'Qiraj"
+CSV_ONLY," Obsidian Mail Tunic"," Obsidian Mail Tunic Blacksmithing"
+CSV_ONLY," Might of the Tribe"," Zone Drop Zul'Gurub"
+CSV_ONLY," Eye of Flame"," Drop"
+CSV_ONLY," Dusky Bracers"," Dusky Bracers Leatherworking"
+CSV_ONLY," Blackened Defias Belt"," Captain Greenskin The Deadmines"
+CSV_ONLY," Carapace of Tuten'kash"," Tuten'kash Razorfen Downs"
+CSV_ONLY," Thunderwood"," Drop"
+CSV_ONLY," Beaststalker's Bindings"," Drop"
+CSV_ONLY," Belt of Ten Storms"," Vaelastrasz the Corrupt Blackwing Lair"
+CSV_ONLY," Gatorbite Axe"," Rotgrip Maraudon"
+CSV_ONLY," Peacekeeper Gauntlets"," Hakkar Zul'Gurub"
+CSV_ONLY," Zulian Headdress"," Zone Drop Zul'Gurub"
+CSV_ONLY," The Castigator"," Thaddius Naxxramas"
+CSV_ONLY," Barkeeper's Cloak"," Raptor Horns The Barrens"
+CSV_ONLY," Celestial Orb"," Celestial Power Mage"
+CSV_ONLY," Tough Scorpid Breastplate"," Tough Scorpid Breastplate Leatherworking"
+CSV_ONLY," Blackened Defias Gloves"," Zone Drop The Deadmines"
+CSV_ONLY," Nightslayer Shoulder Pads"," Sulfuron Harbinger Molten Core"
+CSV_ONLY," Drillborer Disk"," Garr Molten Core"
+CSV_ONLY," Mugger's Belt"," Captain Kromcrush Dire Maul  (N)"
+CSV_ONLY," Crimson Felt Hat"," Magistrate Barthilas Stratholme  (N)"
+CSV_ONLY," Wristguards of True Flight"," Boss Drop Molten Core  (N)"
+CSV_ONLY," Soul Corrupter's Necklace"," Hakkar Zul'Gurub"
+CSV_ONLY," Signet Ring of the Bronze Dragonflight"," The Path of the Conqueror Tanaris"
+CSV_ONLY," Dreadnaught Legplates"," Dreadnaught Legplates Naxxramas"
+CSV_ONLY," Heavy Shortbow"," Drop Fished"
+CSV_ONLY," Embossed Leather Gloves"," Embossed Leather Gloves Leatherworking"
+CSV_ONLY," Blackvenom Blade"," Rohh the Silent Redridge Mountains"
+CSV_ONLY," Prospector Axe"," Drop"
+CSV_ONLY," Cloudrunner Girdle"," Quartermaster Zigris Blackrock Spire  (N)"
+CSV_ONLY," Black Dragonscale Breastplate"," Black Dragonscale Breastplate Leatherworking"
+CSV_ONLY," Helm of Domination"," Ossirian the Unscarred Ruins of Ahn'Qiraj"
+CSV_ONLY," Plagueheart Robe"," Plagueheart Robe Naxxramas"
+CSV_ONLY," Atiesh Greatstaff of the Guardian"," Atiesh Greatstaff of the Guardian Legendary"
+CSV_ONLY," The Face of Death"," Sapphiron Naxxramas"
+CSV_ONLY," Killmaim"," Drop"
+CSV_ONLY," Bonecrusher"," Quests Dire Maul"
+CSV_ONLY," Natural Alignment Crystal"," Firemaw Blackwing Lair"
+CSV_ONLY," Band of Veiled Shadows"," Band of Veiled Shadows Ahn'Qiraj"
+CSV_ONLY," Blooddrenched Mask"," Zone Drop Zul'Gurub"
+CSV_ONLY," Elite Shoulders"," Vendors"
+CSV_ONLY," Viridian Band"," Drop Fished"
+CSV_ONLY," Silkstream Cuffs"," Book of the Ancients Desolace"
+CSV_ONLY," Arcanist Crown"," Garr Molten Core"
+CSV_ONLY," Forest Stalker's Bracers"," Vendors"
+CSV_ONLY," Stoneslayer"," Archaedas Uldaman"
+CSV_ONLY," Big Bad Pauldrons"," Chief Ukorz Sandscalp Zul'Farrak"
+CSV_ONLY," Bandit Bracers"," Drop Fished"
+CSV_ONLY," Dragonclaw Ring"," Extinguishing the Idol Razorfen Downs"
+CSV_ONLY," Buccaneer's Bracers"," Drop Fished"
+CSV_ONLY," Magister's Boots"," Hearthsinger Forresten Stratholme  (N)"
+CSV_ONLY," Devout Mantle"," Solakar Flamewreath Blackrock Spire  (N)"
+CSV_ONLY," Gutgore Ripper"," Garr Molten Core"
+CSV_ONLY," Duskbat Drape"," Quests"
+CSV_ONLY," Robes of Servitude"," Quests"
+CSV_ONLY," Garb of Royal Ascension"," Zone Drop Ahn'Qiraj"
+CSV_ONLY," Shimmering Gloves"," Drop"
+CSV_ONLY," Linken's Boomerang"," Quest Vendor"
+CSV_ONLY," Felcloth Shoulders"," Felcloth Shoulders Tailoring"
+CSV_ONLY," Choker of Enlightenment"," Boss Drop Molten Core"
+CSV_ONLY," Icy Tomb Spaulders"," Zone Drop Scholomance  (N)"
+CSV_ONLY," Robe of Volatile Power"," Boss Drop Molten Core"
+CSV_ONLY," Ternary Mantle"," Boss Drop Ahn'Qiraj"
+CSV_ONLY," Marksman's Girdle"," Urok Doomhowl Blackrock Spire  (N)"
+CSV_ONLY," Green Leather Armor"," Green Leather Armor Leatherworking"
+CSV_ONLY," Embrace of the Lycan"," Chief Ukorz Sandscalp Zul'Farrak"
+CSV_ONLY," Shadoweave Shoulders"," Shadoweave Shoulders Tailoring"
+CSV_ONLY," Omnicast Boots"," Golem Lord Argelmach Blackrock Depths"
+CSV_ONLY," Merciless Axe"," Vendors"
+CSV_ONLY," Blackmist Armguards"," The Beast Blackrock Spire  (N)"
+CSV_ONLY," Zealot Blade"," Drop"
+CSV_ONLY," Speedsteel Rapier"," Drop"
+CSV_ONLY," Dreadmist Bracers"," Zone Drop Blackrock Spire  (N)"
+CSV_ONLY," Dragonstalker's Breastplate"," Nefarian Blackwing Lair"
+CSV_ONLY," Will of the Martyr"," Aurius' Reckoning Stratholme"
+CSV_ONLY," Master Hunter's Rifle"," Big Game Hunter Stranglethorn Vale"
+CSV_ONLY," The Burrower's Shell"," Ouro Ahn'Qiraj"
+DB_ONLY,Bent Staff,
+DB_ONLY,Worn Shortsword,
+DB_ONLY,Recruits Pants,
+DB_ONLY,Worn Mace,
+DB_ONLY,Recruits Shirt,
+DB_ONLY,Worn Axe,
+DB_ONLY,Recruits Boots,
+DB_ONLY,Squires Boots,
+DB_ONLY,Squires Pants,
+DB_ONLY,Neophytes Boots,
+DB_ONLY,Footpads Shirt,
+DB_ONLY,Squires Shirt,
+DB_ONLY,Footpads Shoes,
+DB_ONLY,Apprentices Boots,
+DB_ONLY,Neophytes Pants,
+DB_ONLY,Apprentices Robe,
+DB_ONLY,Footpads Pants,
+DB_ONLY,Neophytes Shirt,
+DB_ONLY,Acolytes Shoes,
+DB_ONLY,Layered Tunic,
+DB_ONLY,Acolytes Robe,
+DB_ONLY,Dwarven Leather Pants,
+DB_ONLY,Dwarven Cloth Britches,
+DB_ONLY,Soft Fur-Lined Shoes,
+DB_ONLY,Dirty Leather Vest,
+DB_ONLY,Deprecated Rogues Vest,
+DB_ONLY,Thug Pants,
+DB_ONLY,Trappers Shirt,
+DB_ONLY,Brawlers Boots,
+DB_ONLY,Deprecated War Harness,
+DB_ONLY,Thug Boots,
+DB_ONLY,Brawlers Pants,
+DB_ONLY,Rugged Trappers Boots,
+DB_ONLY,Primitive Kilt,
+DB_ONLY,Monster - Shield Stormwind Guard,
+DB_ONLY,Primitive Mantle,
+DB_ONLY,Rugged Trappers Shirt,
+DB_ONLY,Rugged Trappers Pants,
+DB_ONLY,Tattered Cloth Boots,
+DB_ONLY,Thick Cloth Vest,
+DB_ONLY,Tattered Cloth Pants,
+DB_ONLY,Tattered Cloth Vest,
+DB_ONLY,Thick Cloth Gloves,
+DB_ONLY,Dirty Leather Pants,
+DB_ONLY,Thick Cloth Pants,
+DB_ONLY,Dirty Leather Boots,
+DB_ONLY,Thick Cloth Shoes,
+DB_ONLY,Cured Leather Gloves,
+DB_ONLY,Cured Leather Pants,
+DB_ONLY,Cured Leather Boots,
+DB_ONLY,Cured Leather Armor,
+DB_ONLY,Scalemail Vest,
+DB_ONLY,Scalemail Boots,
+DB_ONLY,Scalemail Pants,
+DB_ONLY,Rabbit Handler Gloves,
+DB_ONLY,Brawler Gloves,
+DB_ONLY,Bracers of the Peoples Militia,
+DB_ONLY,Scalemail Gloves,
+DB_ONLY,Dirty Leather Gloves,
+DB_ONLY,Notched Shortsword,
+DB_ONLY,Thunderbrews Boot Flask,
+DB_ONLY,Dragonmaw Shortsword,
+DB_ONLY,Lord Brandons Tabard (Test),
+DB_ONLY,Shortsword of Vengeance,
+DB_ONLY,Tunnel Pick,
+DB_ONLY,Kobold Excavation Pick,
+DB_ONLY,Flanged Mace,
+DB_ONLY,Ice-Covered Bracers,
+DB_ONLY,Lumberjack Axe,
+DB_ONLY,Long Bo Staff,
+DB_ONLY,Vendetta,
+DB_ONLY,Gnarled Ash Staff,
+DB_ONLY,Rough Leather Vest,
+DB_ONLY,Knitted Tunic,
+DB_ONLY,Stone Gnoll Hammer,
+DB_ONLY,Knitted Pants,
+DB_ONLY,Rough Leather Gloves,
+DB_ONLY,Rough Leather Pants,
+DB_ONLY,Stout Battlehammer,
+DB_ONLY,Rough Leather Boots,
+DB_ONLY,Foresters Axe,
+DB_ONLY,Test Fire Sword,
+DB_ONLY,Knitted Gloves,
+DB_ONLY,Knitted Sandals,
+DB_ONLY,Small Hand Blade,
+DB_ONLY,Slicer Blade,
+DB_ONLY,Heavy Weave Gloves,
+DB_ONLY,Heavy Weave Pants,
+DB_ONLY,Heavy Weave Shoes,
+DB_ONLY,Heavy Weave Armor,
+DB_ONLY,Wicked Blackjack,
+DB_ONLY,Riverpaw Leather Vest,
+DB_ONLY,Brutish Riverpaw Axe,
+DB_ONLY,Silver Defias Belt,
+DB_ONLY,Chainmail Gloves,
+DB_ONLY,Chainmail Armor,
+DB_ONLY,Chainmail Pants,
+DB_ONLY,Tanned Leather Jerkin,
+DB_ONLY,Quarter Staff,
+DB_ONLY,Cutlass,
+DB_ONLY,Tanned Leather Gloves,
+DB_ONLY,Chainmail Boots,
+DB_ONLY,Tanned Leather Boots,
+DB_ONLY,Mace,
+DB_ONLY,Fine Cloth Shirt,
+DB_ONLY,Cavaliers Boots,
+DB_ONLY,Tanned Leather Pants,
+DB_ONLY,Hatchet,
+DB_ONLY,Leaden Mace,
+DB_ONLY,Knightly Longsword,
+DB_ONLY,Dazzling Longsword,
+DB_ONLY,Runed Ring,
+DB_ONLY,Gloom Reaper,
+DB_ONLY,Worn Wooden Buckler,
+DB_ONLY,Monks Staff,
+DB_ONLY,Rockslicer,
+DB_ONLY,Staff of Horrors,
+DB_ONLY,Ardent Custodian,
+DB_ONLY,Black Metal Shortsword,
+DB_ONLY,Black Metal Axe,
+DB_ONLY,Gnoll Casting Gloves,
+DB_ONLY,Naga Battle Gloves,
+DB_ONLY,Venom Web Fang,
+DB_ONLY,Madwolf Bracers,
+DB_ONLY,Tan Leather Shoulderpads (Test),
+DB_ONLY,Black Mail Shoulderpads of might (Test),
+DB_ONLY,Wicked Spiked Mace,
+DB_ONLY,Huge Ogre Sword,
+DB_ONLY,Large Ogre Chain Armor,
+DB_ONLY,Silver Mail Shoulderpads (Test),
+DB_ONLY,Plate Shoulderpad (Test),
+DB_ONLY,Ironwood Treebranch,
+DB_ONLY,Flail,
+DB_ONLY,Long Staff,
+DB_ONLY,Dacian Falx,
+DB_ONLY,Double Axe,
+DB_ONLY,Longsword,
+DB_ONLY,Night Watch Shortsword,
+DB_ONLY,Midnight Mace,
+DB_ONLY,Battle Axe,
+DB_ONLY,Maul,
+DB_ONLY,Stalvans Reaper,
+DB_ONLY,Black Duskwood Staff,
+DB_ONLY,Shadow Sword,
+DB_ONLY,Nature Sword,
+DB_ONLY,Red Linen Sash,
+DB_ONLY,Ring of Righteous Flame (TEST),
+DB_ONLY,Compact Hammer,
+DB_ONLY,Sharp Axe,
+DB_ONLY,Well-Used Sword,
+DB_ONLY,Chows Blade of DOOM! (Test),
+DB_ONLY,Gnarled Short Staff,
+DB_ONLY,Defias Mage Ring,
+DB_ONLY,Monster - Item Fishing Pole,
+DB_ONLY,Ring of Pure Silver,
+DB_ONLY,Totem of Infliction,
+DB_ONLY,Solid Metal Club,
+DB_ONLY,Rod of the Sleepwalker,
+DB_ONLY,Militia Quarterstaff,
+DB_ONLY,Belt of the Peoples Militia,
+DB_ONLY,Militia Shortsword,
+DB_ONLY,Weather-Worn Boots,
+DB_ONLY,Dwarven Explorers Monocle (Test),
+DB_ONLY,Pirates Patch (Test),
+DB_ONLY,Well-Stitched Robe,
+DB_ONLY,Graysons Torch,
+DB_ONLY,Blackskull Shield,
+DB_ONLY,Elastic Wristguards,
+DB_ONLY,Overseers Cloak,
+DB_ONLY,Claymore,
+DB_ONLY,Overseers Ring,
+DB_ONLY,Giant Mace,
+DB_ONLY,Bastard Sword,
+DB_ONLY,Kobold Mining Shovel,
+DB_ONLY,Tabar,
+DB_ONLY,Large Wooden Shield,
+DB_ONLY,Brass-Studded Bracers,
+DB_ONLY,Murphstar,
+DB_ONLY,Gnoll Punisher,
+DB_ONLY,Lupine Axe,
+DB_ONLY,Dull Heater Shield,
+DB_ONLY,Aegis of Stormwind,
+DB_ONLY,Gnoll War Harness,
+DB_ONLY,Frost Bracers,
+DB_ONLY,Support Girdle,
+DB_ONLY,Gnoll Kindred Bracers,
+DB_ONLY,The Green Tower,
+DB_ONLY,Heavy Gnoll War Club,
+DB_ONLY,Redridge Machete,
+DB_ONLY,Wall Shield,
+DB_ONLY,Bind On Use Test Item,
+DB_ONLY,JLeCraft Test Item,
+DB_ONLY,Lesser Firestone (DEPRECATED),
+DB_ONLY,Headbasher,
+DB_ONLY,Brain Hacker,
+DB_ONLY,Cloaked Hood,
+DB_ONLY,Deputy Chain Coat,
+DB_ONLY,Finely Woven Cloak,
+DB_ONLY,Forest Chain,
+DB_ONLY,Scorpion Sting,
+DB_ONLY,Fire Hardened Buckler,
+DB_ONLY,Lesser Belt of the Spire,
+DB_ONLY,Blackrock Mace,
+DB_ONLY,Butchers Cleaver,
+DB_ONLY,Giant Tarantula Fang,
+DB_ONLY,Lesser Staff of the Spire,
+DB_ONLY,Robes of the Shadowcaster,
+DB_ONLY,Sparkmetal Coif,
+DB_ONLY,Riding Gloves,
+DB_ONLY,Lei of Lilies,
+DB_ONLY,Black Whelp Gloves,
+DB_ONLY,Ghoul Fingers,
+DB_ONLY,Hardened Root Staff,
+DB_ONLY,Wolfmane Wristguards,
+DB_ONLY,Bridgeworkers Gloves,
+DB_ONLY,Smiths Trousers,
+DB_ONLY,Ring of Iron Will,
+DB_ONLY,Lion-Stamped Gloves,
+DB_ONLY,Buckskin Cape,
+DB_ONLY,Stormwind Chain Gloves,
+DB_ONLY,Fingerbone Bracers,
+DB_ONLY,Ragged Leather Vest,
+DB_ONLY,Ragged Leather Pants,
+DB_ONLY,Ragged Leather Bracers,
+DB_ONLY,Frayed Robe,
+DB_ONLY,Frayed Pants,
+DB_ONLY,Ragged Leather Boots,
+DB_ONLY,Frayed Cloak,
+DB_ONLY,Ragged Cloak,
+DB_ONLY,Ragged Leather Belt,
+DB_ONLY,Ragged Leather Gloves,
+DB_ONLY,Frayed Shoes,
+DB_ONLY,Frayed Gloves,
+DB_ONLY,Dull Blade,
+DB_ONLY,Stone Tomahawk,
+DB_ONLY,Kobold Mining Mallet,
+DB_ONLY,Apprentices Pants,
+DB_ONLY,Crooked Staff,
+DB_ONLY,Thistlewood Axe,
+DB_ONLY,Rock Mace,
+DB_ONLY,Ghoulfang,
+DB_ONLY,Acolytes Pants,
+DB_ONLY,Riverpaw Mystic Staff,
+DB_ONLY,Driftwood Club,
+DB_ONLY,Cracked Sledge,
+DB_ONLY,Pearl-Encrusted Spear,
+DB_ONLY,Worn Leather Belt,
+DB_ONLY,Withered Staff,
+DB_ONLY,Feeble Sword,
+DB_ONLY,Carpenters Mallet,
+DB_ONLY,Rusty Hatchet,
+DB_ONLY,Beaten Battle Axe,
+DB_ONLY,Crude Bastard Sword,
+DB_ONLY,Worn Leather Boots,
+DB_ONLY,Worn Leather Bracers,
+DB_ONLY,Foamspittle Staff,
+DB_ONLY,Patchwork Armor,
+DB_ONLY,Patchwork Gloves,
+DB_ONLY,Worn Leather Vest,
+DB_ONLY,Worn Leather Gloves,
+DB_ONLY,Patchwork Pants,
+DB_ONLY,Warriors Shield,
+DB_ONLY,Worn Hide Cloak,
+DB_ONLY,Patchwork Cloak,
+DB_ONLY,Patchwork Shoes,
+DB_ONLY,Frontier Britches,
+DB_ONLY,Worn Leather Pants,
+DB_ONLY,Gnoll Skull Basher,
+DB_ONLY,Ring of Saviors,
+DB_ONLY,Blackrock Champions Axe,
+DB_ONLY,Blackrock Boots,
+DB_ONLY,Shadowhide Maul,
+DB_ONLY,Jeweled Amulet of Cainwyn,
+DB_ONLY,Axe of the Enforcer,
+DB_ONLY,Shadowhide Scalper,
+DB_ONLY,Blackrock Gauntlets,
+DB_ONLY,Blackrock Pauldrons,
+DB_ONLY,Shadowhide Two-Handed Sword,
+DB_ONLY,Shadowhide Mace,
+DB_ONLY,Minor Channeling Ring,
+DB_ONLY,Ring of the Shadow,
+DB_ONLY,Riverside Staff,
+DB_ONLY,Slayers Battle Axe,
+DB_ONLY,Scimitar of Atun,
+DB_ONLY,Tigerbane,
+DB_ONLY,Salmas Oven Mitts,
+DB_ONLY,Fist of the Peoples Militia,
+DB_ONLY,Witching Stave,
+DB_ONLY,Ring of Precision,
+DB_ONLY,Grimclaw,
+DB_ONLY,Heavy Marauder Scimitar,
+DB_ONLY,Calico Gloves,
+DB_ONLY,Pitchfork,
+DB_ONLY,Tree Bark Jacket,
+DB_ONLY,Calico Cloak,
+DB_ONLY,Gloomshroud Armor,
+DB_ONLY,Calico Shoes,
+DB_ONLY,Face Smasher,
+DB_ONLY,Avengers Armor,
+DB_ONLY,Guardian Talisman,
+DB_ONLY,Calico Pants,
+DB_ONLY,Heavy Hammer,
+DB_ONLY,Commoners Sword,
+DB_ONLY,Crude Battle Axe,
+DB_ONLY,Warped Cloak,
+DB_ONLY,Rusty Warhammer,
+DB_ONLY,Calico Tunic,
+DB_ONLY,Warped Leather Gloves,
+DB_ONLY,Warped Leather Pants,
+DB_ONLY,Warped Leather Vest,
+DB_ONLY,Warped Leather Boots,
+DB_ONLY,Warped Leather Belt,
+DB_ONLY,Worn Hatchet,
+DB_ONLY,Old Greatsword,
+DB_ONLY,Warped Leather Bracers,
+DB_ONLY,Rough Wooden Staff,
+DB_ONLY,Huge Stone Club,
+DB_ONLY,Headhunting Spear,
+DB_ONLY,Gnarled Hermits Staff,
+DB_ONLY,Lumbering Ogre Axe,
+DB_ONLY,Shield of the Faith,
+DB_ONLY,Bluegill Sandals,
+DB_ONLY,Buckler of the Seas,
+DB_ONLY,Harvesters Robe,
+DB_ONLY,Edge of the Peoples Militia,
+DB_ONLY,Chromatic Sword,
+DB_ONLY,Sickle Axe,
+DB_ONLY,Skullcrusher Mace,
+DB_ONLY,Soulkeeper,
+DB_ONLY,Spiritchaser Staff,
+DB_ONLY,Skullsplitter Helm,
+DB_ONLY,Exquisite Flamberge,
+DB_ONLY,Monstrous War Axe,
+DB_ONLY,Grinning Axe,
+DB_ONLY,Engineering Gloves,
+DB_ONLY,Spellforce Rod,
+DB_ONLY,Drake-Scale Vest,
+DB_ONLY,Korg Bat,
+DB_ONLY,Headchopper,
+DB_ONLY,Black Ogre Kickers,
+DB_ONLY,Necklace of Calisea,
+DB_ONLY,Tanglewood Staff,
+DB_ONLY,Double Link Tunic,
+DB_ONLY,Polished Jazeraint Armor,
+DB_ONLY,Ankh of Life,
+DB_ONLY,Basilisk Hide Pants,
+DB_ONLY,Viking Warhammer,
+DB_ONLY,Thornstone Sledgehammer,
+DB_ONLY,Worn Mail Pants,
+DB_ONLY,Laced Mail Belt,
+DB_ONLY,Worn Cloak,
+DB_ONLY,Worn Mail Bracers,
+DB_ONLY,Worn Mail Belt,
+DB_ONLY,Worn Mail Gloves,
+DB_ONLY,Laced Mail Boots,
+DB_ONLY,Poison-Tipped Bone Spear,
+DB_ONLY,Worn Mail Vest,
+DB_ONLY,Worn Mail Boots,
+DB_ONLY,Sword of Decay,
+DB_ONLY,Laced Mail Bracers,
+DB_ONLY,Linked Chain Bracers,
+DB_ONLY,Laced Mail Shoulderpads,
+DB_ONLY,Linked Chain Shoulderpads,
+DB_ONLY,Reinforced Chain Bracers,
+DB_ONLY,Reinforced Chain Shoulderpads,
+DB_ONLY,Linked Chain Pants,
+DB_ONLY,Reinforced Chain Boots,
+DB_ONLY,Linked Chain Boots,
+DB_ONLY,Linked Chain Gloves,
+DB_ONLY,Reinforced Chain Cloak,
+DB_ONLY,Laced Cloak,
+DB_ONLY,Laced Mail Gloves,
+DB_ONLY,Linked Chain Belt,
+DB_ONLY,Linked Chain Cloak,
+DB_ONLY,Laced Mail Pants,
+DB_ONLY,Laced Mail Vest,
+DB_ONLY,Linked Chain Vest,
+DB_ONLY,Reinforced Chain Belt,
+DB_ONLY,Reinforced Chain Gloves,
+DB_ONLY,Reinforced Chain Pants,
+DB_ONLY,Reinforced Chain Vest,
+DB_ONLY,Canvas Gloves,
+DB_ONLY,Brocade Pants,
+DB_ONLY,Canvas Shoes,
+DB_ONLY,Brocade Shoes,
+DB_ONLY,Cross-Stitched Sandals,
+DB_ONLY,Brocade Cloak,
+DB_ONLY,Canvas Vest,
+DB_ONLY,Canvas Pants,
+DB_ONLY,Canvas Cloak,
+DB_ONLY,Brocade Gloves,
+DB_ONLY,Brocade Vest,
+DB_ONLY,Brocade Shoulderpads,
+DB_ONLY,Cross-Stitched Cloak,
+DB_ONLY,Cross-Stitched Pants,
+DB_ONLY,Cross-Stitched Gloves,
+DB_ONLY,Patched Leather Jerkin,
+DB_ONLY,Patched Leather Belt,
+DB_ONLY,Patched Leather Gloves,
+DB_ONLY,Rawhide Pants,
+DB_ONLY,Rawhide Bracers,
+DB_ONLY,Patched Leather Boots,
+DB_ONLY,Rawhide Boots,
+DB_ONLY,Patched Cloak,
+DB_ONLY,Patched Leather Bracers,
+DB_ONLY,Rawhide Belt,
+DB_ONLY,Rawhide Cloak,
+DB_ONLY,Patched Leather Pants,
+DB_ONLY,Cross-Stitched Shoulderpads,
+DB_ONLY,Cross-Stitched Vest,
+DB_ONLY,Rawhide Gloves,
+DB_ONLY,Tough Leather Belt,
+DB_ONLY,Tough Cloak,
+DB_ONLY,Rawhide Shoulderpads,
+DB_ONLY,Tough Leather Shoulderpads,
+DB_ONLY,Tough Leather Boots,
+DB_ONLY,Gouging Pick,
+DB_ONLY,Rawhide Tunic,
+DB_ONLY,Stock Shortsword,
+DB_ONLY,Short-Handled Battle Axe,
+DB_ONLY,Blunt Claymore,
+DB_ONLY,Tough Leather Bracers,
+DB_ONLY,Tough Leather Gloves,
+DB_ONLY,Chipped Quarterstaff,
+DB_ONLY,Wooden Maul,
+DB_ONLY,Standard Claymore,
+DB_ONLY,Tough Leather Pants,
+DB_ONLY,Unbalanced Axe,
+DB_ONLY,Battered Mallet,
+DB_ONLY,Tough Leather Armor,
+DB_ONLY,Ornamental Mace,
+DB_ONLY,Oaken War Staff,
+DB_ONLY,Warped Blade,
+DB_ONLY,Cedar Walking Stick,
+DB_ONLY,Bludgeoning Cudgel,
+DB_ONLY,Stone War Axe,
+DB_ONLY,Long Bastard Sword,
+DB_ONLY,Shiny War Axe,
+DB_ONLY,Dirty Leather Belt,
+DB_ONLY,Rough Leather Belt,
+DB_ONLY,Rough Leather Bracers,
+DB_ONLY,Dirty Leather Bracers,
+DB_ONLY,Rock Maul,
+DB_ONLY,Meat Cleaver,
+DB_ONLY,Bulky Bludgeon,
+DB_ONLY,Lucky Trousers,
+DB_ONLY,Short Cutlass,
+DB_ONLY,Tanned Leather Bracers,
+DB_ONLY,Scalemail Belt,
+DB_ONLY,Cured Leather Belt,
+DB_ONLY,Cured Leather Bracers,
+DB_ONLY,Chainmail Bracers,
+DB_ONLY,Tanned Leather Belt,
+DB_ONLY,Scalemail Bracers,
+DB_ONLY,Chainmail Belt,
+DB_ONLY,Miners Revenge,
+DB_ONLY,Monster - Sword Long Basic,
+DB_ONLY,Monster - Sword Short Basic,
+DB_ONLY,Monster - Sword Scimitar Basic,
+DB_ONLY,Monster - Sword Short Rusty,
+DB_ONLY,Monster - Thieves Blade,
+DB_ONLY,Monster - Mace Basic Metal Hammer,
+DB_ONLY,Studded Blackjack,
+DB_ONLY,Monster - Axe Large Basic,
+DB_ONLY,Monster - Mace Basic Wooden Hammer,
+DB_ONLY,Monster - Item Pick,
+DB_ONLY,Monster - Staff Crooked,
+DB_ONLY,Monster - Tool Wrench Small,
+DB_ONLY,Monster - Mace Basic Stone Hammer,
+DB_ONLY,Monster - Staff Basic,
+DB_ONLY,Monster - Axe Metal Basic,
+DB_ONLY,Jeweled Dagger,
+DB_ONLY,Monster - Torch,
+DB_ONLY,Monster - Axe Stone Basic,
+DB_ONLY,Silk-Threaded Trousers,
+DB_ONLY,Deadmines Cleaver,
+DB_ONLY,Buzz Saw,
+DB_ONLY,Goblin Screwdriver,
+DB_ONLY,Defias Rapier,
+DB_ONLY,Block Mallet,
+DB_ONLY,Defias Mage Staff,
+DB_ONLY,Staff of Conjuring,
+DB_ONLY,Weighted Sap,
+DB_ONLY,Hoggers Trousers,
+DB_ONLY,Stonemason Cloak,
+DB_ONLY,Metalworking Gloves,
+DB_ONLY,Cold Iron Pick,
+DB_ONLY,Dragonmaw Chain Boots,
+DB_ONLY,Goblin Mail Leggings,
+DB_ONLY,Monster - Shield Small Wooden,
+DB_ONLY,Woodworking Gloves,
+DB_ONLY,Petrified Shinbone,
+DB_ONLY,Blackwater Cutlass,
+DB_ONLY,Wall of the Dead,
+DB_ONLY,Mindthrust Bracers,
+DB_ONLY,Monster - Shield Buckler Wooden,
+DB_ONLY,Slaghammer,
+DB_ONLY,White Wolf Gloves,
+DB_ONLY,Wolfclaw Gloves,
+DB_ONLY,Pysans Old Greatsword,
+DB_ONLY,Chief Brigadier Gauntlets,
+DB_ONLY,Bloodscalp Channeling Staff,
+DB_ONLY,Icemail Jerkin,
+DB_ONLY,Monster - Sword2H Basic,
+DB_ONLY,Gutrender,
+DB_ONLY,Goblin Power Shovel,
+DB_ONLY,Ebonclaw Reaver,
+DB_ONLY,Voodoo Band,
+DB_ONLY,Swampchill Fetish,
+DB_ONLY,Monster - Shield Kite Metal,
+DB_ONLY,Monster - Shield Large Wooden,
+DB_ONLY,Pressed Felt Robe,
+DB_ONLY,Ballast Maul,
+DB_ONLY,Archeus,
+DB_ONLY,Ogremind Ring,
+DB_ONLY,Glowing Leather Bracers,
+DB_ONLY,Cryptbone Staff,
+DB_ONLY,Dusty Chain Armor,
+DB_ONLY,Skeletal Longsword,
+DB_ONLY,Hollowfang Blade,
+DB_ONLY,Twisted Sabre,
+DB_ONLY,Black Metal Greatsword,
+DB_ONLY,Black Metal War Axe,
+DB_ONLY,Monster - Spear Rusty,
+DB_ONLY,Rock Hammer,
+DB_ONLY,Bearded Axe,
+DB_ONLY,Espadon,
+DB_ONLY,Green Carapace Shield,
+DB_ONLY,Scimitar,
+DB_ONLY,Gnarled Staff,
+DB_ONLY,Gallan Cuffs,
+DB_ONLY,Hammer,
+DB_ONLY,Cleaver,
+DB_ONLY,Ambassadors Boots,
+DB_ONLY,Scholarly Robes,
+DB_ONLY,Tunnelers Boots,
+DB_ONLY,Troll Protector,
+DB_ONLY,Sword of the Night Sky,
+DB_ONLY,Plains Ring,
+DB_ONLY,Dusty Mining Gloves,
+DB_ONLY,Trogg Hand Axe,
+DB_ONLY,Anvilmar Hand Axe,
+DB_ONLY,Ring of Forlorn Spirits,
+DB_ONLY,Anvilmar Hammer,
+DB_ONLY,Tunic of Westfall,
+DB_ONLY,Monster - Shield Buckler Metal Damaged,
+DB_ONLY,Pitted Defias Shortsword,
+DB_ONLY,Monster - Shield Small Metal Damaged,
+DB_ONLY,Staff of Westfall,
+DB_ONLY,Bluegill Kukri,
+DB_ONLY,The Velvet Hammer,
+DB_ONLY,Crescent of Forlorn Spirits,
+DB_ONLY,Kazons Maul,
+DB_ONLY,Monster - Shield Small Wooden Damaged,
+DB_ONLY,Small Wooden Hammer,
+DB_ONLY,Black Bear Hide Vest,
+DB_ONLY,Sergeants Warhammer,
+DB_ONLY,Dwarven Magestaff,
+DB_ONLY,Hillborne Axe,
+DB_ONLY,Frostbit Staff,
+DB_ONLY,Heavy Mace,
+DB_ONLY,Trogg Club,
+DB_ONLY,Magician Staff,
+DB_ONLY,Northern Shortsword,
+DB_ONLY,Skull Hatchet,
+DB_ONLY,Solid Shortblade,
+DB_ONLY,Rockjaw Blade,
+DB_ONLY,Dwarven Hatchet,
+DB_ONLY,Monster - Torch Offhand,
+DB_ONLY,Hard Crawler Carapace,
+DB_ONLY,Double-Barreled Shotgun,
+DB_ONLY,Darksteel Bastard Sword,
+DB_ONLY,Worn Dagger,
+DB_ONLY,Scrimshaw Dagger,
+DB_ONLY,Long Crawler Limb,
+DB_ONLY,Frostmane Chain Vest,
+DB_ONLY,Light Magesmith Robe,
+DB_ONLY,Thin Cloth Pants,
+DB_ONLY,Thin Cloth Gloves,
+DB_ONLY,Thin Cloth Shoes,
+DB_ONLY,Lumberjack Jerkin,
+DB_ONLY,Thug Shirt,
+DB_ONLY,Frostmane Leather Vest,
+DB_ONLY,Snowy Robe,
+DB_ONLY,Cracked Leather Boots,
+DB_ONLY,Shortsword,
+DB_ONLY,Whittling Knife,
+DB_ONLY,Cracked Leather Belt,
+DB_ONLY,Thin Cloth Armor,
+DB_ONLY,Cracked Leather Vest,
+DB_ONLY,Cracked Leather Bracers,
+DB_ONLY,Dirk,
+DB_ONLY,Club,
+DB_ONLY,Hand Axe,
+DB_ONLY,Cracked Leather Gloves,
+DB_ONLY,Short Staff,
+DB_ONLY,Sharpened Letter Opener,
+DB_ONLY,Carving Knife,
+DB_ONLY,Cracked Leather Pants,
+DB_ONLY,Large Round Shield,
+DB_ONLY,Polished Scale Gloves,
+DB_ONLY,Polished Scale Vest,
+DB_ONLY,Cuirboulli Gloves,
+DB_ONLY,Cuirboulli Boots,
+DB_ONLY,Cuirboulli Belt,
+DB_ONLY,Polished Scale Bracers,
+DB_ONLY,Cuirboulli Vest,
+DB_ONLY,Polished Scale Belt,
+DB_ONLY,Polished Scale Boots,
+DB_ONLY,Cuirboulli Bracers,
+DB_ONLY,Padded Pants,
+DB_ONLY,Padded Armor,
+DB_ONLY,Padded Gloves,
+DB_ONLY,Cuirboulli Pants,
+DB_ONLY,Padded Boots,
+DB_ONLY,Monster - Sword Falchion,
+DB_ONLY,Polished Scale Leggings,
+DB_ONLY,Old Blanchys Blanket,
+DB_ONLY,Monster - Sword Short Ornate,
+DB_ONLY,Old Leather Belt,
+DB_ONLY,Monster - Staff Ornate Priest Staff,
+DB_ONLY,Buzzer Blade,
+DB_ONLY,Monster - Sword Scimitar Badass,
+DB_ONLY,Shadowhide Battle Axe,
+DB_ONLY,Monster - Sword Long Ornate,
+DB_ONLY,Monster - Staff Ornate Mage Staff,
+DB_ONLY,Foremans Leggings,
+DB_ONLY,Foremans Gloves,
+DB_ONLY,Corpse Rompers,
+DB_ONLY,Rustic Belt,
+DB_ONLY,Monster - Sword2H Baron Rivendare,
+DB_ONLY,Outfitter Belt,
+DB_ONLY,Monster - Item Mutton,
+DB_ONLY,Monster - Dagger Basic,
+DB_ONLY,Tigoles Boomstick (TEST),
+DB_ONLY,Monster - Axe Metal Badass,
+DB_ONLY,Monster - Item Bread,
+DB_ONLY,Diamond Hammer,
+DB_ONLY,Monster - Mace Ornate Metal Hammer,
+DB_ONLY,Monster - Item Potion Green,
+DB_ONLY,Monster - Item Vial Purple,
+DB_ONLY,Monster - Item Potion Blue,
+DB_ONLY,Anvilmar Knife,
+DB_ONLY,Monster - Item Vial Black,
+DB_ONLY,Monster - Item Mutton with Bite,
+DB_ONLY,Poniard,
+DB_ONLY,Duskbringer,
+DB_ONLY,Brashclaws Skewer,
+DB_ONLY,Jambiya,
+DB_ONLY,Brashclaws Chopper,
+DB_ONLY,Kris,
+DB_ONLY,Simple Buckler,
+DB_ONLY,Bent Large Shield,
+DB_ONLY,Battered Buckler,
+DB_ONLY,Worn Large Shield,
+DB_ONLY,Craftsmans Dagger,
+DB_ONLY,Cracked Buckler,
+DB_ONLY,Wooden Shield,
+DB_ONLY,Small Round Shield,
+DB_ONLY,Box Shield,
+DB_ONLY,Rectangular Shield,
+DB_ONLY,Wooden Buckler,
+DB_ONLY,Ogremage Staff,
+DB_ONLY,Gloves of Brawn,
+DB_ONLY,Tower Shield,
+DB_ONLY,Targe Shield,
+DB_ONLY,Heavy Ogre War Axe,
+DB_ONLY,Rugged Cape,
+DB_ONLY,Inferno Robe,
+DB_ONLY,Urchins Pants,
+DB_ONLY,Patched Pants,
+DB_ONLY,Blackfang,
+DB_ONLY,Sharp Kitchen Knife,
+DB_ONLY,Militia Dagger,
+DB_ONLY,Nightwalker Armor,
+DB_ONLY,Brackclaw,
+DB_ONLY,Shadow Weaver Leggings,
+DB_ONLY,Dark Runner Boots,
+DB_ONLY,Desperado Cape,
+DB_ONLY,Frostmane Shortsword,
+DB_ONLY,Frostmane Club,
+DB_ONLY,Frostmane Staff,
+DB_ONLY,Icepane Warhammer,
+DB_ONLY,Frostmane Hand Axe,
+DB_ONLY,Militia Buckler,
+DB_ONLY,Skeletal Club,
+DB_ONLY,Helm of Narv,
+DB_ONLY,Stonesplinter Axe,
+DB_ONLY,Stonesplinter Dagger,
+DB_ONLY,Phytoblade,
+DB_ONLY,Kams Walking Stick,
+DB_ONLY,Stonesplinter Blade,
+DB_ONLY,Sappers Gloves,
+DB_ONLY,Stonesplinter Mace,
+DB_ONLY,Mantle of Thieves,
+DB_ONLY,Staff of the Blessed Seer,
+DB_ONLY,Swampwalker Boots,
+DB_ONLY,Guerrilla Armor,
+DB_ONLY,Forest Tracker Epaulets,
+DB_ONLY,Rodentia Shortsword,
+DB_ONLY,Rat Cloth Cloak,
+DB_ONLY,Rodentia Flint Axe,
+DB_ONLY,Rat Cloth Belt,
+DB_ONLY,Burning War Axe,
+DB_ONLY,Embossed Leather Vest,
+DB_ONLY,Necrology Robes,
+DB_ONLY,Embossed Leather Cloak,
+DB_ONLY,Fine Leather Cloak,
+DB_ONLY,White Leather Jerkin,
+DB_ONLY,Dark Leather Tunic,
+DB_ONLY,Handstitched Leather Boots,
+DB_ONLY,Dark Leather Boots,
+DB_ONLY,Fine Leather Gloves,
+DB_ONLY,Dark Leather Cloak,
+DB_ONLY,Toughened Leather Armor,
+DB_ONLY,Fine Leather Boots,
+DB_ONLY,Handstitched Leather Pants,
+DB_ONLY,Sturdy Leather Bracers,
+DB_ONLY,Ivy-Weave Bracers,
+DB_ONLY,Woven Pants,
+DB_ONLY,Woven Boots,
+DB_ONLY,Worn Heater Shield,
+DB_ONLY,Tarnished Chain Vest,
+DB_ONLY,Woven Gloves,
+DB_ONLY,Woven Vest,
+DB_ONLY,Battered Leather Belt,
+DB_ONLY,Battered Leather Boots,
+DB_ONLY,Tarnished Chain Belt,
+DB_ONLY,Battered Leather Pants,
+DB_ONLY,Battered Leather Harness,
+DB_ONLY,Battleworn Hammer,
+DB_ONLY,Battered Leather Bracers,
+DB_ONLY,Worn Wooden Shield,
+DB_ONLY,Battered Leather Gloves,
+DB_ONLY,Rusted Chain Vest,
+DB_ONLY,Rusted Chain Boots,
+DB_ONLY,Light Mail Boots,
+DB_ONLY,Light Mail Belt,
+DB_ONLY,Rusted Chain Bracers,
+DB_ONLY,Rusted Chain Belt,
+DB_ONLY,Light Mail Gloves,
+DB_ONLY,Rusted Chain Gloves,
+DB_ONLY,Tarnished Chain Leggings,
+DB_ONLY,Light Mail Leggings,
+DB_ONLY,Light Mail Armor,
+DB_ONLY,Tarnished Chain Boots,
+DB_ONLY,Tarnished Chain Bracers,
+DB_ONLY,Tarnished Chain Gloves,
+DB_ONLY,Light Chain Belt,
+DB_ONLY,Light Mail Bracers,
+DB_ONLY,Light Chain Armor,
+DB_ONLY,Rusted Chain Leggings,
+DB_ONLY,Light Chain Leggings,
+DB_ONLY,Light Chain Boots,
+DB_ONLY,Light Chain Gloves,
+DB_ONLY,Light Chain Bracers,
+DB_ONLY,Augmented Chain Vest,
+DB_ONLY,Smoky Torch,
+DB_ONLY,Augmented Chain Belt,
+DB_ONLY,Augmented Chain Leggings,
+DB_ONLY,Augmented Chain Boots,
+DB_ONLY,Augmented Chain Bracers,
+DB_ONLY,Brigandine Gloves,
+DB_ONLY,Embroidered Boots,
+DB_ONLY,Brigandine Bracers,
+DB_ONLY,Brigandine Boots,
+DB_ONLY,Brigandine Leggings,
+DB_ONLY,Embroidered Armor,
+DB_ONLY,Russet Boots,
+DB_ONLY,Brigandine Vest,
+DB_ONLY,Russet Pants,
+DB_ONLY,Brigandine Belt,
+DB_ONLY,Augmented Chain Gloves,
+DB_ONLY,Russet Vest,
+DB_ONLY,Russet Gloves,
+DB_ONLY,Embroidered Pants,
+DB_ONLY,Embroidered Gloves,
+DB_ONLY,Crested Heater Shield,
+DB_ONLY,Kite Shield,
+DB_ONLY,Large Metal Shield,
+DB_ONLY,Heavy Pavise,
+DB_ONLY,Reinforced Leather Pants,
+DB_ONLY,Studded Bracers,
+DB_ONLY,Studded Boots,
+DB_ONLY,Studded Pants,
+DB_ONLY,Studded Doublet,
+DB_ONLY,Studded Belt,
+DB_ONLY,Reinforced Leather Gloves,
+DB_ONLY,Reinforced Leather Belt,
+DB_ONLY,Reinforced Leather Vest,
+DB_ONLY,Studded Gloves,
+DB_ONLY,Reinforced Leather Boots,
+DB_ONLY,Broad Axe,
+DB_ONLY,Reinforced Leather Bracers,
+DB_ONLY,Large Club,
+DB_ONLY,Gladius,
+DB_ONLY,Cudgel,
+DB_ONLY,Walking Stick,
+DB_ONLY,Large Axe,
+DB_ONLY,Tomahawk,
+DB_ONLY,Wooden Mallet,
+DB_ONLY,Two-Handed Sword,
+DB_ONLY,Stiletto,
+DB_ONLY,Hornwood Recurve Bow,
+DB_ONLY,Worn Shortbow,
+DB_ONLY,Solid Blunderbuss,
+DB_ONLY,Ornate Blunderbuss,
+DB_ONLY,Laminated Recurve Bow,
+DB_ONLY,Hunters Boomstick,
+DB_ONLY,Old Blunderbuss,
+DB_ONLY,Polished Shortbow,
+DB_ONLY,Broadsword,
+DB_ONLY,Flamberge,
+DB_ONLY,Morning Star,
+DB_ONLY,Bullova,
+DB_ONLY,Battle Staff,
+DB_ONLY,Francisca,
+DB_ONLY,Rondel,
+DB_ONLY,Main Gauche,
+DB_ONLY,Zweihander,
+DB_ONLY,War Hammer,
+DB_ONLY,Crescent Axe,
+DB_ONLY,Great Axe,
+DB_ONLY,Truncheon,
+DB_ONLY,Falchion,
+DB_ONLY,War Staff,
+DB_ONLY,War Maul,
+DB_ONLY,Monster - Crossbow,
+DB_ONLY,Royal Frostmane Girdle,
+DB_ONLY,Malleable Chain Leggings,
+DB_ONLY,Staff of the Shade,
+DB_ONLY,Monster - Staff Ornate Warlock Staff,
+DB_ONLY,Monster - Gun,
+DB_ONLY,Monster - Mace2H Ornate Metal Hammer,
+DB_ONLY,Monster - Mace Good Wooden Hammer,
+DB_ONLY,Boar Handler Gloves,
+DB_ONLY,Monster - Bow Short,
+DB_ONLY,Viny Wrappings,
+DB_ONLY,Bouquet of Scarlet Begonias,
+DB_ONLY,Blue Linen Shirt,
+DB_ONLY,Reinforced Linen Cape,
+DB_ONLY,Green Linen Shirt,
+DB_ONLY,White Linen Shirt,
+DB_ONLY,Brown Linen Vest,
+DB_ONLY,Red Linen Robe,
+DB_ONLY,Elven Spirit Claws,
+DB_ONLY,Linen Boots,
+DB_ONLY,Rod of Molten Fire,
+DB_ONLY,Evocators Blade,
+DB_ONLY,Barbaric Linen Vest,
+DB_ONLY,Linen Cloak,
+DB_ONLY,Sacrificial Robes,
+DB_ONLY,Green Woolen Vest,
+DB_ONLY,Woolen Boots,
+DB_ONLY,Gray Woolen Robe,
+DB_ONLY,Gamemasters Robe,
+DB_ONLY,Gray Woolen Shirt,
+DB_ONLY,Woolen Cape,
+DB_ONLY,Silver Dress Robes,
+DB_ONLY,Shimmering Silk Robes,
+DB_ONLY,Robe of Apprenticeship,
+DB_ONLY,Augural Shroud,
+DB_ONLY,Burning Robes,
+DB_ONLY,Chromatic Robe,
+DB_ONLY,Plain Robe,
+DB_ONLY,Double-Stitched Robes,
+DB_ONLY,Holy Diadem,
+DB_ONLY,Curved Dagger,
+DB_ONLY,Cowl of Necromancy,
+DB_ONLY,Nimars Tribal Headdress,
+DB_ONLY,Thinking Cap,
+DB_ONLY,Loose Chain Belt,
+DB_ONLY,Loose Chain Bracers,
+DB_ONLY,Loose Chain Vest,
+DB_ONLY,Loose Chain Cloak,
+DB_ONLY,Flimsy Chain Vest,
+DB_ONLY,Loose Chain Pants,
+DB_ONLY,Flimsy Chain Cloak,
+DB_ONLY,Flimsy Chain Belt,
+DB_ONLY,Loose Chain Gloves,
+DB_ONLY,Loose Chain Boots,
+DB_ONLY,Flimsy Chain Boots,
+DB_ONLY,Flimsy Chain Bracers,
+DB_ONLY,Flimsy Chain Pants,
+DB_ONLY,Flimsy Chain Gloves,
+DB_ONLY,Spinner Fang,
+DB_ONLY,Monster - Mace Board with Nail Club,
+DB_ONLY,Latched Belt,
+DB_ONLY,Settlers Leggings,
+DB_ONLY,Outfitter Boots,
+DB_ONLY,Monster - Item Flower - Yellow,
+DB_ONLY,Monster - Item Tankard Wooden,
+DB_ONLY,Monster - Item Flower - Rose,
+DB_ONLY,Monster - Dagger Badass,
+DB_ONLY,Monster - Item Tankard Metal,
+DB_ONLY,Monster - Item Glass - Clear,
+DB_ONLY,Monster - Item Bottle - Black,
+DB_ONLY,Monster - Item Bouquet - White & Purple,
+DB_ONLY,Monster - Item Tankard Dirty,
+DB_ONLY,Monster - Item Flower - Red,
+DB_ONLY,Monster - Item Lantern - Round,
+DB_ONLY,Monster - Item Bouquet - Roses,
+DB_ONLY,Monster - Item Lantern - Square,
+DB_ONLY,Monster - Item Bottle - Green,
+DB_ONLY,Holy Shroud,
+DB_ONLY,Tarnished Bastard Sword,
+DB_ONLY,Small Dagger,
+DB_ONLY,Hunting Knife,
+DB_ONLY,Fisherman Knife,
+DB_ONLY,Cracked Shortbow,
+DB_ONLY,Rust-Covered Blunderbuss,
+DB_ONLY,Feeble Shortbow,
+DB_ONLY,Cheap Blunderbuss,
+DB_ONLY,Light Hunting Bow,
+DB_ONLY,Deft Stiletto,
+DB_ONLY,Mishandled Recurve Bow,
+DB_ONLY,Trogg Dagger,
+DB_ONLY,Stiff Recurve Bow,
+DB_ONLY,Black Velvet Robes,
+DB_ONLY,Dirty Blunderbuss,
+DB_ONLY,Shoddy Blunderbuss,
+DB_ONLY,Oiled Blunderbuss,
+DB_ONLY,Stretched Leather Trousers,
+DB_ONLY,Yeti Fur Cloak,
+DB_ONLY,Hard Leather Tunic,
+DB_ONLY,Monster - Mace Spiked Basic,
+DB_ONLY,Monster - Mace Standard Serpent,
+DB_ONLY,Curve-Bladed Ripper,
+DB_ONLY,Guillotine Axe,
+DB_ONLY,Cross Dagger,
+DB_ONLY,Monster - Mace Standard Basic,
+DB_ONLY,Death Speaker Scepter,
+DB_ONLY,Mogrosh Toothpick,
+DB_ONLY,Mogrosh Masher,
+DB_ONLY,Mogrosh Can Opener,
+DB_ONLY,Monster - Cleaver,
+DB_ONLY,Copper Mace,
+DB_ONLY,Copper Axe,
+DB_ONLY,Copper Shortsword,
+DB_ONLY,Bronze Axe,
+DB_ONLY,Runed Copper Bracers,
+DB_ONLY,Bronze Shortsword,
+DB_ONLY,Runed Copper Belt,
+DB_ONLY,Copper Chain Pants,
+DB_ONLY,Copper Bracers,
+DB_ONLY,Bronze Mace,
+DB_ONLY,Copper Chain Belt,
+DB_ONLY,Rough Bronze Leggings,
+DB_ONLY,Bearded Boneaxe,
+DB_ONLY,Rough Bronze Cuirass,
+DB_ONLY,Silvered Bronze Breastplate,
+DB_ONLY,Antipodean Rod,
+DB_ONLY,Runed Copper Breastplate,
+DB_ONLY,Rough Bronze Bracers,
+DB_ONLY,Combatant Claymore,
+DB_ONLY,Monster - Dynamite Lit,
+DB_ONLY,Wendigo Collar,
+DB_ONLY,Mountaineer Chestpiece,
+DB_ONLY,Stone Buckler,
+DB_ONLY,Gold Lion Shield,
+DB_ONLY,Dwarven Tree Chopper,
+DB_ONLY,Darkshire Mail Leggings,
+DB_ONLY,Daryls Hunting Bow,
+DB_ONLY,Thornblade,
+DB_ONLY,Silk Mantle of Gamn,
+DB_ONLY,Cloak of the Faith,
+DB_ONLY,Tranquil Ring,
+DB_ONLY,Daryls Hunting Rifle,
+DB_ONLY,Goat Fur Cloak,
+DB_ONLY,Gold Militia Boots,

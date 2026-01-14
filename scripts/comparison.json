@@ -1,0 +1,4370 @@
+{
+  "matches": [
+    {
+      "name": "Destiny",
+      "required_level": "52",
+      "source": "Drop"
+    },
+    {
+      "name": "Tattered Cloth Gloves",
+      "required_level": "1",
+      "source": "Quest Vendor"
+    },
+    {
+      "name": "Bloodrazor",
+      "required_level": "45",
+      "source": "Drop"
+    },
+    {
+      "name": "Hammer of the Northern Wind",
+      "required_level": "49",
+      "source": "Drop"
+    },
+    {
+      "name": "Axe of the Deep Woods",
+      "required_level": "52",
+      "source": "Drop"
+    },
+    {
+      "name": "Glowing Brightwood Staff",
+      "required_level": "49",
+      "source": "Drop"
+    },
+    {
+      "name": "Lifestone",
+      "required_level": "51",
+      "source": "Drop"
+    },
+    {
+      "name": "Gloves of Holy Might",
+      "required_level": "37",
+      "source": "Drop"
+    },
+    {
+      "name": "Fiery War Axe",
+      "required_level": "35",
+      "source": "Drop"
+    },
+    {
+      "name": "Flurry Axe",
+      "required_level": "42",
+      "source": "Drop"
+    },
+    {
+      "name": "Staff of Jordan",
+      "required_level": "35",
+      "source": "Drop"
+    },
+    {
+      "name": "Twisted Chanter's Staff",
+      "required_level": "19",
+      "source": "Drop"
+    },
+    {
+      "name": "Robes of Insight",
+      "required_level": "42",
+      "source": "Drop"
+    },
+    {
+      "name": "Freezing Band",
+      "required_level": "47",
+      "source": "Drop"
+    },
+    {
+      "name": "Warden Staff",
+      "required_level": "43",
+      "source": "Drop"
+    },
+    {
+      "name": "Elemental Mage Staff",
+      "required_level": "56",
+      "source": "Drop"
+    },
+    {
+      "name": "Defias Renegade Ring",
+      "required_level": "20",
+      "source": "Zone Drop The Stockade"
+    },
+    {
+      "name": "Feet of the Lynx",
+      "required_level": "19",
+      "source": "Drop"
+    },
+    {
+      "name": "Lavishly Jeweled Ring",
+      "required_level": "17",
+      "source": "Gilnid The Deadmines"
+    },
+    {
+      "name": "Skullflame Shield",
+      "required_level": "54",
+      "source": "Drop"
+    },
+    {
+      "name": "Night Reaver",
+      "required_level": "18",
+      "source": "Zone Drop Shadowfang Keep"
+    },
+    {
+      "name": "Tidal Charm",
+      "required_level": "36",
+      "source": "Drop Vendor"
+    },
+    {
+      "name": "Shadowfang",
+      "required_level": "19",
+      "source": "Zone Drop Shadowfang Keep"
+    },
+    {
+      "name": "Robe of the Magi",
+      "required_level": "35",
+      "source": "Drop"
+    },
+    {
+      "name": "Teebu's Blazing Longsword",
+      "required_level": "60",
+      "source": "Drop"
+    },
+    {
+      "name": "Canvas Shoulderpads",
+      "required_level": "15",
+      "source": "Drop"
+    },
+    {
+      "name": "Patched Leather Shoulderpads",
+      "required_level": "15",
+      "source": "Drop"
+    },
+    {
+      "name": "Assassin's Blade",
+      "required_level": "19",
+      "source": "Zone Drop Shadowfang Keep"
+    },
+    {
+      "name": "Orb of Deception",
+      "required_level": "54",
+      "source": "Drop"
+    },
+    {
+      "name": "Underworld Band",
+      "required_level": "38",
+      "source": "Drop"
+    },
+    {
+      "name": "Nightblade",
+      "required_level": "39",
+      "source": "Drop"
+    },
+    {
+      "name": "Sentry Cloak",
+      "required_level": "19",
+      "source": "Drop"
+    },
+    {
+      "name": "Dwarven Hand Cannon",
+      "required_level": "53",
+      "source": "Drop"
+    },
+    {
+      "name": "Precisely Calibrated Boomstick",
+      "required_level": "43",
+      "source": "Drop"
+    },
+    {
+      "name": "Shadowblade",
+      "required_level": "48",
+      "source": "Drop"
+    },
+    {
+      "name": "Gut Ripper",
+      "required_level": "40",
+      "source": "Drop"
+    },
+    {
+      "name": "Hand of Edward the Odd",
+      "required_level": "57",
+      "source": "Drop"
+    },
+    {
+      "name": "Krol Blade",
+      "required_level": "51",
+      "source": "Drop"
+    },
+    {
+      "name": "Myrmidon's Signet",
+      "required_level": "53",
+      "source": "Drop"
+    },
+    {
+      "name": "Mark of Kern",
+      "required_level": "31",
+      "source": "Zone Drop Scarlet Monastery"
+    },
+    {
+      "name": "Necromancer Leggings",
+      "required_level": "30",
+      "source": "Drop"
+    },
+    {
+      "name": "Kang the Decapitator",
+      "required_level": "44",
+      "source": "Drop"
+    },
+    {
+      "name": "Embossed Leather Boots",
+      "required_level": "10",
+      "source": "Embossed Leather Boots Leatherworking"
+    },
+    {
+      "name": "Red Linen Shirt",
+      "required_level": "4",
+      "source": "Crafted Quest"
+    },
+    {
+      "name": "Blade of Hanna",
+      "required_level": "59",
+      "source": "Drop"
+    },
+    {
+      "name": "Blazing Emblem",
+      "required_level": "38",
+      "source": "Drop"
+    },
+    {
+      "name": "Nifty Stopwatch",
+      "required_level": "35",
+      "source": "Quest Vendor"
+    },
+    {
+      "name": "Hurricane",
+      "required_level": "48",
+      "source": "Drop"
+    },
+    {
+      "name": "Bow of Searing Arrows",
+      "required_level": "37",
+      "source": "Drop"
+    },
+    {
+      "name": "Patterned Bronze Bracers",
+      "required_level": "20",
+      "source": "Patterned Bronze Bracers Blacksmithing"
+    },
+    {
+      "name": "Shining Silver Breastplate",
+      "required_level": "24",
+      "source": "Shining Silver Breastplate Blacksmithing"
+    },
+    {
+      "name": "Mining Pick",
+      "required_level": "1",
+      "source": "Quest Vendor"
+    },
+    {
+      "name": "Keller's Girdle",
+      "required_level": "18",
+      "source": "Drop"
+    },
+    {
+      "name": "Taran Icebreaker",
+      "required_level": "47",
+      "source": "Drop"
+    },
+    {
+      "name": "Ranger Bow",
+      "required_level": "20",
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Shortbow",
+      "required_level": "10",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Short Ash Bow",
+      "required_level": "18",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Hunter's Muzzle Loader",
+      "required_level": "14",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Bright Gloves",
+      "required_level": "19",
+      "source": "Drop"
+    },
+    {
+      "name": "Eye of Flame",
+      "required_level": "49",
+      "source": "Drop"
+    },
+    {
+      "name": "Forest Leather Bracers",
+      "required_level": "19",
+      "source": "Drop"
+    },
+    {
+      "name": "Bright Bracers",
+      "required_level": "18",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Hillman's Cloak",
+      "required_level": "25",
+      "source": "Hillman's Cloak Leatherworking"
+    },
+    {
+      "name": "Feline Mantle",
+      "required_level": "23",
+      "source": "Wolf Master Nandos Shadowfang Keep"
+    },
+    {
+      "name": "Green Iron Leggings",
+      "required_level": "26",
+      "source": "Green Iron Leggings Blacksmithing"
+    },
+    {
+      "name": "Moonsteel Broadsword",
+      "required_level": "31",
+      "source": "Moonsteel Broadsword Blacksmithing"
+    },
+    {
+      "name": "Massive Iron Axe",
+      "required_level": "32",
+      "source": "Massive Iron Axe Blacksmithing"
+    },
+    {
+      "name": "Monogrammed Sash",
+      "required_level": "35",
+      "source": "Mok'rash Stranglethorn Vale"
+    },
+    {
+      "name": "Tiger Hunter Gloves",
+      "required_level": "28",
+      "source": "Tiger Mastery Stranglethorn Vale"
+    },
+    {
+      "name": "Panther Hunter Leggings",
+      "required_level": "28",
+      "source": "Panther Mastery Stranglethorn Vale"
+    },
+    {
+      "name": "Darktide Cape",
+      "required_level": "37",
+      "source": "Keep An Eye Out Stranglethorn Vale"
+    },
+    {
+      "name": "Embossed Leather Gloves",
+      "required_level": "8",
+      "source": "Embossed Leather Gloves Leatherworking"
+    },
+    {
+      "name": "Fine Leather Tunic",
+      "required_level": "12",
+      "source": "Fine Leather Tunic Leatherworking"
+    },
+    {
+      "name": "Dark Leather Belt",
+      "required_level": "20",
+      "source": "Dark Leather Belt Leatherworking"
+    },
+    {
+      "name": "Hillman's Shoulders",
+      "required_level": "21",
+      "source": "Hillman's Shoulders Leatherworking"
+    },
+    {
+      "name": "Dark Leather Shoulders",
+      "required_level": "23",
+      "source": "Dark Leather Shoulders Leatherworking"
+    },
+    {
+      "name": "Toughened Leather Gloves",
+      "required_level": "22",
+      "source": "Toughened Leather Gloves Leatherworking"
+    },
+    {
+      "name": "Green Leather Armor",
+      "required_level": "26",
+      "source": "Green Leather Armor Leatherworking"
+    },
+    {
+      "name": "Handstitched Linen Britches",
+      "required_level": "9",
+      "source": "Handstitched Linen Britches Tailoring"
+    },
+    {
+      "name": "Heavy Woolen Gloves",
+      "required_level": "12",
+      "source": "Heavy Woolen Gloves Tailoring"
+    },
+    {
+      "name": "Soft-soled Linen Boots",
+      "required_level": "11",
+      "source": "Soft-soled Linen Boots Tailoring"
+    },
+    {
+      "name": "Double-stitched Woolen Shoulders",
+      "required_level": "17",
+      "source": "Double-stitched Woolen Shoulders Tailoring"
+    },
+    {
+      "name": "Heavy Woolen Pants",
+      "required_level": "17",
+      "source": "Heavy Woolen Pants Tailoring"
+    },
+    {
+      "name": "Spidersilk Boots",
+      "required_level": "20",
+      "source": "Spidersilk Boots Tailoring"
+    },
+    {
+      "name": "Azure Silk Vest",
+      "required_level": "25",
+      "source": "Azure Silk Vest Tailoring"
+    },
+    {
+      "name": "Icy Cloak",
+      "required_level": "35",
+      "source": "Icy Cloak Tailoring"
+    },
+    {
+      "name": "Star Belt",
+      "required_level": "35",
+      "source": "Star Belt Tailoring"
+    },
+    {
+      "name": "Deadly Blunderbuss",
+      "required_level": "16",
+      "source": "Deadly Blunderbuss Engineering"
+    },
+    {
+      "name": "Blackvenom Blade",
+      "required_level": "21",
+      "source": "Rohh the Silent Redridge Mountains"
+    },
+    {
+      "name": "Medicine Staff",
+      "required_level": "14",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Pendant of Myzrael",
+      "required_level": "30",
+      "source": "Drop"
+    },
+    {
+      "name": "Seer's Belt",
+      "required_level": "13",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Heavy Spiked Mace",
+      "required_level": "14",
+      "source": "Vendors"
+    },
+    {
+      "name": "Agile Boots",
+      "required_level": "15",
+      "source": "Drop Vendor"
+    },
+    {
+      "name": "Wolf Bracers",
+      "required_level": "20",
+      "source": "Vendors"
+    },
+    {
+      "name": "Executioner's Sword",
+      "required_level": "19",
+      "source": "Vendors"
+    },
+    {
+      "name": "Elite Shoulders",
+      "required_level": "25",
+      "source": "Vendors"
+    },
+    {
+      "name": "Skull of Impending Doom",
+      "required_level": "30",
+      "source": "Quest Vendor"
+    },
+    {
+      "name": "Blood Ring",
+      "required_level": "19",
+      "source": "Drop"
+    },
+    {
+      "name": "Azora's Will",
+      "required_level": "22",
+      "source": "Drop"
+    },
+    {
+      "name": "Crystal Starfire Medallion",
+      "required_level": "26",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Fire Wand",
+      "required_level": "7",
+      "source": "Drop"
+    },
+    {
+      "name": "Shadow Wand",
+      "required_level": "9",
+      "source": "Drop"
+    },
+    {
+      "name": "Cold Basilisk Eye",
+      "required_level": "35",
+      "source": "Cold Eye Basilisk Stranglethorn Vale"
+    },
+    {
+      "name": "Cruel Barb",
+      "required_level": "19",
+      "source": "Edwin VanCleef The Deadmines"
+    },
+    {
+      "name": "Cape of the Brotherhood",
+      "required_level": "20",
+      "source": "Edwin VanCleef The Deadmines"
+    },
+    {
+      "name": "Cookie's Stirring Rod",
+      "required_level": "17",
+      "source": "Cookie The Deadmines"
+    },
+    {
+      "name": "Emberstone Staff",
+      "required_level": "18",
+      "source": "Captain Greenskin The Deadmines"
+    },
+    {
+      "name": "Corsair's Overshirt",
+      "required_level": "19",
+      "source": "Edwin VanCleef The Deadmines"
+    },
+    {
+      "name": "Umbral Wand",
+      "required_level": "40",
+      "source": "Drop"
+    },
+    {
+      "name": "Blackbone Wand",
+      "required_level": "41",
+      "source": "Vendors"
+    },
+    {
+      "name": "Barkeeper's Cloak",
+      "required_level": "13",
+      "source": "Raptor Horns The Barrens"
+    },
+    {
+      "name": "Robes of Arcana",
+      "required_level": "25",
+      "source": "Robes of Arcana Tailoring"
+    },
+    {
+      "name": "Dark Leather Pants",
+      "required_level": "18",
+      "source": "Dark Leather Pants Leatherworking"
+    },
+    {
+      "name": "Barbaric Shoulders",
+      "required_level": "30",
+      "source": "Barbaric Shoulders Leatherworking"
+    },
+    {
+      "name": "Guardian Gloves",
+      "required_level": "33",
+      "source": "Guardian Gloves Leatherworking"
+    },
+    {
+      "name": "Meteor Shard",
+      "required_level": "24",
+      "source": "Archmage Arugal Shadowfang Keep"
+    },
+    {
+      "name": "Silverlaine's Family Seal",
+      "required_level": "21",
+      "source": "Baron Silverlaine Shadowfang Keep"
+    },
+    {
+      "name": "Robes of Arugal",
+      "required_level": "24",
+      "source": "Archmage Arugal Shadowfang Keep"
+    },
+    {
+      "name": "The Pacifier",
+      "required_level": "32",
+      "source": "Lo'Grosh Alterac Mountains"
+    },
+    {
+      "name": "Fenrus' Hide",
+      "required_level": "21",
+      "source": "Fenrus the Devourer Shadowfang Keep"
+    },
+    {
+      "name": "Strong Fishing Pole",
+      "required_level": "5",
+      "source": "Vendors"
+    },
+    {
+      "name": "Darkwood Fishing Pole",
+      "required_level": "15",
+      "source": "-"
+    },
+    {
+      "name": "Big Iron Fishing Pole",
+      "required_level": "25",
+      "source": "Shellfish Trap Desolace"
+    },
+    {
+      "name": "Belt of Arugal",
+      "required_level": "24",
+      "source": "Archmage Arugal Shadowfang Keep"
+    },
+    {
+      "name": "Glowing Lizardscale Cloak",
+      "required_level": "17",
+      "source": "Skum Wailing Caverns"
+    },
+    {
+      "name": "Cobrahn's Grasp",
+      "required_level": "19",
+      "source": "Lord Cobrahn Wailing Caverns"
+    },
+    {
+      "name": "Deep Fathom Ring",
+      "required_level": "21",
+      "source": "Mutanus the Devourer Wailing Caverns"
+    },
+    {
+      "name": "Deviate Scale Belt",
+      "required_level": "18",
+      "source": "Deviate Scale Belt Leatherworking"
+    },
+    {
+      "name": "Venomstrike",
+      "required_level": "19",
+      "source": "Lord Serpentis Wailing Caverns"
+    },
+    {
+      "name": "Stinging Viper",
+      "required_level": "19",
+      "source": "Lord Pythas Wailing Caverns"
+    },
+    {
+      "name": "Armor of the Fang",
+      "required_level": "18",
+      "source": "Lord Pythas Wailing Caverns"
+    },
+    {
+      "name": "Shimmering Gloves",
+      "required_level": "17",
+      "source": "Drop"
+    },
+    {
+      "name": "Shimmering Trousers",
+      "required_level": "19",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Sword of Zeal",
+      "required_level": "58",
+      "source": "Drop"
+    },
+    {
+      "name": "Mutant Scale Breastplate",
+      "required_level": "23",
+      "source": "Mutanus the Devourer Wailing Caverns"
+    },
+    {
+      "name": "Corpsemaker",
+      "required_level": "29",
+      "source": "Overlord Ramtusk Razorfen Kraul"
+    },
+    {
+      "name": "Monkey Ring",
+      "required_level": "22",
+      "source": "Willix the Importer Razorfen Kraul"
+    },
+    {
+      "name": "Snake Hoop",
+      "required_level": "22",
+      "source": "Willix the Importer Razorfen Kraul"
+    },
+    {
+      "name": "Enchanted Gold Bloodrobe",
+      "required_level": "31",
+      "source": "The Completed Robe Warlock"
+    },
+    {
+      "name": "Whirlwind Axe",
+      "required_level": "30",
+      "source": "Whirlwind Weapon Warrior"
+    },
+    {
+      "name": "Whirlwind Warhammer",
+      "required_level": "30",
+      "source": "Whirlwind Weapon Warrior"
+    },
+    {
+      "name": "Whirlwind Sword",
+      "required_level": "30",
+      "source": "Whirlwind Weapon Warrior"
+    },
+    {
+      "name": "Azure Silk Pants",
+      "required_level": "23",
+      "source": "Azure Silk Pants Tailoring"
+    },
+    {
+      "name": "Azure Silk Hood",
+      "required_level": "24",
+      "source": "Azure Silk Hood Tailoring"
+    },
+    {
+      "name": "Silk Headband",
+      "required_level": "27",
+      "source": "Silk Headband Tailoring"
+    },
+    {
+      "name": "Robe of Power",
+      "required_level": "33",
+      "source": "Robe of Power Tailoring"
+    },
+    {
+      "name": "Smite's Mighty Hammer",
+      "required_level": "18",
+      "source": "Mr. Smite The Deadmines"
+    },
+    {
+      "name": "Herbalist's Gloves",
+      "required_level": "22",
+      "source": "Herbalist's Gloves Leatherworking"
+    },
+    {
+      "name": "Dusky Bracers",
+      "required_level": "32",
+      "source": "Dusky Bracers Leatherworking"
+    },
+    {
+      "name": "Dusky Belt",
+      "required_level": "34",
+      "source": "Dusky Belt Leatherworking"
+    },
+    {
+      "name": "Ragefire Wand",
+      "required_level": "30",
+      "source": "Mage's Wand Mage"
+    },
+    {
+      "name": "Icefury Wand",
+      "required_level": "30",
+      "source": "Mage's Wand Mage"
+    },
+    {
+      "name": "Celestial Orb",
+      "required_level": "35",
+      "source": "Celestial Power Mage"
+    },
+    {
+      "name": "Falcon's Hook",
+      "required_level": "39",
+      "source": "Drop"
+    },
+    {
+      "name": "Band of the Unicorn",
+      "required_level": "43",
+      "source": "Drop"
+    },
+    {
+      "name": "Orb of the Forgotten Seer",
+      "required_level": "33",
+      "source": "Bloodmage Thalnos Scarlet Monastery"
+    },
+    {
+      "name": "Ironspine's Eye",
+      "required_level": "30",
+      "source": "Ironspine Scarlet Monastery"
+    },
+    {
+      "name": "Illusionary Rod",
+      "required_level": "34",
+      "source": "Arcanist Doan Scarlet Monastery"
+    },
+    {
+      "name": "Hypnotic Blade",
+      "required_level": "34",
+      "source": "Arcanist Doan Scarlet Monastery"
+    },
+    {
+      "name": "Ravager",
+      "required_level": "37",
+      "source": "Herod Scarlet Monastery"
+    },
+    {
+      "name": "Herod's Shoulder",
+      "required_level": "37",
+      "source": "Herod Scarlet Monastery"
+    },
+    {
+      "name": "Raging Berserker's Helm",
+      "required_level": "37",
+      "source": "Herod Scarlet Monastery"
+    },
+    {
+      "name": "Whitemane's Chapeau",
+      "required_level": "39",
+      "source": "High Inquisitor Whitemane Scarlet Monastery"
+    },
+    {
+      "name": "Hand of Righteousness",
+      "required_level": "39",
+      "source": "High Inquisitor Whitemane Scarlet Monastery"
+    },
+    {
+      "name": "Triune Amulet",
+      "required_level": "39",
+      "source": "High Inquisitor Whitemane Scarlet Monastery"
+    },
+    {
+      "name": "Gauntlets of Divinity",
+      "required_level": "39",
+      "source": "Scarlet Commander Mograine Scarlet Monastery"
+    },
+    {
+      "name": "Aegis of the Scarlet Commander",
+      "required_level": "39",
+      "source": "Scarlet Commander Mograine Scarlet Monastery"
+    },
+    {
+      "name": "Six Demon Bag",
+      "required_level": "46",
+      "source": "Drop Vendor"
+    },
+    {
+      "name": "Ornate Mithril Boots",
+      "required_level": "44",
+      "source": "Ornate Mithril Boots Blacksmithing"
+    },
+    {
+      "name": "Ornate Mithril Helm",
+      "required_level": "44",
+      "source": "Ornate Mithril Helm Blacksmithing"
+    },
+    {
+      "name": "Big Black Mace",
+      "required_level": "41",
+      "source": "Big Black Mace Blacksmithing"
+    },
+    {
+      "name": "Phantom Blade",
+      "required_level": "44",
+      "source": "Phantom Blade Blacksmithing"
+    },
+    {
+      "name": "Sizzle Stick",
+      "required_level": "15",
+      "source": "Deviate Eradication Wailing Caverns"
+    },
+    {
+      "name": "Nightscape Tunic",
+      "required_level": "36",
+      "source": "Nightscape Tunic Leatherworking"
+    },
+    {
+      "name": "Nightscape Headband",
+      "required_level": "36",
+      "source": "Nightscape Headband Leatherworking"
+    },
+    {
+      "name": "Nightscape Shoulders",
+      "required_level": "37",
+      "source": "Nightscape Shoulders Leatherworking"
+    },
+    {
+      "name": "Nightscape Pants",
+      "required_level": "41",
+      "source": "Nightscape Pants Leatherworking"
+    },
+    {
+      "name": "Nightscape Boots",
+      "required_level": "42",
+      "source": "Nightscape Boots Leatherworking"
+    },
+    {
+      "name": "Tough Scorpid Breastplate",
+      "required_level": "39",
+      "source": "Tough Scorpid Breastplate Leatherworking"
+    },
+    {
+      "name": "The Butcher",
+      "required_level": "26",
+      "source": "Drop"
+    },
+    {
+      "name": "Wolfshead Helm",
+      "required_level": "40",
+      "source": "Wolfshead Helm Leatherworking"
+    },
+    {
+      "name": "The 1 Ring",
+      "required_level": "10",
+      "source": "Fished"
+    },
+    {
+      "name": "Sul'thraze the Lasher",
+      "required_level": "50",
+      "source": "-"
+    },
+    {
+      "name": "Expert Goldminer's Helmet",
+      "required_level": "33",
+      "source": "Digmaster Shovelphlange"
+    },
+    {
+      "name": "Sang'thraze the Deflector",
+      "required_level": "44",
+      "source": "Antu'sul Zul'Farrak"
+    },
+    {
+      "name": "The Rockpounder",
+      "required_level": "44",
+      "source": "Archaedas Uldaman"
+    },
+    {
+      "name": "Stoneslayer",
+      "required_level": "44",
+      "source": "Archaedas Uldaman"
+    },
+    {
+      "name": "Pendulum of Doom",
+      "required_level": "39",
+      "source": "Zone Drop Uldaman"
+    },
+    {
+      "name": "Manual Crowd Pummeler",
+      "required_level": "29",
+      "source": "Zone Drop Gnomeregan"
+    },
+    {
+      "name": "Big Bad Pauldrons",
+      "required_level": "45",
+      "source": "Chief Ukorz Sandscalp Zul'Farrak"
+    },
+    {
+      "name": "Embrace of the Lycan",
+      "required_level": "45",
+      "source": "Chief Ukorz Sandscalp Zul'Farrak"
+    },
+    {
+      "name": "Electromagnetic Gigaflux Reactivator",
+      "required_level": "32",
+      "source": "Mekgineer Thermaplugg Gnomeregan"
+    },
+    {
+      "name": "Masons Fraternity Ring",
+      "required_level": "40",
+      "source": "Divino-matic Rod Zul'Farrak"
+    },
+    {
+      "name": "Vice Grips",
+      "required_level": "43",
+      "source": "Antu'sul Zul'Farrak"
+    },
+    {
+      "name": "Failed Flying Experiment",
+      "required_level": "40",
+      "source": "Rescue OOX-22/FE! Feralas"
+    },
+    {
+      "name": "Reforged Blade of Heroes",
+      "required_level": "33",
+      "source": "-"
+    },
+    {
+      "name": "Simple Britches",
+      "required_level": "9",
+      "source": "Drop"
+    },
+    {
+      "name": "Bandit Bracers",
+      "required_level": "14",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Ivycloth Bracelets",
+      "required_level": "20",
+      "source": "Drop"
+    },
+    {
+      "name": "Ivycloth Cloak",
+      "required_level": "20",
+      "source": "Drop"
+    },
+    {
+      "name": "Conjurer's Bracers",
+      "required_level": "30",
+      "source": "Drop"
+    },
+    {
+      "name": "Black Mageweave Gloves",
+      "required_level": "38",
+      "source": "Black Mageweave Gloves Tailoring"
+    },
+    {
+      "name": "Shadoweave Robe",
+      "required_level": "38",
+      "source": "Shadoweave Robe Tailoring"
+    },
+    {
+      "name": "White Bandit Mask",
+      "required_level": "38",
+      "source": "White Bandit Mask Tailoring"
+    },
+    {
+      "name": "Red Mageweave Pants",
+      "required_level": "38",
+      "source": "Red Mageweave Pants Tailoring"
+    },
+    {
+      "name": "Dreamweave Gloves",
+      "required_level": "40",
+      "source": "Dreamweave Gloves Tailoring"
+    },
+    {
+      "name": "Dreamweave Vest",
+      "required_level": "40",
+      "source": "Dreamweave Vest Tailoring"
+    },
+    {
+      "name": "Black Mageweave Headband",
+      "required_level": "41",
+      "source": "Black Mageweave Headband Tailoring"
+    },
+    {
+      "name": "Black Mageweave Boots",
+      "required_level": "41",
+      "source": "Crafted Drop"
+    },
+    {
+      "name": "Shadoweave Shoulders",
+      "required_level": "42",
+      "source": "Shadoweave Shoulders Tailoring"
+    },
+    {
+      "name": "Dreamweave Circlet",
+      "required_level": "45",
+      "source": "Dreamweave Circlet Tailoring"
+    },
+    {
+      "name": "Scarlet Chestpiece",
+      "required_level": "34",
+      "source": "Scarlet Champion Scarlet Monastery"
+    },
+    {
+      "name": "Scarlet Belt",
+      "required_level": "32",
+      "source": "Zone Drop Scarlet Monastery"
+    },
+    {
+      "name": "Scarlet Leggings",
+      "required_level": "38",
+      "source": "Zone Drop Scarlet Monastery"
+    },
+    {
+      "name": "Scarlet Boots",
+      "required_level": "30",
+      "source": "Zone Drop Scarlet Monastery"
+    },
+    {
+      "name": "Blackened Defias Armor",
+      "required_level": "19",
+      "source": "Edwin VanCleef The Deadmines"
+    },
+    {
+      "name": "Blackened Defias Leggings",
+      "required_level": "13",
+      "source": "Zone Drop The Deadmines"
+    },
+    {
+      "name": "Blackened Defias Gloves",
+      "required_level": "13",
+      "source": "Zone Drop The Deadmines"
+    },
+    {
+      "name": "Blackened Defias Boots",
+      "required_level": "13",
+      "source": "Defias Strip Miner The Deadmines"
+    },
+    {
+      "name": "Blackened Defias Belt",
+      "required_level": "17",
+      "source": "Captain Greenskin The Deadmines"
+    },
+    {
+      "name": "Leggings of the Fang",
+      "required_level": "18",
+      "source": "Lord Cobrahn Wailing Caverns"
+    },
+    {
+      "name": "Gloves of the Fang",
+      "required_level": "14",
+      "source": "Druid of the Fang Wailing Caverns"
+    },
+    {
+      "name": "Chained Essence of Eranikus",
+      "required_level": "48",
+      "source": "The Essence of Eranikus The Temple of Atal'Hakkar"
+    },
+    {
+      "name": "Dragonclaw Ring",
+      "required_level": "32",
+      "source": "Extinguishing the Idol Razorfen Downs"
+    },
+    {
+      "name": "X'caliboar",
+      "required_level": "35",
+      "source": "Ragglesnout Razorfen Downs"
+    },
+    {
+      "name": "Coldrage Dagger",
+      "required_level": "39",
+      "source": "Amnennar the Coldbringer Razorfen Downs"
+    },
+    {
+      "name": "Icemetal Barbute",
+      "required_level": "40",
+      "source": "Amnennar the Coldbringer Razorfen Downs"
+    },
+    {
+      "name": "Fleshhide Shoulders",
+      "required_level": "37",
+      "source": "Glutton Razorfen Downs"
+    },
+    {
+      "name": "Carapace of Tuten'kash",
+      "required_level": "40",
+      "source": "Tuten'kash Razorfen Downs"
+    },
+    {
+      "name": "Drakestone",
+      "required_level": "49",
+      "source": "Boss Drop The Temple of Atal'Hakkar"
+    },
+    {
+      "name": "Dragon's Call",
+      "required_level": "52",
+      "source": "Shade of Eranikus The Temple of Atal'Hakkar"
+    },
+    {
+      "name": "Jang'thraze the Protector",
+      "required_level": "45",
+      "source": "Chief Ukorz Sandscalp Zul'Farrak"
+    },
+    {
+      "name": "Archaedic Stone",
+      "required_level": "42",
+      "source": "Archaedas Uldaman"
+    },
+    {
+      "name": "Carrot on a Stick",
+      "required_level": "40",
+      "source": "Quest Vendor"
+    },
+    {
+      "name": "Lesser Magic Wand",
+      "required_level": "5",
+      "source": "Lesser Magic Wand Enchanting"
+    },
+    {
+      "name": "Greater Magic Wand",
+      "required_level": "13",
+      "source": "Greater Magic Wand Enchanting"
+    },
+    {
+      "name": "Uther's Strength",
+      "required_level": "47",
+      "source": "Drop"
+    },
+    {
+      "name": "Spritecaster Cape",
+      "required_level": "47",
+      "source": "Houndmaster Grebmar Blackrock Depths"
+    },
+    {
+      "name": "Kentic Amice",
+      "required_level": "47",
+      "source": "High Interrogator Gerstahn Blackrock Depths"
+    },
+    {
+      "name": "Blackveil Cape",
+      "required_level": "48",
+      "source": "High Interrogator Gerstahn Blackrock Depths"
+    },
+    {
+      "name": "Ban'thok Sash",
+      "required_level": "49",
+      "source": "Ok'thor the Breaker Blackrock Depths"
+    },
+    {
+      "name": "Naglering",
+      "required_level": "54",
+      "source": "Golem Lord Argelmach Blackrock Depths"
+    },
+    {
+      "name": "Ironfoe",
+      "required_level": "55",
+      "source": "Emperor Dagran Thaurissan Blackrock Depths"
+    },
+    {
+      "name": "Savage Gladiator Chain",
+      "required_level": "52",
+      "source": "Gorosh the Dervish Blackrock Depths"
+    },
+    {
+      "name": "Boreal Mantle",
+      "required_level": "52",
+      "source": "Warder Stilgiss Blackrock Depths"
+    },
+    {
+      "name": "Force of Will",
+      "required_level": "55",
+      "source": "General Angerforge Blackrock Depths"
+    },
+    {
+      "name": "Smoking Heart of the Mountain",
+      "required_level": "50",
+      "source": "Crafted Drop"
+    },
+    {
+      "name": "Hand of Justice",
+      "required_level": "53",
+      "source": "Emperor Dagran Thaurissan Blackrock Depths"
+    },
+    {
+      "name": "Second Wind",
+      "required_level": "54",
+      "source": "Golem Lord Argelmach Blackrock Depths"
+    },
+    {
+      "name": "Omnicast Boots",
+      "required_level": "54",
+      "source": "Golem Lord Argelmach Blackrock Depths"
+    },
+    {
+      "name": "Spirit of Aquementas",
+      "required_level": "47",
+      "source": "Quest Vendor"
+    },
+    {
+      "name": "Linken's Boomerang",
+      "required_level": "47",
+      "source": "Quest Vendor"
+    },
+    {
+      "name": "The Hammer of Grace",
+      "required_level": "52",
+      "source": "Chest of The Seven Blackrock Depths"
+    },
+    {
+      "name": "Dreadforge Retaliator",
+      "required_level": "54",
+      "source": "Emperor Dagran Thaurissan Blackrock Depths"
+    },
+    {
+      "name": "Lead Band",
+      "required_level": "15",
+      "source": "Drop"
+    },
+    {
+      "name": "Viridian Band",
+      "required_level": "18",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Coral Band",
+      "required_level": "20",
+      "source": "Drop"
+    },
+    {
+      "name": "Meadow Ring",
+      "required_level": "17",
+      "source": "Drop"
+    },
+    {
+      "name": "Prairie Ring",
+      "required_level": "20",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Spectral Necklace",
+      "required_level": "25",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Demon Band",
+      "required_level": "19",
+      "source": "Drop"
+    },
+    {
+      "name": "Wyrmhide Spaulders",
+      "required_level": "52",
+      "source": "A Taste of Flame Blackrock Depths"
+    },
+    {
+      "name": "Star of Mystaria",
+      "required_level": "58",
+      "source": "Zone Drop Stratholme"
+    },
+    {
+      "name": "Merciless Axe",
+      "required_level": "26",
+      "source": "Vendors"
+    },
+    {
+      "name": "Seal of Ascension",
+      "required_level": "57",
+      "source": "Drop Quest"
+    },
+    {
+      "name": "Imperial Plate Bracers",
+      "required_level": "49",
+      "source": "Imperial Plate Bracers Blacksmithing"
+    },
+    {
+      "name": "Hands of the Exalted Herald",
+      "required_level": "54",
+      "source": "Boss Drop Blackrock Depths"
+    },
+    {
+      "name": "Battlechaser's Greaves",
+      "required_level": "50",
+      "source": "Zone Drop Blackrock Depths"
+    },
+    {
+      "name": "Felstriker",
+      "required_level": "58",
+      "source": "Warchief Rend Blackhand Blackrock Spire"
+    },
+    {
+      "name": "Blackblade of Shahram",
+      "required_level": "58",
+      "source": "General Drakkisath Blackrock Spire"
+    },
+    {
+      "name": "Draconian Deflector",
+      "required_level": "58",
+      "source": "Zone Drop Blackrock Spire"
+    },
+    {
+      "name": "Demon Forged Breastplate",
+      "required_level": "52",
+      "source": "Demon Forged Breastplate Blacksmithing"
+    },
+    {
+      "name": "Stronghold Gauntlets",
+      "required_level": "57",
+      "source": "Stronghold Gauntlets Blacksmithing"
+    },
+    {
+      "name": "Lionheart Helm",
+      "required_level": "56",
+      "source": "Lionheart Helm Blacksmithing"
+    },
+    {
+      "name": "Blackcrow",
+      "required_level": "54",
+      "source": "Shadow Hunter Vosh'gajin Blackrock Spire"
+    },
+    {
+      "name": "Pip's Skinner",
+      "required_level": "58",
+      "source": "The Beast Blackrock Spire"
+    },
+    {
+      "name": "Breastplate of Bloodthirst",
+      "required_level": "57",
+      "source": "Breastplate of Bloodthirst Winterspring"
+    },
+    {
+      "name": "Heartseeker",
+      "required_level": "58",
+      "source": "Heartseeker Blacksmithing"
+    },
+    {
+      "name": "Arcanite Reaper",
+      "required_level": "58",
+      "source": "Arcanite Reaper Blacksmithing"
+    },
+    {
+      "name": "Annihilator",
+      "required_level": "58",
+      "source": "Annihilator Blacksmithing"
+    },
+    {
+      "name": "Argent Dawn Commission",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Breastplate of the Chromatic Flight",
+      "required_level": "57",
+      "source": "Breastplate of the Chromatic Flight Western Plaguelands"
+    },
+    {
+      "name": "Truestrike Shoulders",
+      "required_level": "56",
+      "source": "Pyroguard Emberseer Blackrock Spire"
+    },
+    {
+      "name": "Briarwood Reed",
+      "required_level": "55",
+      "source": "Jed Runewatcher Blackrock Spire"
+    },
+    {
+      "name": "Battleborn Armbraces",
+      "required_level": "58",
+      "source": "Warchief Rend Blackhand Blackrock Spire"
+    },
+    {
+      "name": "Dal'Rend's Tribal Guardian",
+      "required_level": "58",
+      "source": "Warchief Rend Blackhand Blackrock Spire"
+    },
+    {
+      "name": "Dal'Rend's Sacred Charge",
+      "required_level": "58",
+      "source": "Warchief Rend Blackhand Blackrock Spire"
+    },
+    {
+      "name": "Blackmist Armguards",
+      "required_level": "58",
+      "source": "The Beast Blackrock Spire"
+    },
+    {
+      "name": "Prospector Axe",
+      "required_level": "15",
+      "source": "Drop"
+    },
+    {
+      "name": "Skycaller",
+      "required_level": "16",
+      "source": "Drop"
+    },
+    {
+      "name": "Darkweave Breeches",
+      "required_level": "17",
+      "source": "Drop"
+    },
+    {
+      "name": "Searing Blade",
+      "required_level": "18",
+      "source": "Drop"
+    },
+    {
+      "name": "Magician's Mantle",
+      "required_level": "20",
+      "source": "Drop"
+    },
+    {
+      "name": "Maiden's Circle",
+      "required_level": "55",
+      "source": "Drop"
+    },
+    {
+      "name": "Lord Alexander's Battle Axe",
+      "required_level": "51",
+      "source": "Drop"
+    },
+    {
+      "name": "Elder Wizard's Mantle",
+      "required_level": "51",
+      "source": "Drop"
+    },
+    {
+      "name": "Serathil",
+      "required_level": "56",
+      "source": "Drop"
+    },
+    {
+      "name": "Killmaim",
+      "required_level": "21",
+      "source": "Drop"
+    },
+    {
+      "name": "Executioner's Cleaver",
+      "required_level": "43",
+      "source": "Drop"
+    },
+    {
+      "name": "Zealot Blade",
+      "required_level": "29",
+      "source": "Drop"
+    },
+    {
+      "name": "Speedsteel Rapier",
+      "required_level": "36",
+      "source": "Drop"
+    },
+    {
+      "name": "Assassination Blade",
+      "required_level": "52",
+      "source": "Drop"
+    },
+    {
+      "name": "Heartseeking Crossbow",
+      "required_level": "51",
+      "source": "Drop"
+    },
+    {
+      "name": "Blade of the Titans",
+      "required_level": "44",
+      "source": "Drop"
+    },
+    {
+      "name": "Warmonger",
+      "required_level": "47",
+      "source": "Drop"
+    },
+    {
+      "name": "Thunderwood",
+      "required_level": "22",
+      "source": "Drop"
+    },
+    {
+      "name": "Jaina's Firestarter",
+      "required_level": "37",
+      "source": "Drop"
+    },
+    {
+      "name": "Painweaver Band",
+      "required_level": "58",
+      "source": "General Drakkisath Blackrock Spire"
+    },
+    {
+      "name": "Cassandra's Grace",
+      "required_level": "42",
+      "source": "Drop"
+    },
+    {
+      "name": "Wolffear Harness",
+      "required_level": "31",
+      "source": "Drop"
+    },
+    {
+      "name": "Lil Timmy's Peashooter",
+      "required_level": "16",
+      "source": "Drop"
+    },
+    {
+      "name": "Brigam Girdle",
+      "required_level": "58",
+      "source": "General Drakkisath Blackrock Spire"
+    },
+    {
+      "name": "Skyshroud Leggings",
+      "required_level": "55",
+      "source": "Highlord Omokk Blackrock Spire"
+    },
+    {
+      "name": "Rosewine Circle",
+      "required_level": "55",
+      "source": "Urok Doomhowl Blackrock Spire"
+    },
+    {
+      "name": "Bashguuder",
+      "required_level": "55",
+      "source": "Ghok Bashguud Blackrock Spire"
+    },
+    {
+      "name": "Seal of the Dawn",
+      "required_level": "55",
+      "source": "The Active Agent Stratholme"
+    },
+    {
+      "name": "Argent Defender",
+      "required_level": "55",
+      "source": "The Argent Hold Eastern Plaguelands"
+    },
+    {
+      "name": "Argent Avenger",
+      "required_level": "55",
+      "source": "The Argent Hold Eastern Plaguelands"
+    },
+    {
+      "name": "Cloudrunner Girdle",
+      "required_level": "55",
+      "source": "Quartermaster Zigris Blackrock Spire"
+    },
+    {
+      "name": "Hands of Power",
+      "required_level": "55",
+      "source": "Quartermaster Zigris Blackrock Spire"
+    },
+    {
+      "name": "Rivenspike",
+      "required_level": "53",
+      "source": "Spirestone Butcher Blackrock Spire"
+    },
+    {
+      "name": "Cape of the Black Baron",
+      "required_level": "58",
+      "source": "Baron Rivendare Stratholme"
+    },
+    {
+      "name": "Robes of the Exalted",
+      "required_level": "58",
+      "source": "Baron Rivendare Stratholme"
+    },
+    {
+      "name": "Tome of Knowledge",
+      "required_level": "56",
+      "source": "Archivist Galford Stratholme"
+    },
+    {
+      "name": "Archivist Cape",
+      "required_level": "56",
+      "source": "Archivist Galford Stratholme"
+    },
+    {
+      "name": "Skul's Ghastly Touch",
+      "required_level": "52",
+      "source": "Skul Stratholme"
+    },
+    {
+      "name": "Stoneskin Gargoyle Cape",
+      "required_level": "56",
+      "source": "Stonespine Stratholme"
+    },
+    {
+      "name": "Mask of the Unforgiven",
+      "required_level": "52",
+      "source": "The Unforgiven Stratholme"
+    },
+    {
+      "name": "Runeblade of Baron Rivendare",
+      "required_level": "58",
+      "source": "Baron Rivendare Stratholme"
+    },
+    {
+      "name": "Ramstein's Lightning Bolts",
+      "required_level": "55",
+      "source": "Ramstein the Gorger Stratholme"
+    },
+    {
+      "name": "Banshee Finger",
+      "required_level": "55",
+      "source": "Baroness Anastari Stratholme"
+    },
+    {
+      "name": "Spectral Essence",
+      "required_level": "55",
+      "source": "Kirtonos the Herald Scholomance"
+    },
+    {
+      "name": "Runecloth Belt",
+      "required_level": "46",
+      "source": "Runecloth Belt Tailoring"
+    },
+    {
+      "name": "Runecloth Gloves",
+      "required_level": "50",
+      "source": "Runecloth Gloves Tailoring"
+    },
+    {
+      "name": "Bonecreeper Stylus",
+      "required_level": "57",
+      "source": "Darkmaster Gandling Scholomance"
+    },
+    {
+      "name": "Witchblade",
+      "required_level": "57",
+      "source": "Darkmaster Gandling Scholomance"
+    },
+    {
+      "name": "Loomguard Armbraces",
+      "required_level": "56",
+      "source": "Kirtonos the Herald Scholomance"
+    },
+    {
+      "name": "Cindercloth Cloak",
+      "required_level": "50",
+      "source": "Cindercloth Cloak Tailoring"
+    },
+    {
+      "name": "Felcloth Shoulders",
+      "required_level": "57",
+      "source": "Felcloth Shoulders Tailoring"
+    },
+    {
+      "name": "Robe of Winter Night",
+      "required_level": "52",
+      "source": "Robe of Winter Night Tailoring"
+    },
+    {
+      "name": "Subterranean Cape",
+      "required_level": "13",
+      "source": "Taragaman the Hungerer Ragefire Chasm"
+    },
+    {
+      "name": "Robe of the Archmage",
+      "required_level": "57",
+      "source": "Robe of the Archmage Tailoring"
+    },
+    {
+      "name": "Robe of the Void",
+      "required_level": "57",
+      "source": "Robe of the Void Tailoring"
+    },
+    {
+      "name": "Truefaith Vestments",
+      "required_level": "57",
+      "source": "Truefaith Vestments Tailoring"
+    },
+    {
+      "name": "Buccaneer's Bracers",
+      "required_level": "14",
+      "source": "Drop Fished"
+    },
+    {
+      "name": "Edgemaster's Handguards",
+      "required_level": "44",
+      "source": "Drop"
+    },
+    {
+      "name": "Stockade Pauldrons",
+      "required_level": "50",
+      "source": "Drop"
+    },
+    {
+      "name": "Sash of Mercy",
+      "required_level": "56",
+      "source": "Drop"
+    },
+    {
+      "name": "Cloudkeeper Legplates",
+      "required_level": "57",
+      "source": "Drop"
+    },
+    {
+      "name": "Alcor's Sunrazor",
+      "required_level": "58",
+      "source": "Drop"
+    },
+    {
+      "name": "Bristlebark Amice",
+      "required_level": "22",
+      "source": "Drop"
+    },
+    {
+      "name": "Bloodmail Boots",
+      "required_level": "56",
+      "source": "Zone Drop Scholomance"
+    },
+    {
+      "name": "Cadaverous Armor",
+      "required_level": "56",
+      "source": "Zone Drop Scholomance"
+    },
+    {
+      "name": "Red Dragonscale Breastplate",
+      "required_level": "56",
+      "source": "Red Dragonscale Breastplate Leatherworking"
+    },
+    {
+      "name": "Black Dragonscale Breastplate",
+      "required_level": "53",
+      "source": "Black Dragonscale Breastplate Leatherworking"
+    },
+    {
+      "name": "Black Dragonscale Shoulders",
+      "required_level": "55",
+      "source": "Black Dragonscale Shoulders Leatherworking"
+    },
+    {
+      "name": "Living Shoulders",
+      "required_level": "49",
+      "source": "Living Shoulders Leatherworking"
+    },
+    {
+      "name": "Devilsaur Leggings",
+      "required_level": "55",
+      "source": "Devilsaur Leggings Leatherworking"
+    },
+    {
+      "name": "Devilsaur Gauntlets",
+      "required_level": "53",
+      "source": "Devilsaur Gauntlets Leatherworking"
+    },
+    {
+      "name": "Wicked Leather Bracers",
+      "required_level": "48",
+      "source": "Wicked Leather Bracers Leatherworking"
+    },
+    {
+      "name": "Wicked Leather Headband",
+      "required_level": "51",
+      "source": "Wicked Leather Headband Leatherworking"
+    },
+    {
+      "name": "Onyxia Scale Cloak",
+      "required_level": "55",
+      "source": "Onyxia Scale Cloak Leatherworking"
+    },
+    {
+      "name": "Lunar Wand",
+      "required_level": "59",
+      "source": "Drop"
+    },
+    {
+      "name": "Mark of Fordring",
+      "required_level": "52",
+      "source": "In Dreams Western Plaguelands"
+    },
+    {
+      "name": "Kodobone Necklace",
+      "required_level": "33",
+      "source": "Bone Collector Desolace"
+    },
+    {
+      "name": "Mirah's Song",
+      "required_level": "55",
+      "source": "Kirtonos the Herald Scholomance"
+    },
+    {
+      "name": "Arcanite Dragonling",
+      "required_level": "50",
+      "source": "Arcanite Dragonling Engineering"
+    },
+    {
+      "name": "Fordring's Seal",
+      "required_level": "52",
+      "source": "In Dreams Western Plaguelands"
+    },
+    {
+      "name": "Beaststalker's Bindings",
+      "required_level": "52",
+      "source": "Drop"
+    },
+    {
+      "name": "Magister's Boots",
+      "required_level": "54",
+      "source": "Hearthsinger Forresten Stratholme"
+    },
+    {
+      "name": "Magister's Bindings",
+      "required_level": "52",
+      "source": "Zone Drop Blackrock Spire"
+    },
+    {
+      "name": "Magister's Belt",
+      "required_level": "53",
+      "source": "Drop"
+    },
+    {
+      "name": "Devout Mantle",
+      "required_level": "55",
+      "source": "Solakar Flamewreath Blackrock Spire"
+    },
+    {
+      "name": "Dreadmist Bracers",
+      "required_level": "52",
+      "source": "Zone Drop Blackrock Spire"
+    },
+    {
+      "name": "Shadowcraft Cap",
+      "required_level": "57",
+      "source": "Darkmaster Gandling Scholomance"
+    },
+    {
+      "name": "Shadowcraft Spaulders",
+      "required_level": "55",
+      "source": "Zone Drop Stratholme"
+    },
+    {
+      "name": "Shadowcraft Pants",
+      "required_level": "56",
+      "source": "Baron Rivendare Stratholme"
+    },
+    {
+      "name": "Shadowcraft Bracers",
+      "required_level": "52",
+      "source": "Drop"
+    },
+    {
+      "name": "Shadowcraft Boots",
+      "required_level": "54",
+      "source": "Rattlegore Scholomance"
+    },
+    {
+      "name": "Shadowcraft Gloves",
+      "required_level": "54",
+      "source": "Shadow Hunter Vosh'gajin Blackrock Spire"
+    },
+    {
+      "name": "Shadowcraft Belt",
+      "required_level": "53",
+      "source": "Zone Drop Blackrock Spire"
+    },
+    {
+      "name": "Shadowcraft Tunic",
+      "required_level": "58",
+      "source": "General Drakkisath Blackrock Spire"
+    },
+    {
+      "name": "Lightforge Spaulders",
+      "required_level": "55",
+      "source": "The Beast Blackrock Spire"
+    },
+    {
+      "name": "Breastplate of Valor",
+      "required_level": "58",
+      "source": "General Drakkisath Blackrock Spire"
+    },
+    {
+      "name": "Helm of Valor",
+      "required_level": "57",
+      "source": "Darkmaster Gandling Scholomance"
+    },
+    {
+      "name": "Spaulders of Valor",
+      "required_level": "55",
+      "source": "Warchief Rend Blackhand Blackrock Spire"
+    },
+    {
+      "name": "Boots of Valor",
+      "required_level": "54",
+      "source": "Kirtonos the Herald Scholomance"
+    },
+    {
+      "name": "Bracers of Valor",
+      "required_level": "52",
+      "source": "Zone Drop Blackrock Spire"
+    },
+    {
+      "name": "Belt of Valor",
+      "required_level": "53",
+      "source": "Drop"
+    },
+    {
+      "name": "Gauntlets of Valor",
+      "required_level": "54",
+      "source": "Ramstein the Gorger Stratholme"
+    },
+    {
+      "name": "Silkstream Cuffs",
+      "required_level": "30",
+      "source": "Book of the Ancients Desolace"
+    },
+    {
+      "name": "Arcanist Crown",
+      "required_level": "60",
+      "source": "Garr Molten Core"
+    },
+    {
+      "name": "Nightslayer Shoulder Pads",
+      "required_level": "60",
+      "source": "Sulfuron Harbinger Molten Core"
+    },
+    {
+      "name": "Bloodfang Chestpiece",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Bloodfang Hood",
+      "required_level": "60",
+      "source": "Onyxia"
+    },
+    {
+      "name": "Bloodfang Pants",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Bloodfang Belt",
+      "required_level": "60",
+      "source": "Vaelastrasz the Corrupt Blackwing Lair"
+    },
+    {
+      "name": "Bloodfang Bracers",
+      "required_level": "60",
+      "source": "Razorgore the Untamed Blackwing Lair"
+    },
+    {
+      "name": "Netherwind Gloves",
+      "required_level": "60",
+      "source": "Boss Drop Blackwing Lair"
+    },
+    {
+      "name": "Netherwind Crown",
+      "required_level": "60",
+      "source": "Onyxia"
+    },
+    {
+      "name": "Netherwind Pants",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Boots of Transcendence",
+      "required_level": "60",
+      "source": "Broodlord Lashlayer Blackwing Lair"
+    },
+    {
+      "name": "Handguards of Transcendence",
+      "required_level": "60",
+      "source": "Boss Drop Blackwing Lair"
+    },
+    {
+      "name": "Halo of Transcendence",
+      "required_level": "60",
+      "source": "Onyxia"
+    },
+    {
+      "name": "Leggings of Transcendence",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Robes of Transcendence",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Pauldrons of Transcendence",
+      "required_level": "60",
+      "source": "Chromaggus Blackwing Lair"
+    },
+    {
+      "name": "Belt of Transcendence",
+      "required_level": "60",
+      "source": "Vaelastrasz the Corrupt Blackwing Lair"
+    },
+    {
+      "name": "Bindings of Transcendence",
+      "required_level": "60",
+      "source": "Razorgore the Untamed Blackwing Lair"
+    },
+    {
+      "name": "Nemesis Skullcap",
+      "required_level": "60",
+      "source": "Onyxia"
+    },
+    {
+      "name": "Nemesis Belt",
+      "required_level": "60",
+      "source": "Vaelastrasz the Corrupt Blackwing Lair"
+    },
+    {
+      "name": "Dragonstalker's Spaulders",
+      "required_level": "60",
+      "source": "Chromaggus Blackwing Lair"
+    },
+    {
+      "name": "Dragonstalker's Legguards",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Dragonstalker's Helm",
+      "required_level": "60",
+      "source": "Onyxia"
+    },
+    {
+      "name": "Dragonstalker's Breastplate",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Bracers of Ten Storms",
+      "required_level": "60",
+      "source": "Razorgore the Untamed Blackwing Lair"
+    },
+    {
+      "name": "Belt of Ten Storms",
+      "required_level": "60",
+      "source": "Vaelastrasz the Corrupt Blackwing Lair"
+    },
+    {
+      "name": "Gauntlets of Ten Storms",
+      "required_level": "60",
+      "source": "Boss Drop Blackwing Lair"
+    },
+    {
+      "name": "Judgement Crown",
+      "required_level": "60",
+      "source": "Onyxia"
+    },
+    {
+      "name": "Helm of Wrath",
+      "required_level": "60",
+      "source": "Onyxia"
+    },
+    {
+      "name": "Black Dragonscale Boots",
+      "required_level": "56",
+      "source": "Black Dragonscale Boots Leatherworking"
+    },
+    {
+      "name": "Will of the Martyr",
+      "required_level": "55",
+      "source": "Aurius' Reckoning Stratholme"
+    },
+    {
+      "name": "Band of Accuria",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Shard of the Scale",
+      "required_level": "60",
+      "source": "Onyxia"
+    },
+    {
+      "name": "Drillborer Disk",
+      "required_level": "60",
+      "source": "Garr Molten Core"
+    },
+    {
+      "name": "Deathbringer",
+      "required_level": "60",
+      "source": "Onyxia"
+    },
+    {
+      "name": "Striker's Mark",
+      "required_level": "60",
+      "source": "Magmadar Molten Core"
+    },
+    {
+      "name": "Gutgore Ripper",
+      "required_level": "60",
+      "source": "Garr Molten Core"
+    },
+    {
+      "name": "Blastershot Launcher",
+      "required_level": "60",
+      "source": "Golemagg the Incinerator Molten Core"
+    },
+    {
+      "name": "Vis'kag the Bloodletter",
+      "required_level": "60",
+      "source": "Onyxia"
+    },
+    {
+      "name": "Bonereaver's Edge",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Sapphiron Drape",
+      "required_level": "60",
+      "source": "Onyxia"
+    },
+    {
+      "name": "Cloak of the Shrouded Mists",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Azuresong Mageblade",
+      "required_level": "60",
+      "source": "Golemagg the Incinerator Molten Core"
+    },
+    {
+      "name": "Spinal Reaper",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Aurastone Hammer",
+      "required_level": "60",
+      "source": "Garr Molten Core"
+    },
+    {
+      "name": "Choker of Enlightenment",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Empyrean Demolisher",
+      "required_level": "60",
+      "source": "Lord Kazzak Blasted Lands"
+    },
+    {
+      "name": "Sulfuras Hand of Ragnaros",
+      "required_level": "60",
+      "source": "-"
+    },
+    {
+      "name": "Sulfuron Hammer",
+      "required_level": "60",
+      "source": "Sulfuron Hammer Blacksmithing"
+    },
+    {
+      "name": "Master Hunter's Rifle",
+      "required_level": "28",
+      "source": "Big Game Hunter Stranglethorn Vale"
+    },
+    {
+      "name": "Blackstone Ring",
+      "required_level": "49",
+      "source": "Princess Theradras Maraudon"
+    },
+    {
+      "name": "Bracers of the Stone Princess",
+      "required_level": "49",
+      "source": "Princess Theradras Maraudon"
+    },
+    {
+      "name": "Gatorbite Axe",
+      "required_level": "48",
+      "source": "Rotgrip Maraudon"
+    },
+    {
+      "name": "Mark of the Chosen",
+      "required_level": "39",
+      "source": "The Pariah's Instructions Maraudon"
+    },
+    {
+      "name": "Blade of Eternal Darkness",
+      "required_level": "49",
+      "source": "Princess Theradras Maraudon"
+    },
+    {
+      "name": "Zum'rah's Vexing Cane",
+      "required_level": "42",
+      "source": "Witch Doctor Zum'rah Zul'Farrak"
+    },
+    {
+      "name": "Force Reactive Disk",
+      "required_level": "60",
+      "source": "Force Reactive Disk Engineering"
+    },
+    {
+      "name": "Satyr's Bow",
+      "required_level": "53",
+      "source": "Zevrim Thornhoof Dire Maul"
+    },
+    {
+      "name": "Whipvine Cord",
+      "required_level": "54",
+      "source": "Alzzin the Wildshaper Dire Maul"
+    },
+    {
+      "name": "Quel'Serrar",
+      "required_level": "60",
+      "source": "The Forging of Quel'Serrar Onyxia's Lair"
+    },
+    {
+      "name": "Mindtap Talisman",
+      "required_level": "56",
+      "source": "Magister Kalendris Dire Maul"
+    },
+    {
+      "name": "Bracers of the Eclipse",
+      "required_level": "57",
+      "source": "Prince Tortheldrin Dire Maul"
+    },
+    {
+      "name": "Eldritch Reinforced Legplates",
+      "required_level": "57",
+      "source": "Prince Tortheldrin Dire Maul"
+    },
+    {
+      "name": "Padre's Trousers",
+      "required_level": "56",
+      "source": "Illyanna Ravenoak Dire Maul"
+    },
+    {
+      "name": "Distracting Dagger",
+      "required_level": "57",
+      "source": "Prince Tortheldrin Dire Maul"
+    },
+    {
+      "name": "Felcloth Gloves",
+      "required_level": "57",
+      "source": "Felcloth Gloves Tailoring"
+    },
+    {
+      "name": "Bonecrusher",
+      "required_level": "56",
+      "source": "Quests Dire Maul"
+    },
+    {
+      "name": "Backwood Helm",
+      "required_level": "56",
+      "source": "Quests Dire Maul"
+    },
+    {
+      "name": "Royal Seal of Eldre'Thalas",
+      "required_level": "54",
+      "source": "The Arcanist's Cookbook Dire Maul"
+    },
+    {
+      "name": "Royal Seal of Eldre'Thalas",
+      "required_level": "54",
+      "source": "The Arcanist's Cookbook Dire Maul"
+    },
+    {
+      "name": "Royal Seal of Eldre'Thalas",
+      "required_level": "54",
+      "source": "The Arcanist's Cookbook Dire Maul"
+    },
+    {
+      "name": "Royal Seal of Eldre'Thalas",
+      "required_level": "54",
+      "source": "The Arcanist's Cookbook Dire Maul"
+    },
+    {
+      "name": "Royal Seal of Eldre'Thalas",
+      "required_level": "54",
+      "source": "The Arcanist's Cookbook Dire Maul"
+    },
+    {
+      "name": "Royal Seal of Eldre'Thalas",
+      "required_level": "54",
+      "source": "The Arcanist's Cookbook Dire Maul"
+    },
+    {
+      "name": "Insightful Hood",
+      "required_level": "56",
+      "source": "Cho'Rush the Observer Dire Maul"
+    },
+    {
+      "name": "Sublime Wristguards",
+      "required_level": "55",
+      "source": "Boss Drop Dire Maul"
+    },
+    {
+      "name": "Tarnished Elven Ring",
+      "required_level": "56",
+      "source": "Zone Drop Dire Maul"
+    },
+    {
+      "name": "Mugger's Belt",
+      "required_level": "57",
+      "source": "Captain Kromcrush Dire Maul"
+    },
+    {
+      "name": "Hide of the Wild",
+      "required_level": "57",
+      "source": "Hide of the Wild Leatherworking"
+    },
+    {
+      "name": "Barbarous Blade",
+      "required_level": "58",
+      "source": "King Gordok Dire Maul"
+    },
+    {
+      "name": "Brightly Glowing Stone",
+      "required_level": "58",
+      "source": "King Gordok Dire Maul"
+    },
+    {
+      "name": "Harmonious Gauntlets",
+      "required_level": "58",
+      "source": "King Gordok Dire Maul"
+    },
+    {
+      "name": "Rod of the Ogre Magi",
+      "required_level": "58",
+      "source": "Zone Drop Dire Maul"
+    },
+    {
+      "name": "Puissant Cape",
+      "required_level": "60",
+      "source": "Azuregos"
+    },
+    {
+      "name": "Benediction",
+      "required_level": "60",
+      "source": "-"
+    },
+    {
+      "name": "Anathema",
+      "required_level": "60",
+      "source": "-"
+    },
+    {
+      "name": "Gyrofreeze Ice Reflector",
+      "required_level": "47",
+      "source": "Crafted Vendor"
+    },
+    {
+      "name": "Hyper-Radiant Flame Reflector",
+      "required_level": "53",
+      "source": "Crafted Vendor"
+    },
+    {
+      "name": "Ultra-Flash Shadow Reflector",
+      "required_level": "55",
+      "source": "Crafted Vendor"
+    },
+    {
+      "name": "The Eye of Divinity",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "The Eye of Shadow",
+      "required_level": "60",
+      "source": "Drop"
+    },
+    {
+      "name": "Tempestria's Frozen Necklace",
+      "required_level": "56",
+      "source": "Princess Tempestria Winterspring"
+    },
+    {
+      "name": "Icy Tomb Spaulders",
+      "required_level": "52",
+      "source": "Zone Drop Scholomance"
+    },
+    {
+      "name": "Arena Master",
+      "required_level": "35",
+      "source": "Arena Treasure Chest Stranglethorn Vale"
+    },
+    {
+      "name": "Rhok'delar Longbow of the Ancient Keepers",
+      "required_level": "60",
+      "source": "-"
+    },
+    {
+      "name": "Lok'delar Stave of the Ancient Keepers",
+      "required_level": "60",
+      "source": "-"
+    },
+    {
+      "name": "Animated Chain Necklace",
+      "required_level": "57",
+      "source": "Ramstein the Gorger Stratholme"
+    },
+    {
+      "name": "Crimson Felt Hat",
+      "required_level": "54",
+      "source": "Magistrate Barthilas Stratholme"
+    },
+    {
+      "name": "Bone Slicing Hatchet",
+      "required_level": "57",
+      "source": "Maleki the Pallid Stratholme"
+    },
+    {
+      "name": "Core Hound Tooth",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Wild Growth Spaulders",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Wristguards of True Flight",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Choker of the Fire Lord",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Perdition's Blade",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Crown of Destruction",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Talisman of Ephemeral Power",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Quick Strike Ring",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Obsidian Edged Blade",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Aged Core Leather Gloves",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Brutality Blade",
+      "required_level": "60",
+      "source": "Garr Molten Core"
+    },
+    {
+      "name": "Staff of Dominance",
+      "required_level": "60",
+      "source": "Golemagg the Incinerator Molten Core"
+    },
+    {
+      "name": "Salamander Scale Pants",
+      "required_level": "59",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Barbaric Bracers",
+      "required_level": "27",
+      "source": "Barbaric Bracers Leatherworking"
+    },
+    {
+      "name": "Thunderfury Blessed Blade of the Windseeker",
+      "required_level": "60",
+      "source": "Rise Thunderfury! Legendary"
+    },
+    {
+      "name": "Ice Barbed Spear",
+      "required_level": "51",
+      "source": "Quests Alterac Valley"
+    },
+    {
+      "name": "Bloodseeker",
+      "required_level": "51",
+      "source": "Quests Alterac Valley"
+    },
+    {
+      "name": "Wand of Biting Cold",
+      "required_level": "51",
+      "source": "Quests Alterac Valley"
+    },
+    {
+      "name": "Crystal Adorned Crown",
+      "required_level": "60",
+      "source": "Azuregos"
+    },
+    {
+      "name": "Mana Igniting Cord",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Onslaught Girdle",
+      "required_level": "60",
+      "source": "Ragnaros Molten Core"
+    },
+    {
+      "name": "Cauterizing Band",
+      "required_level": "60",
+      "source": "Cache of the Firelord Molten Core"
+    },
+    {
+      "name": "Luffa",
+      "required_level": "45",
+      "source": "Quest Vendor"
+    },
+    {
+      "name": "Flameguard Gauntlets",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Robe of Volatile Power",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Wristguards of Stability",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Ring of Spell Power",
+      "required_level": "60",
+      "source": "Boss Drop Molten Core"
+    },
+    {
+      "name": "Chromatic Gauntlets",
+      "required_level": "60",
+      "source": "Chromatic Gauntlets Leatherworking"
+    },
+    {
+      "name": "Corehound Belt",
+      "required_level": "60",
+      "source": "Corehound Belt Leatherworking"
+    },
+    {
+      "name": "Flarecore Leggings",
+      "required_level": "60",
+      "source": "Flarecore Leggings Tailoring"
+    },
+    {
+      "name": "Blackguard",
+      "required_level": "60",
+      "source": "Blackguard Blacksmithing"
+    },
+    {
+      "name": "Nightfall",
+      "required_level": "60",
+      "source": "Nightfall Blacksmithing"
+    },
+    {
+      "name": "Ebon Hand",
+      "required_level": "60",
+      "source": "Ebon Hand Blacksmithing"
+    },
+    {
+      "name": "Darkmoon Card: Heroism",
+      "required_level": "60",
+      "source": "Darkmoon Warlords Deck Darkmoon Faire"
+    },
+    {
+      "name": "Darkmoon Card: Blue Dragon",
+      "required_level": "60",
+      "source": "Darkmoon Beast Deck Darkmoon Faire"
+    },
+    {
+      "name": "Darkmoon Card: Maelstrom",
+      "required_level": "60",
+      "source": "Darkmoon Elementals Deck Darkmoon Faire"
+    },
+    {
+      "name": "Tome of Shadow Force",
+      "required_level": "60",
+      "source": "Vendors"
+    },
+    {
+      "name": "Tome of the Ice Lord",
+      "required_level": "60",
+      "source": "Vendors"
+    },
+    {
+      "name": "Lei of the Lifegiver",
+      "required_level": "60",
+      "source": "Vendors"
+    },
+    {
+      "name": "The Immovable Object",
+      "required_level": "60",
+      "source": "Vendors"
+    },
+    {
+      "name": "The Unstoppable Force",
+      "required_level": "60",
+      "source": "Vendors"
+    },
+    {
+      "name": "The Lobotomizer",
+      "required_level": "60",
+      "source": "Vendors"
+    },
+    {
+      "name": "Don Julio's Band",
+      "required_level": "60",
+      "source": "Vendors"
+    },
+    {
+      "name": "The Untamed Blade",
+      "required_level": "60",
+      "source": "Razorgore the Untamed Blackwing Lair"
+    },
+    {
+      "name": "Spineshatter",
+      "required_level": "60",
+      "source": "Razorgore the Untamed Blackwing Lair"
+    },
+    {
+      "name": "Mind Quickening Gem",
+      "required_level": "60",
+      "source": "Vaelastrasz the Corrupt Blackwing Lair"
+    },
+    {
+      "name": "Lifegiving Gem",
+      "required_level": "60",
+      "source": "Broodlord Lashlayer Blackwing Lair"
+    },
+    {
+      "name": "Natural Alignment Crystal",
+      "required_level": "60",
+      "source": "Firemaw Blackwing Lair"
+    },
+    {
+      "name": "Dragonfang Blade",
+      "required_level": "60",
+      "source": "Vaelastrasz the Corrupt Blackwing Lair"
+    },
+    {
+      "name": "Claw of Chromaggus",
+      "required_level": "60",
+      "source": "Chromaggus Blackwing Lair"
+    },
+    {
+      "name": "Red Dragonscale Protector",
+      "required_level": "60",
+      "source": "Vaelastrasz the Corrupt Blackwing Lair"
+    },
+    {
+      "name": "Elementium Reinforced Bulwark",
+      "required_level": "60",
+      "source": "Chromaggus Blackwing Lair"
+    },
+    {
+      "name": "Maladath Runed Blade of the Black Flight",
+      "required_level": "60",
+      "source": "Broodlord Lashlayer Blackwing Lair"
+    },
+    {
+      "name": "Chromatically Tempered Sword",
+      "required_level": "60",
+      "source": "Chromaggus Blackwing Lair"
+    },
+    {
+      "name": "Staff of the Shadow Flame",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Lok'amir il Romathis",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Ashjre'thul Crossbow of Smiting",
+      "required_level": "60",
+      "source": "Chromaggus Blackwing Lair"
+    },
+    {
+      "name": "Doom's Edge",
+      "required_level": "60",
+      "source": "Zone Drop Blackwing Lair"
+    },
+    {
+      "name": "Crul'shorukh Edge of Chaos",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Ashkandi Greatsword of the Brotherhood",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Dragon's Touch",
+      "required_level": "60",
+      "source": "Flamegor Blackwing Lair"
+    },
+    {
+      "name": "Dragonbreath Hand Cannon",
+      "required_level": "60",
+      "source": "Ebonroc Blackwing Lair"
+    },
+    {
+      "name": "Mantle of the Blackwing Cabal",
+      "required_level": "60",
+      "source": "Razorgore the Untamed Blackwing Lair"
+    },
+    {
+      "name": "Helm of Endless Rage",
+      "required_level": "60",
+      "source": "Vaelastrasz the Corrupt Blackwing Lair"
+    },
+    {
+      "name": "Bracers of Arcane Accuracy",
+      "required_level": "60",
+      "source": "Broodlord Lashlayer Blackwing Lair"
+    },
+    {
+      "name": "Mish'undare Circlet of the Mind Flayer",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Archimtiros Ring of Reckoning",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Prestor's Talisman of Connivery",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Cloak of the Brood Lord",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Neltharion's Tear",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Boots of the Shadow Flame",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Pure Elementium Band",
+      "required_level": "60",
+      "source": "Nefarian Blackwing Lair"
+    },
+    {
+      "name": "Empowered Leggings",
+      "required_level": "60",
+      "source": "Chromaggus Blackwing Lair"
+    },
+    {
+      "name": "Chromatic Boots",
+      "required_level": "60",
+      "source": "Chromaggus Blackwing Lair"
+    },
+    {
+      "name": "Angelista's Grasp",
+      "required_level": "60",
+      "source": "Chromaggus Blackwing Lair"
+    },
+    {
+      "name": "Drake Talon Pauldrons",
+      "required_level": "60",
+      "source": "Boss Drop Blackwing Lair"
+    },
+    {
+      "name": "Rejuvenating Gem",
+      "required_level": "60",
+      "source": "Boss Drop Blackwing Lair"
+    },
+    {
+      "name": "Cloak of Firemaw",
+      "required_level": "60",
+      "source": "Firemaw Blackwing Lair"
+    },
+    {
+      "name": "Firemaw's Clutch",
+      "required_level": "60",
+      "source": "Firemaw Blackwing Lair"
+    },
+    {
+      "name": "Band of Forced Concentration",
+      "required_level": "60",
+      "source": "Ebonroc Blackwing Lair"
+    },
+    {
+      "name": "Drake Fang Talisman",
+      "required_level": "60",
+      "source": "Ebonroc Blackwing Lair"
+    },
+    {
+      "name": "Ebony Flame Gloves",
+      "required_level": "60",
+      "source": "Ebonroc Blackwing Lair"
+    },
+    {
+      "name": "Orb of the Darkmoon",
+      "required_level": "60",
+      "source": "1200 Tickets - Orb of the Darkmoon Darkmoon Faire"
+    },
+    {
+      "name": "Shroud of Pure Thought",
+      "required_level": "60",
+      "source": "Flamegor Blackwing Lair"
+    },
+    {
+      "name": "Styleen's Impeding Scarab",
+      "required_level": "60",
+      "source": "Flamegor Blackwing Lair"
+    },
+    {
+      "name": "Circle of Applied Force",
+      "required_level": "60",
+      "source": "Flamegor Blackwing Lair"
+    },
+    {
+      "name": "Cloak of Draconic Might",
+      "required_level": "60",
+      "source": "Zone Drop Blackwing Lair"
+    },
+    {
+      "name": "Boots of Pure Thought",
+      "required_level": "60",
+      "source": "Zone Drop Blackwing Lair"
+    },
+    {
+      "name": "Amulet of the Darkmoon",
+      "required_level": "60",
+      "source": "1200 Tickets - Amulet of the Darkmoon Darkmoon Faire"
+    },
+    {
+      "name": "Inquisitor's Shawl",
+      "required_level": "36",
+      "source": "High Inquisitor Fairbanks Scarlet Monastery"
+    },
+    {
+      "name": "Branded Leather Bracers",
+      "required_level": "36",
+      "source": "High Inquisitor Fairbanks Scarlet Monastery"
+    },
+    {
+      "name": "Berserker Bracers",
+      "required_level": "60",
+      "source": "Vendors"
+    },
+    {
+      "name": "Forest Stalker's Bracers",
+      "required_level": "50",
+      "source": "Vendors"
+    },
+    {
+      "name": "Bloodvine Vest",
+      "required_level": "60",
+      "source": "Bloodvine Vest Tailoring"
+    },
+    {
+      "name": "Bloodvine Leggings",
+      "required_level": "60",
+      "source": "Bloodvine Leggings Tailoring"
+    },
+    {
+      "name": "Bloodvine Boots",
+      "required_level": "60",
+      "source": "Bloodvine Boots Tailoring"
+    },
+    {
+      "name": "Primal Batskin Jerkin",
+      "required_level": "60",
+      "source": "Primal Batskin Jerkin Leatherworking"
+    },
+    {
+      "name": "Primal Batskin Bracers",
+      "required_level": "60",
+      "source": "Primal Batskin Bracers Leatherworking"
+    },
+    {
+      "name": "Rune of the Dawn",
+      "required_level": "55",
+      "source": "The Active Agent Stratholme"
+    },
+    {
+      "name": "Zandalar Vindicator's Breastplate",
+      "required_level": "58",
+      "source": "Paragons of Power: The Vindicator's Breastplate Zul'Gurub"
+    },
+    {
+      "name": "Zandalar Vindicator's Belt",
+      "required_level": "58",
+      "source": "Paragons of Power: The Vindicator's Belt Zul'Gurub"
+    },
+    {
+      "name": "Zandalar Vindicator's Armguards",
+      "required_level": "58",
+      "source": "Paragons of Power: The Vindicator's Armguards Zul'Gurub"
+    },
+    {
+      "name": "Zandalar Madcap's Mantle",
+      "required_level": "58",
+      "source": "Paragons of Power: The Madcap's Mantle Zul'Gurub"
+    },
+    {
+      "name": "Zandalar Confessor's Bindings",
+      "required_level": "58",
+      "source": "Paragons of Power: The Confessor's Bindings Zul'Gurub"
+    },
+    {
+      "name": "Zandalar Illusionist's Wraps",
+      "required_level": "58",
+      "source": "Paragons of Power: The Illusionist's Wraps Zul'Gurub"
+    },
+    {
+      "name": "Ancient Hakkari Manslayer",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Gurubashi Dwarf Destroyer",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Zin'rokh Destroyer of Worlds",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "The Eye of Hakkar",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Cloak of Consumption",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Fang of the Faceless",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Touch of Chaos",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Primalist's Seal",
+      "required_level": "60",
+      "source": "Bloodlord Mandokir Zul'Gurub"
+    },
+    {
+      "name": "Bloodcaller",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Warblade of the Hakkari",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Warblade of the Hakkari",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Soul Corrupter's Necklace",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Jin'do's Judgement",
+      "required_level": "60",
+      "source": "Jin'do the Hexxer Zul'Gurub"
+    },
+    {
+      "name": "Jin'do's Evil Eye",
+      "required_level": "60",
+      "source": "Jin'do the Hexxer Zul'Gurub"
+    },
+    {
+      "name": "The Hexxer's Cover",
+      "required_level": "60",
+      "source": "Jin'do the Hexxer Zul'Gurub"
+    },
+    {
+      "name": "Jin'do's Hexxer",
+      "required_level": "60",
+      "source": "Jin'do the Hexxer Zul'Gurub"
+    },
+    {
+      "name": "Jin'do's Bag of Whammies",
+      "required_level": "60",
+      "source": "Jin'do the Hexxer Zul'Gurub"
+    },
+    {
+      "name": "Zanzil's Seal",
+      "required_level": "60",
+      "source": "Bloodlord Mandokir Zul'Gurub"
+    },
+    {
+      "name": "Betrayer's Boots",
+      "required_level": "60",
+      "source": "High Priest Thekal Zul'Gurub"
+    },
+    {
+      "name": "Seal of Jin",
+      "required_level": "60",
+      "source": "High Priest Thekal Zul'Gurub"
+    },
+    {
+      "name": "Fang of Venoxis",
+      "required_level": "60",
+      "source": "High Priest Venoxis Zul'Gurub"
+    },
+    {
+      "name": "Zanzil's Band",
+      "required_level": "60",
+      "source": "High Priest Venoxis Zul'Gurub"
+    },
+    {
+      "name": "Zulian Tigerhide Cloak",
+      "required_level": "60",
+      "source": "High Priest Venoxis Zul'Gurub"
+    },
+    {
+      "name": "Primalist's Band",
+      "required_level": "60",
+      "source": "High Priestess Jeklik Zul'Gurub"
+    },
+    {
+      "name": "Band of Jin",
+      "required_level": "60",
+      "source": "High Priestess Mar'li Zul'Gurub"
+    },
+    {
+      "name": "Bloodtinged Gloves",
+      "required_level": "60",
+      "source": "Jin'do the Hexxer Zul'Gurub"
+    },
+    {
+      "name": "Zandalarian Hero Charm",
+      "required_level": "58",
+      "source": "The Heart of Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Renataki's Charm of Beasts",
+      "required_level": "60",
+      "source": "-"
+    },
+    {
+      "name": "Renataki's Charm of Trickery",
+      "required_level": "60",
+      "source": "-"
+    },
+    {
+      "name": "Wushoolay's Charm of Nature",
+      "required_level": "60",
+      "source": "-"
+    },
+    {
+      "name": "Hazza'rah's Charm of Healing",
+      "required_level": "60",
+      "source": "-"
+    },
+    {
+      "name": "Hazza'rah's Charm of Magic",
+      "required_level": "60",
+      "source": "-"
+    },
+    {
+      "name": "Hook of the Master Angler",
+      "required_level": "1",
+      "source": "Master Angler Fishing"
+    },
+    {
+      "name": "Duskbat Drape",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Ebon Mask",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Blessed Prayer Beads",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Devilsaur Eye",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Arcane Crystal Pendant",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Woestave",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Diamond Flask",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Belt of Preserved Heads",
+      "required_level": "58",
+      "source": "A Collection of Heads Zul'Gurub"
+    },
+    {
+      "name": "Peacekeeper Gauntlets",
+      "required_level": "60",
+      "source": "Hakkar Zul'Gurub"
+    },
+    {
+      "name": "Twilight Cultist Robe",
+      "required_level": "60",
+      "source": "Zone Drop Silithus"
+    },
+    {
+      "name": "Twilight Cultist Medallion of Station",
+      "required_level": "60",
+      "source": "Quests Silithus"
+    },
+    {
+      "name": "Razorsteel Shoulders",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Fury Visor",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Robes of Servitude",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Soul Harvester",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Runed Stygian Leggings",
+      "required_level": "58",
+      "source": "Runed Stygian Leggings Tailoring"
+    },
+    {
+      "name": "Southsea Mojo Boots",
+      "required_level": "40",
+      "source": "Southsea Shakedown Tanaris"
+    },
+    {
+      "name": "Elemental Attuned Blade",
+      "required_level": "58",
+      "source": "Sack of Spoils"
+    },
+    {
+      "name": "Death's Sting",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Dark Edge of Insanity",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Earthstrike",
+      "required_level": "60",
+      "source": "Champion's Battlegear Silithus"
+    },
+    {
+      "name": "Rockfury Bracers",
+      "required_level": "60",
+      "source": "Stalwart's Battlegear Silithus"
+    },
+    {
+      "name": "Earthweave Cloak",
+      "required_level": "60",
+      "source": "Volunteer's Battlegear Silithus"
+    },
+    {
+      "name": "Wrath of Cenarius",
+      "required_level": "60",
+      "source": "Champion's Battlegear Silithus"
+    },
+    {
+      "name": "Signet Ring of the Bronze Dragonflight",
+      "required_level": "60",
+      "source": "The Path of the Conqueror Tanaris"
+    },
+    {
+      "name": "Signet Ring of the Bronze Dragonflight",
+      "required_level": "60",
+      "source": "The Path of the Conqueror Tanaris"
+    },
+    {
+      "name": "Signet Ring of the Bronze Dragonflight",
+      "required_level": "60",
+      "source": "The Path of the Conqueror Tanaris"
+    },
+    {
+      "name": "Signet Ring of the Bronze Dragonflight",
+      "required_level": "60",
+      "source": "The Path of the Conqueror Tanaris"
+    },
+    {
+      "name": "Blessed Qiraji War Axe",
+      "required_level": "60",
+      "source": "Imperial Qiraji Armaments Ahn'Qiraj"
+    },
+    {
+      "name": "Blessed Qiraji Pugio",
+      "required_level": "60",
+      "source": "Imperial Qiraji Armaments Ahn'Qiraj"
+    },
+    {
+      "name": "Blessed Qiraji War Hammer",
+      "required_level": "60",
+      "source": "Imperial Qiraji Regalia Ahn'Qiraj"
+    },
+    {
+      "name": "Blessed Qiraji Acolyte Staff",
+      "required_level": "60",
+      "source": "Imperial Qiraji Regalia Ahn'Qiraj"
+    },
+    {
+      "name": "Blessed Qiraji Augur Staff",
+      "required_level": "60",
+      "source": "Imperial Qiraji Regalia Ahn'Qiraj"
+    },
+    {
+      "name": "Gloves of the Pathfinder",
+      "required_level": "45",
+      "source": "Winterfall Activity Timbermaw Hold"
+    },
+    {
+      "name": "Defender of the Timbermaw",
+      "required_level": "45",
+      "source": "The Root of All Evil Timbermaw Hold"
+    },
+    {
+      "name": "Conqueror's Crown",
+      "required_level": "60",
+      "source": "Conqueror's Crown Ahn'Qiraj"
+    },
+    {
+      "name": "Conqueror's Spaulders",
+      "required_level": "60",
+      "source": "Conqueror's Spaulders Ahn'Qiraj"
+    },
+    {
+      "name": "Conqueror's Breastplate",
+      "required_level": "60",
+      "source": "Conqueror's Breastplate Ahn'Qiraj"
+    },
+    {
+      "name": "Conqueror's Legguards",
+      "required_level": "60",
+      "source": "Conqueror's Legguards Ahn'Qiraj"
+    },
+    {
+      "name": "Conqueror's Greaves",
+      "required_level": "60",
+      "source": "Conqueror's Greaves Ahn'Qiraj"
+    },
+    {
+      "name": "Doomcaller's Mantle",
+      "required_level": "60",
+      "source": "Doomcaller's Mantle Ahn'Qiraj"
+    },
+    {
+      "name": "Doomcaller's Circlet",
+      "required_level": "60",
+      "source": "Doomcaller's Circlet Ahn'Qiraj"
+    },
+    {
+      "name": "Enigma Robes",
+      "required_level": "60",
+      "source": "Enigma Robes Ahn'Qiraj"
+    },
+    {
+      "name": "Enigma Boots",
+      "required_level": "60",
+      "source": "Enigma Boots Ahn'Qiraj"
+    },
+    {
+      "name": "Enigma Shoulderpads",
+      "required_level": "60",
+      "source": "Enigma Shoulderpads Ahn'Qiraj"
+    },
+    {
+      "name": "Enigma Circlet",
+      "required_level": "60",
+      "source": "Enigma Circlet Ahn'Qiraj"
+    },
+    {
+      "name": "Deathdealer's Boots",
+      "required_level": "60",
+      "source": "Deathdealer's Boots Ahn'Qiraj"
+    },
+    {
+      "name": "Deathdealer's Helm",
+      "required_level": "60",
+      "source": "Deathdealer's Helm Ahn'Qiraj"
+    },
+    {
+      "name": "Deathdealer's Spaulders",
+      "required_level": "60",
+      "source": "Deathdealer's Spaulders Ahn'Qiraj"
+    },
+    {
+      "name": "Deathdealer's Leggings",
+      "required_level": "60",
+      "source": "Deathdealer's Leggings Ahn'Qiraj"
+    },
+    {
+      "name": "Deathdealer's Vest",
+      "required_level": "60",
+      "source": "Deathdealer's Vest Ahn'Qiraj"
+    },
+    {
+      "name": "Sickle of Unyielding Strength",
+      "required_level": "60",
+      "source": "Sickle of Unyielding Strength Ahn'Qiraj"
+    },
+    {
+      "name": "Signet of Unyielding Strength",
+      "required_level": "60",
+      "source": "Signet of Unyielding Strength Ahn'Qiraj"
+    },
+    {
+      "name": "Drape of Unyielding Strength",
+      "required_level": "60",
+      "source": "Drape of Unyielding Strength Ahn'Qiraj"
+    },
+    {
+      "name": "Cloak of the Unseen Path",
+      "required_level": "60",
+      "source": "Cloak of the Unseen Path Ahn'Qiraj"
+    },
+    {
+      "name": "Dagger of Veiled Shadows",
+      "required_level": "60",
+      "source": "Dagger of Veiled Shadows Ahn'Qiraj"
+    },
+    {
+      "name": "Band of Veiled Shadows",
+      "required_level": "60",
+      "source": "Band of Veiled Shadows Ahn'Qiraj"
+    },
+    {
+      "name": "Cloak of Veiled Shadows",
+      "required_level": "60",
+      "source": "Cloak of Veiled Shadows Ahn'Qiraj"
+    },
+    {
+      "name": "Mace of Unending Life",
+      "required_level": "60",
+      "source": "Mace of Unending Life Ahn'Qiraj"
+    },
+    {
+      "name": "Gavel of Infinite Wisdom",
+      "required_level": "60",
+      "source": "Gavel of Infinite Wisdom Ahn'Qiraj"
+    },
+    {
+      "name": "Band of Vaulted Secrets",
+      "required_level": "60",
+      "source": "Band of Vaulted Secrets Ahn'Qiraj"
+    },
+    {
+      "name": "Ring of Unspoken Names",
+      "required_level": "60",
+      "source": "Ring of Unspoken Names Ahn'Qiraj"
+    },
+    {
+      "name": "Staff of the Ruins",
+      "required_level": "60",
+      "source": "Ossirian the Unscarred Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Southwind Helm",
+      "required_level": "60",
+      "source": "Moam Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Bracers of Brutality",
+      "required_level": "60",
+      "source": "Ossirian the Unscarred Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Crossbow of Imminent Doom",
+      "required_level": "60",
+      "source": "Ossirian the Unscarred Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Helm of Domination",
+      "required_level": "60",
+      "source": "Ossirian the Unscarred Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Leggings of the Black Blizzard",
+      "required_level": "60",
+      "source": "Ossirian the Unscarred Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Gloves of Dark Wisdom",
+      "required_level": "60",
+      "source": "Ossirian the Unscarred Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Ossirian's Binding",
+      "required_level": "60",
+      "source": "Ossirian the Unscarred Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Shackles of the Unscarred",
+      "required_level": "60",
+      "source": "Ossirian the Unscarred Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Stinger of Ayamiss",
+      "required_level": "60",
+      "source": "Ayamiss the Hunter Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Talon of Furious Concentration",
+      "required_level": "60",
+      "source": "Moam Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Dustwind Turban",
+      "required_level": "60",
+      "source": "Moam Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Ring of Fury",
+      "required_level": "60",
+      "source": "Moam Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Slime Kickers",
+      "required_level": "60",
+      "source": "Buru the Gorger Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Manslayer of the Qiraji",
+      "required_level": "60",
+      "source": "General Rajaxx Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Boots of the Vanguard",
+      "required_level": "60",
+      "source": "General Rajaxx Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Qiraji Sacrificial Dagger",
+      "required_level": "60",
+      "source": "Kurinnaxx Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Vestments of the Shifting Sands",
+      "required_level": "60",
+      "source": "Kurinnaxx Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Charm of the Shifting Sands",
+      "required_level": "60",
+      "source": "The Fall of Ossirian Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Amulet of the Shifting Sands",
+      "required_level": "60",
+      "source": "The Fall of Ossirian Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Ravencrest's Legacy",
+      "required_level": "60",
+      "source": "Treasure of the Timeless One Silithus"
+    },
+    {
+      "name": "Rune of Perfection",
+      "required_level": "40",
+      "source": "Vendors"
+    },
+    {
+      "name": "Rune of Perfection",
+      "required_level": "20",
+      "source": "Vendors"
+    },
+    {
+      "name": "Rune of Duty",
+      "required_level": "40",
+      "source": "Vendors"
+    },
+    {
+      "name": "Rune of Duty",
+      "required_level": "20",
+      "source": "Vendors"
+    },
+    {
+      "name": "Vanquished Tentacle of C'Thun",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Gauntlets of Annihilation",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Grasp of the Old God",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Cloak of Clarity",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Dark Storm Gauntlets",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Belt of Never-ending Agony",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Ring of the Godslayer",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Royal Scepter of Vek'lor",
+      "required_level": "60",
+      "source": "Emperor Vek'lor Ahn'Qiraj"
+    },
+    {
+      "name": "Royal Qiraji Belt",
+      "required_level": "60",
+      "source": "Emperor Vek'lor Ahn'Qiraj"
+    },
+    {
+      "name": "Qiraji Execution Bracers",
+      "required_level": "60",
+      "source": "Emperor Vek'lor Ahn'Qiraj"
+    },
+    {
+      "name": "Wand of Qiraji Nobility",
+      "required_level": "60",
+      "source": "Lord Kri Ahn'Qiraj"
+    },
+    {
+      "name": "Bracelets of Royal Redemption",
+      "required_level": "60",
+      "source": "Emperor Vek'nilash Ahn'Qiraj"
+    },
+    {
+      "name": "Amulet of Vek'nilash",
+      "required_level": "60",
+      "source": "Emperor Vek'nilash Ahn'Qiraj"
+    },
+    {
+      "name": "Don Rigoberto's Lost Hat",
+      "required_level": "60",
+      "source": "Ouro Ahn'Qiraj"
+    },
+    {
+      "name": "Hive Defiler Wristguards",
+      "required_level": "60",
+      "source": "Princess Huhuran Ahn'Qiraj"
+    },
+    {
+      "name": "Ring of the Martyr",
+      "required_level": "60",
+      "source": "Princess Huhuran Ahn'Qiraj"
+    },
+    {
+      "name": "Cloak of the Golden Hive",
+      "required_level": "60",
+      "source": "Princess Huhuran Ahn'Qiraj"
+    },
+    {
+      "name": "Sharpened Silithid Femur",
+      "required_level": "60",
+      "source": "Viscidus Ahn'Qiraj"
+    },
+    {
+      "name": "Scarab Brooch",
+      "required_level": "60",
+      "source": "Viscidus Ahn'Qiraj"
+    },
+    {
+      "name": "Barb of the Sand Reaver",
+      "required_level": "60",
+      "source": "Fankriss the Unyielding Ahn'Qiraj"
+    },
+    {
+      "name": "Fetish of the Sand Reaver",
+      "required_level": "60",
+      "source": "Fankriss the Unyielding Ahn'Qiraj"
+    },
+    {
+      "name": "Ancient Qiraji Ripper",
+      "required_level": "60",
+      "source": "Fankriss the Unyielding Ahn'Qiraj"
+    },
+    {
+      "name": "Robes of the Guardian Saint",
+      "required_level": "60",
+      "source": "Fankriss the Unyielding Ahn'Qiraj"
+    },
+    {
+      "name": "Barbed Choker",
+      "required_level": "60",
+      "source": "Fankriss the Unyielding Ahn'Qiraj"
+    },
+    {
+      "name": "Mantle of Wicked Revenge",
+      "required_level": "60",
+      "source": "Fankriss the Unyielding Ahn'Qiraj"
+    },
+    {
+      "name": "Sartura's Might",
+      "required_level": "60",
+      "source": "Battleguard Sartura Ahn'Qiraj"
+    },
+    {
+      "name": "Badge of the Swarmguard",
+      "required_level": "60",
+      "source": "Battleguard Sartura Ahn'Qiraj"
+    },
+    {
+      "name": "Gloves of Enforcement",
+      "required_level": "60",
+      "source": "Battleguard Sartura Ahn'Qiraj"
+    },
+    {
+      "name": "Silithid Claw",
+      "required_level": "60",
+      "source": "Battleguard Sartura Ahn'Qiraj"
+    },
+    {
+      "name": "Gauntlets of Steadfast Determination",
+      "required_level": "60",
+      "source": "Battleguard Sartura Ahn'Qiraj"
+    },
+    {
+      "name": "Ring of the Qiraji Fury",
+      "required_level": "60",
+      "source": "Viscidus Ahn'Qiraj"
+    },
+    {
+      "name": "Kalimdor's Revenge",
+      "required_level": "60",
+      "source": "Emperor Vek'nilash Ahn'Qiraj"
+    },
+    {
+      "name": "Vest of Swift Execution",
+      "required_level": "60",
+      "source": "Lord Kri Ahn'Qiraj"
+    },
+    {
+      "name": "Boots of the Fallen Hero",
+      "required_level": "60",
+      "source": "Vem Ahn'Qiraj"
+    },
+    {
+      "name": "Triad Girdle",
+      "required_level": "60",
+      "source": "Boss Drop Ahn'Qiraj"
+    },
+    {
+      "name": "Ternary Mantle",
+      "required_level": "60",
+      "source": "Boss Drop Ahn'Qiraj"
+    },
+    {
+      "name": "Cloak of Concentrated Hatred",
+      "required_level": "60",
+      "source": "The Prophet Skeram Ahn'Qiraj"
+    },
+    {
+      "name": "Ring of the Fallen God",
+      "required_level": "60",
+      "source": "The Savior of Kalimdor Ahn'Qiraj"
+    },
+    {
+      "name": "Cloak of the Fallen God",
+      "required_level": "60",
+      "source": "The Savior of Kalimdor Ahn'Qiraj"
+    },
+    {
+      "name": "Amulet of the Fallen God",
+      "required_level": "60",
+      "source": "The Savior of Kalimdor Ahn'Qiraj"
+    },
+    {
+      "name": "Sand Polished Hammer",
+      "required_level": "60",
+      "source": "Ossirian the Unscarred Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Antenna of Invigoration",
+      "required_level": "60",
+      "source": "Zone Drop Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "The Lost Kris of Zedd",
+      "required_level": "60",
+      "source": "Zone Drop Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Fury of the Forgotten Swarm",
+      "required_level": "60",
+      "source": "Zone Drop Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Treads of the Wandering Nomad",
+      "required_level": "60",
+      "source": "Zone Drop Ruins of Ahn'Qiraj"
+    },
+    {
+      "name": "Breastplate of Annihilation",
+      "required_level": "60",
+      "source": "The Prophet Skeram Ahn'Qiraj"
+    },
+    {
+      "name": "Ritssyn's Ring of Chaos",
+      "required_level": "60",
+      "source": "Zone Drop Ahn'Qiraj"
+    },
+    {
+      "name": "Anubisath Warhammer",
+      "required_level": "60",
+      "source": "Zone Drop Ahn'Qiraj"
+    },
+    {
+      "name": "Garb of Royal Ascension",
+      "required_level": "60",
+      "source": "Zone Drop Ahn'Qiraj"
+    },
+    {
+      "name": "Scepter of the False Prophet",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Beads of Ogre Might",
+      "required_level": "58",
+      "source": "Falrin's Vendetta Dire Maul"
+    },
+    {
+      "name": "Obsidian Mail Tunic",
+      "required_level": "60",
+      "source": "Obsidian Mail Tunic Blacksmithing"
+    },
+    {
+      "name": "Marksman's Girdle",
+      "required_level": "56",
+      "source": "Urok Doomhowl Blackrock Spire"
+    },
+    {
+      "name": "Mantle of Lost Hope",
+      "required_level": "48",
+      "source": "Lord Roccor Blackrock Depths"
+    },
+    {
+      "name": "Faith Healer's Boots",
+      "required_level": "58",
+      "source": "Warchief Rend Blackhand Blackrock Spire"
+    },
+    {
+      "name": "Wand of Eternal Light",
+      "required_level": "52",
+      "source": "Secret Safe Blackrock Depths"
+    },
+    {
+      "name": "Spellweaver's Turban",
+      "required_level": "60",
+      "source": "General Drakkisath Blackrock Spire"
+    },
+    {
+      "name": "Draconic Infused Emblem",
+      "required_level": "58",
+      "source": "General Drakkisath Blackrock Spire"
+    },
+    {
+      "name": "Forest's Embrace",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Grizzled Pelt",
+      "required_level": "50",
+      "source": "Quests"
+    },
+    {
+      "name": "Huntsman's Harpoon",
+      "required_level": "56",
+      "source": "Isalien Dire Maul"
+    },
+    {
+      "name": "Tome of Divine Right",
+      "required_level": "56",
+      "source": "Mor Grayhoof Blackrock Spire"
+    },
+    {
+      "name": "Scepter of Interminable Focus",
+      "required_level": "58",
+      "source": "Sothos and Jarien's Heirlooms Stratholme"
+    },
+    {
+      "name": "Band of Mending",
+      "required_level": "57",
+      "source": "Zone Drop Stratholme"
+    },
+    {
+      "name": "Rune Band of Wizardry",
+      "required_level": "58",
+      "source": "Lord Valthalak Blackrock Spire"
+    },
+    {
+      "name": "Pendant of Celerity",
+      "required_level": "58",
+      "source": "Lord Valthalak Blackrock Spire"
+    },
+    {
+      "name": "Fahrad's Reloading Repeater",
+      "required_level": "60",
+      "source": "The Perfect Poison Silithus"
+    },
+    {
+      "name": "Ravenholdt Slicer",
+      "required_level": "60",
+      "source": "The Perfect Poison Silithus"
+    },
+    {
+      "name": "Sageblade",
+      "required_level": "59",
+      "source": "Sageblade Blacksmithing"
+    },
+    {
+      "name": "Titanic Leggings",
+      "required_level": "55",
+      "source": "Titanic Leggings Blacksmithing"
+    },
+    {
+      "name": "Totem of Rage",
+      "required_level": "52",
+      "source": "Magmus Blackrock Depths"
+    },
+    {
+      "name": "Totem of Life",
+      "required_level": "60",
+      "source": "Fankriss the Unyielding Ahn'Qiraj"
+    },
+    {
+      "name": "Idol of Rejuvenation",
+      "required_level": "57",
+      "source": "Mor Grayhoof Blackrock Spire"
+    },
+    {
+      "name": "Libram of Hope",
+      "required_level": "57",
+      "source": "Isalien Dire Maul"
+    },
+    {
+      "name": "Nacreous Shell Necklace",
+      "required_level": "56",
+      "source": "Cannon Master Willey Stratholme"
+    },
+    {
+      "name": "Ritssyn's Wand of Bad Mojo",
+      "required_level": "58",
+      "source": "Baron Rivendare Stratholme"
+    },
+    {
+      "name": "Helm of the Executioner",
+      "required_level": "58",
+      "source": "Baron Rivendare Stratholme"
+    },
+    {
+      "name": "Dreadnaught Breastplate",
+      "required_level": "60",
+      "source": "Dreadnaught Breastplate Naxxramas"
+    },
+    {
+      "name": "Dreadnaught Legplates",
+      "required_level": "60",
+      "source": "Dreadnaught Legplates Naxxramas"
+    },
+    {
+      "name": "Dreadnaught Helmet",
+      "required_level": "60",
+      "source": "Dreadnaught Helmet Naxxramas"
+    },
+    {
+      "name": "Dreadnaught Pauldrons",
+      "required_level": "60",
+      "source": "Dreadnaught Pauldrons Naxxramas"
+    },
+    {
+      "name": "Dreadnaught Bracers",
+      "required_level": "60",
+      "source": "Dreadnaught Bracers Naxxramas"
+    },
+    {
+      "name": "Bonescythe Helmet",
+      "required_level": "60",
+      "source": "Bonescythe Helmet Naxxramas"
+    },
+    {
+      "name": "Bonescythe Pauldrons",
+      "required_level": "60",
+      "source": "Bonescythe Pauldrons Naxxramas"
+    },
+    {
+      "name": "Bonescythe Bracers",
+      "required_level": "60",
+      "source": "Bonescythe Bracers Naxxramas"
+    },
+    {
+      "name": "Frostfire Robe",
+      "required_level": "60",
+      "source": "Frostfire Robe Naxxramas"
+    },
+    {
+      "name": "Frostfire Circlet",
+      "required_level": "60",
+      "source": "Frostfire Circlet Naxxramas"
+    },
+    {
+      "name": "Plagueheart Robe",
+      "required_level": "60",
+      "source": "Plagueheart Robe Naxxramas"
+    },
+    {
+      "name": "Plagueheart Circlet",
+      "required_level": "60",
+      "source": "Plagueheart Circlet Naxxramas"
+    },
+    {
+      "name": "Plagueheart Shoulderpads",
+      "required_level": "60",
+      "source": "Plagueheart Shoulderpads Naxxramas"
+    },
+    {
+      "name": "Circlet of Faith",
+      "required_level": "60",
+      "source": "Circlet of Faith Naxxramas"
+    },
+    {
+      "name": "Shoulderpads of Faith",
+      "required_level": "60",
+      "source": "Shoulderpads of Faith Naxxramas"
+    },
+    {
+      "name": "Sandals of Faith",
+      "required_level": "60",
+      "source": "Sandals of Faith Naxxramas"
+    },
+    {
+      "name": "Atiesh Greatstaff of the Guardian",
+      "required_level": "60",
+      "source": "Atiesh Greatstaff of the Guardian Legendary"
+    },
+    {
+      "name": "Atiesh Greatstaff of the Guardian",
+      "required_level": "60",
+      "source": "Atiesh Greatstaff of the Guardian Legendary"
+    },
+    {
+      "name": "Atiesh Greatstaff of the Guardian",
+      "required_level": "60",
+      "source": "Atiesh Greatstaff of the Guardian Legendary"
+    },
+    {
+      "name": "Atiesh Greatstaff of the Guardian",
+      "required_level": "60",
+      "source": "Atiesh Greatstaff of the Guardian Legendary"
+    },
+    {
+      "name": "Glacial Vest",
+      "required_level": "60",
+      "source": "Crafted Quest"
+    },
+    {
+      "name": "Glacial Cloak",
+      "required_level": "60",
+      "source": "Crafted Quest"
+    },
+    {
+      "name": "Icy Scale Breastplate",
+      "required_level": "60",
+      "source": "Crafted Quest"
+    },
+    {
+      "name": "Icebane Breastplate",
+      "required_level": "60",
+      "source": "Crafted Quest"
+    },
+    {
+      "name": "Talisman of Ascendance",
+      "required_level": "55",
+      "source": "Quests Eastern Plaguelands"
+    },
+    {
+      "name": "Corrupted Ashbringer",
+      "required_level": "60",
+      "source": "Four Horsemen Chest Naxxramas"
+    },
+    {
+      "name": "Ramaladni's Icy Grasp",
+      "required_level": "60",
+      "source": "Ramaladni's Icy Grasp Naxxramas"
+    },
+    {
+      "name": "Cloak of the Hakkari Worshipers",
+      "required_level": "60",
+      "source": "Zone Drop Zul'Gurub"
+    },
+    {
+      "name": "Might of the Tribe",
+      "required_level": "60",
+      "source": "Zone Drop Zul'Gurub"
+    },
+    {
+      "name": "Sacrificial Gauntlets",
+      "required_level": "60",
+      "source": "Zone Drop Zul'Gurub"
+    },
+    {
+      "name": "Blooddrenched Mask",
+      "required_level": "60",
+      "source": "Zone Drop Zul'Gurub"
+    },
+    {
+      "name": "Zulian Headdress",
+      "required_level": "60",
+      "source": "Zone Drop Zul'Gurub"
+    },
+    {
+      "name": "Band of Servitude",
+      "required_level": "60",
+      "source": "Zone Drop Zul'Gurub"
+    },
+    {
+      "name": "Seal of the Gurubashi Berserker",
+      "required_level": "60",
+      "source": "Zone Drop Zul'Gurub"
+    },
+    {
+      "name": "Eyestalk Waist Cord",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Cloak of the Devoured",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Mark of C'Thun",
+      "required_level": "60",
+      "source": "C'Thun Ahn'Qiraj"
+    },
+    {
+      "name": "Andonisus Reaper of Souls",
+      "required_level": "60",
+      "source": "Runed Demonic Blade Stratholme"
+    },
+    {
+      "name": "Might of Menethil",
+      "required_level": "60",
+      "source": "Kel'Thuzad Naxxramas"
+    },
+    {
+      "name": "Soulseeker",
+      "required_level": "60",
+      "source": "Kel'Thuzad Naxxramas"
+    },
+    {
+      "name": "Kingsfall",
+      "required_level": "60",
+      "source": "Kel'Thuzad Naxxramas"
+    },
+    {
+      "name": "Wraith Blade",
+      "required_level": "60",
+      "source": "Maexxna Naxxramas"
+    },
+    {
+      "name": "The Castigator",
+      "required_level": "60",
+      "source": "Thaddius Naxxramas"
+    },
+    {
+      "name": "Soulstring",
+      "required_level": "60",
+      "source": "Four Horsemen Chest Naxxramas"
+    },
+    {
+      "name": "Nerubian Slavemaker",
+      "required_level": "60",
+      "source": "Kel'Thuzad Naxxramas"
+    },
+    {
+      "name": "Hatchet of Sundered Bone",
+      "required_level": "60",
+      "source": "Noth the Plaguebringer Naxxramas"
+    },
+    {
+      "name": "Shield of Condemnation",
+      "required_level": "60",
+      "source": "Kel'Thuzad Naxxramas"
+    },
+    {
+      "name": "Wristguards of Vengeance",
+      "required_level": "60",
+      "source": "Anub'Rekhan Naxxramas"
+    },
+    {
+      "name": "Band of Unanswered Prayers",
+      "required_level": "60",
+      "source": "Anub'Rekhan Naxxramas"
+    },
+    {
+      "name": "Kiss of the Spider",
+      "required_level": "60",
+      "source": "Maexxna Naxxramas"
+    },
+    {
+      "name": "Cloak of Suturing",
+      "required_level": "60",
+      "source": "Patchwerk Naxxramas"
+    },
+    {
+      "name": "The End of Dreams",
+      "required_level": "60",
+      "source": "Grobbulus Naxxramas"
+    },
+    {
+      "name": "Plated Abomination Ribcage",
+      "required_level": "60",
+      "source": "Thaddius Naxxramas"
+    },
+    {
+      "name": "Iblis Blade of the Fallen Seraph",
+      "required_level": "60",
+      "source": "Instructor Razuvious Naxxramas"
+    },
+    {
+      "name": "Necklace of Necropsy",
+      "required_level": "60",
+      "source": "Heigan the Unclean Naxxramas"
+    },
+    {
+      "name": "Band of Unnatural Forces",
+      "required_level": "60",
+      "source": "Loatheb Naxxramas"
+    },
+    {
+      "name": "The Eye of Nerub",
+      "required_level": "60",
+      "source": "Loatheb Naxxramas"
+    },
+    {
+      "name": "Slayer's Crest",
+      "required_level": "60",
+      "source": "Sapphiron Naxxramas"
+    },
+    {
+      "name": "The Face of Death",
+      "required_level": "60",
+      "source": "Sapphiron Naxxramas"
+    },
+    {
+      "name": "Shroud of Dominion",
+      "required_level": "60",
+      "source": "Sapphiron Naxxramas"
+    },
+    {
+      "name": "Eye of the Dead",
+      "required_level": "60",
+      "source": "Sapphiron Naxxramas"
+    },
+    {
+      "name": "Stormrage's Talisman of Seething",
+      "required_level": "60",
+      "source": "Kel'Thuzad Naxxramas"
+    },
+    {
+      "name": "Gressil Dawn of Ruin",
+      "required_level": "60",
+      "source": "Kel'Thuzad Naxxramas"
+    },
+    {
+      "name": "Hammer of the Twisting Nether",
+      "required_level": "60",
+      "source": "Kel'Thuzad Naxxramas"
+    },
+    {
+      "name": "Ring of Faith",
+      "required_level": "60",
+      "source": "Kel'Thuzad Naxxramas"
+    },
+    {
+      "name": "Legplates of Carnage",
+      "required_level": "60",
+      "source": "Heigan the Unclean Naxxramas"
+    },
+    {
+      "name": "Leggings of Apocalypse",
+      "required_level": "60",
+      "source": "Four Horsemen Chest Naxxramas"
+    },
+    {
+      "name": "Idol of the Moon",
+      "required_level": "60",
+      "source": "Drop"
+    },
+    {
+      "name": "Idol of Brutality",
+      "required_level": "60",
+      "source": "Magistrate Barthilas Stratholme"
+    },
+    {
+      "name": "Totem of the Storm",
+      "required_level": "60",
+      "source": "Drop"
+    },
+    {
+      "name": "Totem of Sustaining",
+      "required_level": "60",
+      "source": "Zone Drop Scholomance"
+    },
+    {
+      "name": "Libram of Divinity",
+      "required_level": "60",
+      "source": "Zone Drop Scholomance"
+    },
+    {
+      "name": "Libram of Fervor",
+      "required_level": "60",
+      "source": "Drop"
+    },
+    {
+      "name": "Mark of the Champion",
+      "required_level": "60",
+      "source": "The Fall of Kel'Thuzad Naxxramas"
+    },
+    {
+      "name": "Girdle of the Mentor",
+      "required_level": "60",
+      "source": "Instructor Razuvious Naxxramas"
+    },
+    {
+      "name": "Ghoul Skin Tunic",
+      "required_level": "60",
+      "source": "Zone Drop Naxxramas"
+    },
+    {
+      "name": "Larvae of the Great Worm",
+      "required_level": "60",
+      "source": "Ouro Ahn'Qiraj"
+    },
+    {
+      "name": "The Burrower's Shell",
+      "required_level": "60",
+      "source": "Ouro Ahn'Qiraj"
+    },
+    {
+      "name": "Jom Gabbar",
+      "required_level": "60",
+      "source": "Ouro Ahn'Qiraj"
+    },
+    {
+      "name": "The Hungering Cold",
+      "required_level": "60",
+      "source": "Kel'Thuzad Naxxramas"
+    }
+  ],
+  "noMatches": []
+}

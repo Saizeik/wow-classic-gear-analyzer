@@ -1,0 +1,19 @@
+[
+    { "name": "Green Lens of Arcane Wrath", "inventory_type_hint": "Head" },
+    { "name": "Star of Mystaria", "inventory_type_hint": "Neck" },
+    { "name": "Burial Shawl", "inventory_type_hint": "Shoulder" },
+    { "name": "Archivist Cape of Arcane Wrath", "inventory_type_hint": "Back" },
+    { "name": "Robes of the Royal Crown", "inventory_type_hint": "Chest" },
+    { "name": "Flameweave Cuffs of Arcane Wrath", "inventory_type_hint": "Wrist" },
+    { "name": "Slaghide Gauntlets of Arcane Wrath", "inventory_type_hint": "Hands" },
+    { "name": "Ban'thok Sash", "inventory_type_hint": "Waist" },
+    { "name": "Skyshroud Leggings", "inventory_type_hint": "Legs" },
+    { "name": "Omnicast Boots", "inventory_type_hint": "Feet" },
+    { "name": "Eye of Orgrimmar", "inventory_type_hint": "Finger" },
+    { "name": "Maiden's Circle", "inventory_type_hint": "Finger" },
+    { "name": "Briarwood Reed", "inventory_type_hint": "Trinket" },
+    { "name": "Eye of the Beast", "inventory_type_hint": "Trinket" },
+    { "name": "Witchblade", "inventory_type_hint": "Main Hand" },
+    { "name": "Drakestone of Arcane Wrath", "inventory_type_hint": "Held In Off-hand" }
+  ]
+  
